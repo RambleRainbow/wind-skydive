@@ -39,6 +39,7 @@
   .speed { display:flex; align-items:center; gap:4px; flex-wrap:wrap; margin-top:6px; font-size:13px; color:var(--muted); }
   .speed button { border:1px solid var(--line); background:#fff; border-radius:6px; padding:2px 8px; cursor:pointer; font-size:13px; }
   .speed button.on { background:var(--ff); color:#fff; border-color:var(--ff); }
+  .sky .speed button.on { background:var(--sky); border-color:var(--sky); }
   .toolname { font-weight:600; }
   .sky .toolname, .toolname.sky { color:var(--sky); } .toolname.ff { color:var(--ff); }
   .cards { display:none; }
@@ -79,7 +80,7 @@
 
   <h3>看视频说明</h3>
   <div class="box small">
-    每题都有两边的录屏，点开就能播。Freefall 的视频默认 <strong>4 倍速</strong>，可切换 1x / 2x / 3x / 4x；Skydive 默认 1 倍速。视频已压缩成 720p，原录屏没有改动。
+    每题都有两边的录屏，点开就能播。两边的视频都有 1x / 2x / 3x / 4x 倍速切换，操作一样。区别只在默认倍速：Skydive 默认 <strong>1 倍速</strong>，Freefall 默认 <strong>4 倍速</strong>。视频已压缩成 720p，原录屏没有改动。
   </div>
 
   <!-- ======================= 第 1 轮 ======================= -->
@@ -191,14 +192,15 @@ function tool(round, n, who, d) {
   const name = who === "sky" ? "Skydive" : "Freefall";
   const src = "../rounds/round-0" + round + "/" + (who === "sky" ? "skydive" : "freefall") + "/q" + n + ".mp4";
   const ff = who === "ff";
-  const speeds = ff ? '<div class="speed">倍速：' + [1,2,3,4].map(r => '<button type="button" data-rate="' + r + '"' + (r===4?' class="on"':'') + '>' + r + 'x</button>').join("") + '<span class="cur">当前 4x</span></div>' : '<div class="speed">倍速：默认 1x（可用播放器自带菜单调整）</div>';
+  const def = ff ? 4 : 1;
+  const speeds = '<div class="speed">倍速：' + [1,2,3,4].map(r => '<button type="button" data-rate="' + r + '"' + (r===def?' class="on"':'') + '>' + r + 'x</button>').join("") + '<span class="cur">当前 ' + def + 'x</span></div>';
   return '<div class="toolblk ' + who + '">' +
     '<span class="toolname ' + who + '">' + name + '</span> ' +
     '<span class="tag ' + (d.ok ? "ok" : "bad") + '">' + (d.ok ? "答对" : "答错") + '</span>' +
     '<span class="time">耗时 ' + esc(d.t) + '</span>' +
     (d.note ? '<div class="note">' + esc(d.note) + '</div>' : '') +
     '<details><summary>看录屏</summary>' +
-    '<video controls playsinline webkit-playsinline preload="metadata" src="' + src + '"' + (ff ? ' data-ff="1" data-rate="4"' : '') + '></video>' +
+    '<video controls playsinline webkit-playsinline preload="metadata" src="' + src + '" data-default-rate="' + def + '" data-rate="' + def + '"' + (ff ? ' data-ff="1"' : '') + '></video>' +
     speeds + '</details></div>';
 }
 
@@ -216,21 +218,37 @@ function render(round, data, target) {
 render(1, R1, "r1-detail");
 render(2, R2, "r2-detail");
 
-// Freefall 视频默认 4 倍速；Skydive 保持默认 1 倍速
-function applyRate(v) {
-  if (v.dataset.ff === "1") { const r = Number(v.dataset.rate || 4); if (v.playbackRate !== r) v.playbackRate = r; }
+// 倍速：首次加载时用默认值（Skydive 1 倍速，Freefall 4 倍速），之后尊重用户选择的倍速
+function syncButtons(v) {
+  const box = v.parentElement.querySelector(".speed");
+  if (!box) return;
+  box.querySelectorAll("button").forEach(x => x.classList.toggle("on", Number(x.dataset.rate) === Number(v.dataset.rate)));
+  box.querySelector(".cur").textContent = "当前 " + v.playbackRate + "x";
+}
+function applyInitialRate(v) {
+  if (v.dataset.rateSet === "1") return;      // 已经初始化过，不再强制改回默认值
+  v.dataset.rateSet = "1";
+  const r = Number(v.dataset.defaultRate || 1);
+  v.dataset.rate = r;
+  v.playbackRate = r;
+  syncButtons(v);
 }
 document.querySelectorAll("video").forEach(v => {
-  ["loadedmetadata", "play", "playing", "canplay"].forEach(ev => v.addEventListener(ev, () => applyRate(v)));
+  v.dataset.rate = v.dataset.defaultRate || "1";
+  v.addEventListener("loadedmetadata", () => applyInitialRate(v));
+  // 用户用播放器自带菜单改了倍速，也记下来并同步按钮
+  v.addEventListener("ratechange", () => {
+    if (v.dataset.rateSet !== "1") return;
+    if (v.playbackRate !== Number(v.dataset.rate)) { v.dataset.rate = v.playbackRate; syncButtons(v); }
+  });
+  if (v.readyState >= 1) applyInitialRate(v);
 });
-// 展开「看录屏」时也设一次，并在同一题的两份（表格版/卡片版）里同步倍速
-document.querySelectorAll("details").forEach(d => d.addEventListener("toggle", () => { const v = d.querySelector("video"); if (v) applyRate(v); }));
 document.querySelectorAll(".speed button").forEach(b => b.addEventListener("click", () => {
-  const box = b.parentElement, v = box.parentElement.querySelector("video");
+  const v = b.parentElement.parentElement.querySelector("video");
   const r = Number(b.dataset.rate);
+  v.dataset.rateSet = "1";
   v.dataset.rate = r; v.playbackRate = r;
-  box.querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b));
-  box.querySelector(".cur").textContent = "当前 " + r + "x（实际 " + v.playbackRate + "x）";
+  syncButtons(v);
 }));
 </script>
 </body>
