@@ -1,0 +1,90 @@
+[  0.000] freefall 0.2.0 | mode=LIVE | session 20261216-174742-bcd003
+[  0.002] provider=chatgpt:gpt-6.1-terra decider=local
+[  0.118] capture: screencapturekit display 68 1920x1080 pt @1x, <= 1280 px, 4 fps max, change-gated
+[  0.128] input tap on: Esc twice within 1 s stops everything; your input pauses the agent
+[  0.128] task: 请在这台电脑上已打开的万得金融终端里查询，并把答案直接回复给我（只查看，不要修改、导出、发送或登出任何东西）：宁德时代（300750）的实际控制人是谁？第一大股东是谁，持股比例是多少？
+[  0.240] turn 1: frame #1 age 122 ms, 1280x720, 101 KB -> chatgpt:gpt-6.1-terra
+[  8.591] cmd 1.1  press cmd+f
+[  8.591] cmd 1.2  type "300750"
+[  8.591] cmd 1.3  wait 1000
+[  8.621]   posted: key_down(cmd=0x37) flags=0x100000 key_down(f=0x03) flags=0x100000 key_up(f=0x03) flags=0x100000 key_up(cmd=0x37)
+[  8.621]   gate: allow | obs=122 net=1538 inf=6812 line=0 disp=30 app=- fb=- total=8503 ms
+
+[confirm] type "300750"  (risk 1.00 >= 0.6). Run it? [y/N] [  8.627]   posted: unicode('300750')
+[  8.628]   gate: allow risk=1.00 (local, 0 ms) | obs=122 net=1538 inf=6813 line=0 disp=37 app=- fb=- total=8510 ms
+[  9.629]   gate: allow | obs=122 net=1538 inf=6813 line=0 disp=1038 app=- fb=- total=9511 ms
+[ 11.789] early step_done p=0.50 (0 ms)
+[ 11.790] turn 2: frame #7 age 208 ms, 1280x720, 103 KB -> chatgpt:gpt-6.1-terra
+[ 21.880] cmd 2.1  click 1142 519
+[ 21.880] cmd 2.2  wait 1500
+
+[confirm] click 1142 519  (risk 1.00 >= 0.6). Run it? [y/N] [ 21.900]   posted: mouse_move(1713.8,779.2) mouse_down(1713.8,779.2) left mouse_up(1713.8,779.2) left
+[ 21.900]   gate: allow risk=1.00 (local, 0 ms) | obs=208 net=72 inf=10018 line=0 disp=20 app=- fb=- total=10318 ms
+[ 23.401]   gate: allow | obs=208 net=72 inf=10018 line=0 disp=1521 app=- fb=- total=11820 ms
+[ 24.351] early step_done p=0.50 (0 ms)
+[ 24.351] turn 3: frame #14 age 273 ms, 1280x720, 119 KB -> chatgpt:gpt-6.1-terra
+[ 30.450] cmd 3.1  press f10
+[ 30.450] cmd 3.2  wait 1500
+
+[confirm] press f10  (risk 1.00 >= 0.6). Run it? [y/N] [ 30.452]   posted: key_down(f10=0x6d) key_up(f10=0x6d)
+[ 30.453]   gate: allow risk=1.00 (local, 0 ms) | obs=274 net=48 inf=6051 line=0 disp=3 app=- fb=- total=6375 ms
+[ 31.953]   gate: allow | obs=274 net=48 inf=6052 line=0 disp=1503 app=- fb=- total=7876 ms
+[ 33.663] early step_done p=0.50 (0 ms)
+[ 33.664] turn 4: frame #19 age 167 ms, 1280x720, 121 KB -> chatgpt:gpt-6.1-terra
+[ 39.967] cmd 4.1  inspect 0 75 220 400
+[ 40.045]   gate: allow | obs=167 net=70 inf=6234 line=0 disp=78 app=- fb=- total=6548 ms
+[ 42.597] turn 5: frame #23 age 180 ms, 1280x720, 121 KB -> chatgpt:gpt-6.1-terra
+[ 51.171] cmd 5.1  press fn+f10
+[ 51.171] cmd 5.2  wait 1500
+
+[confirm] press fn+f10  (risk 1.00 >= 0.6). Run it? [y/N] [ 51.172]   posted: key_down(fn=0x3f) flags=0x800000 key_down(f10=0x6d) flags=0x800000 key_up(f10=0x6d) flags=0x800000 key_up(fn=0x3f)
+[ 51.172]   gate: allow risk=1.00 (local, 0 ms) | obs=180 net=66 inf=8508 line=0 disp=1 app=- fb=- total=8754 ms
+[ 52.673]   gate: allow | obs=180 net=66 inf=8508 line=0 disp=1502 app=- fb=- total=10256 ms
+[ 55.107] early step_done p=0.50 (0 ms)
+[ 55.108] turn 6: frame #30 age 206 ms, 1280x720, 121 KB -> chatgpt:gpt-6.1-terra
+[ 61.704] cmd 6.1  box 679 82 27 17 "公司资料"
+[ 61.704] cmd 6.2  click 690 91
+[ 61.704] cmd 6.3  wait 1500
+[ 61.704]   gate: allow | obs=206 net=71 inf=6526 line=0 disp=1 app=- fb=- total=6803 ms
+
+[confirm] click 690 91  (risk 1.00 >= 0.6). Run it? [y/N] [ 61.723]   posted: mouse_move(1035.8,137.2) mouse_down(1035.8,137.2) left mouse_up(1035.8,137.2) left
+[ 61.723]   gate: allow risk=1.00 (local, 0 ms) | obs=206 net=71 inf=6526 line=0 disp=19 app=- fb=- total=6822 ms
+[ 63.224]   gate: allow | obs=206 net=71 inf=6526 line=0 disp=1520 app=- fb=- total=8322 ms
+[ 63.501] interrupted: waiting for the user to be idle for 1.5 s
+[ 64.813] early step_done p=0.50 (0 ms)
+[ 64.813] turn 7: frame #38 age 242 ms, 1280x720, 142 KB -> chatgpt:gpt-6.1-terra
+[ 71.773] interrupted: waiting for the user to be idle for 1.5 s
+[ 71.774] turn 8: frame #42 age 79 ms, 1280x720, 142 KB -> chatgpt:gpt-6.1-terra
+[ 78.132] cmd 8.1  inspect 895 525 360 85
+[ 78.140]   gate: allow | obs=79 net=58 inf=6301 line=0 disp=8 app=- fb=- total=6446 ms
+[ 81.447] turn 9: frame #46 age 322 ms, 1280x720, 141 KB -> chatgpt:gpt-6.1-terra
+[ 89.299] cmd 9.1  answer "宁德时代（300750）的实际控制人是曾毓群；第一大股东是厦门瑞庭投资有限公司，持股比例为 22.04%。"
+[ 89.299] cmd 9.2  done "已查询并回复。"
+[ 89.299] answer: 53 chars
+[ 89.299]   gate: allow | obs=322 net=62 inf=7790 line=0 disp=0 app=- fb=- total=8175 ms
+[ 89.299]   gate: allow | obs=322 net=62 inf=7790 line=0 disp=0 app=- fb=- total=8175 ms
+[ 92.528] step_done p=0.50 (local, 0 ms)
+[ 92.531] result: done after 9 turn(s), 16 command(s): 已查询并回复。
+
+Per-action clocks (ms): obs=observation net=transport inf=inference line=writing the line disp=dispatch app=app response fb=feedback
+    #  command                               obs    net    inf   line   disp    app     fb  total
+-------------------------------------------------------------------------------------------------
+1.1    press cmd+f                           122   1538   6812      0     30    155   3014   8503
+1.2    type "300750"                         122   1538   6813      0     37    148   3014   8510
+1.3    wait 1000                             122   1538   6813      0   1038      -      -   9511
+2.1    click 1142 519                        208     72  10018      0     20    137   2313  10318
+2.2    wait 1500                             208     72  10018      0   1521      -      -  11820
+3.1    press f10                             274     48   6051      0      3      -      -   6375
+3.2    wait 1500                             274     48   6052      0   1503      -      -   7876
+4.1    inspect 0 75 220 400                  167     70   6234      0     78      -      -   6548
+5.1    press fn+f10                          180     66   8508      0      1      -      -   8754
+5.2    wait 1500                             180     66   8508      0   1502      -      -  10256
+6.1    box 679 82 27 17 "公司资料"               206     71   6526      0      1      -      -   6803
+6.2    click 690 91                          206     71   6526      0     19    306   2784   6822
+6.3    wait 1500                             206     71   6526      0   1520      -      -   8322
+8.1    inspect 895 525 360 85                 79     58   6301      0      8      -      -   6446
+9.1    answer "宁德时代（300750）的实际控制人是曾毓群；...    322     62   7790      0      0      -      -   8175
+9.2    done "已查询并回复。"                        322     62   7790      0      0      -      -   8175
+
+capture: 363 grabs, 52 kept by change gate, last grab 63.6 ms, encode 2.4 ms
+log: <test-dir>/runs-freefall/20261216-174742-bcd003.jsonl

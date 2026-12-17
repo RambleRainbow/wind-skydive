@@ -1,0 +1,3 @@
+# q3 Freefall 答案原文（摘自 q3.log）
+[139.800] cmd 14.1  answer "华泰柏瑞沪深300ETF（510300）的成立日期为 2012 年 5 月 4 日，现任基金经理为柳军。"
+[142.947] result: done after 14 turn(s), 26 command(s): 已查询成立日期和现任基金经理。

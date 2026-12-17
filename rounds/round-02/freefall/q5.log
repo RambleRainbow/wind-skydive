@@ -1,0 +1,138 @@
+start 2026-12-17 08:08:09
+[  0.001] freefall 0.2.0 | mode=LIVE | session 20261217-080809-afe4d5
+[  0.002] provider=chatgpt:gpt-6.1-terra decider=local
+[  0.131] capture: screencapturekit display 70 1920x1080 pt @1x, <= 1280 px, 4 fps max, change-gated
+[  0.145] input tap on: Esc twice within 1 s stops everything; your input pauses the agent
+[  0.145] task: 用万得的计算工具算：债券 250215.IB（25国开15），交易日和结算日都取2026年12月16日，若净价为 98 元，到期收益率和修正久期各是多少？不要使用万得自带的 AI 助手 Alice。
+[  0.261] turn 1: frame #1 age 129 ms, 1280x720, 104 KB -> chatgpt:gpt-6.1-terra
+[  7.584] cmd 1.1  box 296 336 87 21 "债券计算器"
+[  7.584] cmd 1.2  click 330 347
+[  7.585]   gate: allow | obs=129 net=1891 inf=5433 line=0 disp=0 app=- fb=- total=7453 ms
+[  7.611]   posted: mouse_move(495.8,521.2) mouse_down(495.8,521.2) left mouse_up(495.8,521.2) left
+[  7.611]   gate: allow risk=0.00 (local, 0 ms) | obs=129 net=1891 inf=5433 line=0 disp=26 app=- fb=- total=7479 ms
+[  8.868] early step_done p=0.50 (0 ms)
+[  8.869] turn 2: frame #11 age 324 ms, 1280x720, 67 KB -> chatgpt:gpt-6.1-terra
+[ 13.936] cmd 2.1  click 150 118
+[ 13.936] cmd 2.2  press cmd+a
+[ 13.936] cmd 2.3  type "250215.IB"
+[ 13.936] cmd 2.4  press return
+[ 13.936] cmd 2.5  wait 1500
+[ 13.954]   posted: mouse_move(225.8,177.8) mouse_down(225.8,177.8) left mouse_up(225.8,177.8) left
+[ 13.954]   gate: allow risk=0.00 (local, 1 ms) | obs=324 net=59 inf=5009 line=0 disp=18 app=- fb=- total=5409 ms
+[ 13.981]   posted: key_down(cmd=0x37) flags=0x100000 key_down(a=0x00) flags=0x100000 key_up(a=0x00) flags=0x100000 key_up(cmd=0x37)
+[ 13.981]   gate: allow | obs=324 net=59 inf=5009 line=0 disp=45 app=- fb=- total=5437 ms
+[ 13.988]   posted: unicode('250215.IB')
+[ 13.988]   gate: allow risk=0.00 (local, 1 ms) | obs=324 net=59 inf=5009 line=0 disp=51 app=- fb=- total=5443 ms
+
+[confirm] press return  (the focused element is unknown). Run it? [y/N] [ 13.988]   posted: key_down(return=0x24) key_up(return=0x24)
+[ 13.988]   gate: allow risk=0.00 (local, 1 ms) | obs=324 net=59 inf=5010 line=0 disp=52 app=- fb=- total=5444 ms
+[ 15.489]   gate: allow | obs=324 net=59 inf=5010 line=0 disp=1553 app=- fb=- total=6945 ms
+[ 16.990] early step_done p=0.50 (0 ms)
+[ 16.990] turn 3: frame #16 age 283 ms, 1280x720, 101 KB -> chatgpt:gpt-6.1-terra
+[ 22.075] cmd 3.1  wait 1500
+[ 23.576]   gate: allow | obs=283 net=64 inf=5021 line=0 disp=1501 app=- fb=- total=6869 ms
+[ 25.078] turn 4: frame #20 age 209 ms, 1280x720, 102 KB -> chatgpt:gpt-6.1-terra
+[ 31.399] cmd 4.1  click 152 118
+[ 31.399] cmd 4.2  press cmd+a
+[ 31.399] cmd 4.3  type "250215.IB"
+[ 31.400] cmd 4.4  press return
+[ 31.400] cmd 4.5  wait 1500
+[ 31.417]   posted: mouse_move(228.8,177.8) mouse_down(228.8,177.8) left mouse_up(228.8,177.8) left
+[ 31.417]   gate: allow risk=0.00 (local, 1 ms) | obs=208 net=70 inf=6251 line=0 disp=18 app=- fb=- total=6548 ms
+[ 31.418]   posted: key_down(cmd=0x37) flags=0x100000 key_down(a=0x00) flags=0x100000 key_up(a=0x00) flags=0x100000 key_up(cmd=0x37)
+[ 31.418]   gate: allow | obs=208 net=70 inf=6252 line=0 disp=18 app=- fb=- total=6549 ms
+[ 31.423]   posted: unicode('250215.IB')
+[ 31.423]   gate: allow risk=0.00 (local, 1 ms) | obs=208 net=70 inf=6252 line=0 disp=23 app=- fb=- total=6554 ms
+
+[confirm] press return  (the focused element is unknown). Run it? [y/N] [ 31.423]   posted: key_down(return=0x24) key_up(return=0x24)
+[ 31.423]   gate: allow risk=0.00 (local, 1 ms) | obs=208 net=70 inf=6252 line=0 disp=24 app=- fb=- total=6554 ms
+[ 32.925]   gate: allow | obs=208 net=70 inf=6252 line=0 disp=1525 app=- fb=- total=8056 ms
+[ 32.925] early step_done p=0.50 (0 ms)
+[ 32.926] turn 5: frame #26 age 162 ms, 1280x720, 95 KB -> chatgpt:gpt-6.1-terra
+[ 38.324] cmd 5.1  click 153 138
+[ 38.325] cmd 5.2  press cmd+a
+[ 38.325] cmd 5.3  type "2026-12-16"
+[ 38.325] cmd 5.4  press return
+[ 38.325] cmd 5.5  click 155 158
+[ 38.325] cmd 5.6  press cmd+a
+[ 38.343]   posted: mouse_move(230.2,207.8) mouse_down(230.2,207.8) left mouse_up(230.2,207.8) left
+[ 38.343]   gate: allow risk=0.00 (local, 1 ms) | obs=162 net=66 inf=5332 line=0 disp=19 app=- fb=- total=5579 ms
+[ 38.344]   posted: key_down(cmd=0x37) flags=0x100000 key_down(a=0x00) flags=0x100000 key_up(a=0x00) flags=0x100000 key_up(cmd=0x37)
+[ 38.344]   gate: allow | obs=162 net=66 inf=5333 line=0 disp=20 app=- fb=- total=5580 ms
+[ 38.349]   posted: unicode('2026-12-16')
+[ 38.350]   gate: allow risk=0.00 (local, 1 ms) | obs=162 net=66 inf=5333 line=0 disp=25 app=- fb=- total=5586 ms
+
+[confirm] press return  (the focused element is unknown). Run it? [y/N] [ 38.351]   posted: key_down(return=0x24) key_up(return=0x24)
+[ 38.351]   gate: allow risk=0.00 (local, 1 ms) | obs=162 net=66 inf=5333 line=0 disp=26 app=- fb=- total=5587 ms
+[ 38.366]   posted: mouse_move(233.2,237.8) mouse_down(233.2,237.8) left mouse_up(233.2,237.8) left
+[ 38.367]   gate: allow risk=0.00 (local, 1 ms) | obs=162 net=66 inf=5333 line=0 disp=42 app=- fb=- total=5603 ms
+[ 38.367]   posted: key_down(cmd=0x37) flags=0x100000 key_down(a=0x00) flags=0x100000 key_up(a=0x00) flags=0x100000 key_up(cmd=0x37)
+[ 38.367]   gate: allow | obs=162 net=66 inf=5333 line=0 disp=42 app=- fb=- total=5603 ms
+[ 41.366] early step_done p=0.50 (0 ms)
+[ 41.367] turn 6: frame #30 age 194 ms, 1280x720, 95 KB -> chatgpt:gpt-6.1-terra
+[ 48.283] cmd 6.1  click 176 241
+[ 48.283] cmd 6.2  wait 1000
+[ 48.303]   posted: mouse_move(264.8,362.2) mouse_down(264.8,362.2) left mouse_up(264.8,362.2) left
+[ 48.303]   gate: allow risk=0.00 (local, 1 ms) | obs=194 net=71 inf=6846 line=0 disp=20 app=- fb=- total=7130 ms
+[ 49.304]   gate: allow | obs=194 net=71 inf=6846 line=0 disp=1021 app=- fb=- total=8132 ms
+[ 51.739] early step_done p=0.50 (0 ms)
+[ 51.739] turn 7: frame #35 age 115 ms, 1280x720, 95 KB -> chatgpt:gpt-6.1-terra
+[ 57.058] cmd 7.1  click 150 228
+[ 57.058] cmd 7.2  press cmd+a
+[ 57.058] cmd 7.3  type "98"
+[ 57.058] cmd 7.4  press return
+[ 57.058] cmd 7.5  wait 1000
+[ 57.076]   posted: mouse_move(225.8,342.8) mouse_down(225.8,342.8) left mouse_up(225.8,342.8) left
+[ 57.076]   gate: allow risk=0.00 (local, 1 ms) | obs=115 net=60 inf=5259 line=0 disp=18 app=- fb=- total=5452 ms
+[ 57.076]   posted: key_down(cmd=0x37) flags=0x100000 key_down(a=0x00) flags=0x100000 key_up(a=0x00) flags=0x100000 key_up(cmd=0x37)
+[ 57.076]   gate: allow | obs=115 net=60 inf=5259 line=0 disp=18 app=- fb=- total=5453 ms
+[ 57.081]   posted: unicode('98')
+[ 57.081]   gate: allow risk=0.00 (local, 1 ms) | obs=115 net=60 inf=5259 line=0 disp=23 app=- fb=- total=5458 ms
+
+[confirm] press return  (the focused element is unknown). Run it? [y/N] [ 57.081]   posted: key_down(return=0x24) key_up(return=0x24)
+[ 57.081]   gate: allow risk=0.00 (local, 1 ms) | obs=115 net=60 inf=5260 line=0 disp=23 app=- fb=- total=5458 ms
+[ 58.083]   gate: allow | obs=115 net=60 inf=5260 line=0 disp=1024 app=- fb=- total=6459 ms
+[ 59.978] early step_done p=0.50 (0 ms)
+[ 59.979] turn 8: frame #39 age 192 ms, 1280x720, 95 KB -> chatgpt:gpt-6.1-terra
+[ 66.723] cmd 8.1  answer "债券 250215.IB（25国开15），交易日和结算日均为 2026 年 12 月 16 日、净价为 98 元时：\n- 到期收益率：1.9065%\n- 修正久期：7.7906 年"
+[ 66.724] cmd 8.2  done "已用万得债券计算工具完成计算。"
+[ 66.724] answer: 90 chars
+[ 66.724]   gate: allow | obs=192 net=72 inf=6673 line=0 disp=1 app=- fb=- total=6938 ms
+[ 66.724]   gate: allow | obs=192 net=72 inf=6674 line=0 disp=0 app=- fb=- total=6938 ms
+[ 69.491] step_done p=0.50 (local, 0 ms)
+[ 69.550] result: done after 8 turn(s), 28 command(s): 已用万得债券计算工具完成计算。
+
+Per-action clocks (ms): obs=observation net=transport inf=inference line=writing the line disp=dispatch app=app response fb=feedback
+    #  command                               obs    net    inf   line   disp    app     fb  total
+-------------------------------------------------------------------------------------------------
+1.1    box 296 336 87 21 "债券计算器"             129   1891   5433      0      0      -      -   7453
+1.2    click 330 347                         129   1891   5433      0     26    173   1085   7479
+2.1    click 150 118                         324     59   5009      0     18      -      -   5409
+2.2    press cmd+a                           324     59   5009      0     45      -      -   5437
+2.3    type "250215.IB"                      324     59   5009      0     51      -      -   5443
+2.4    press return                          324     59   5010      0     52      -      -   5444
+2.5    wait 1500                             324     59   5010      0   1553      -      -   6945
+3.1    wait 1500                             283     64   5021      0   1501      -      -   6869
+4.1    click 152 118                         208     70   6251      0     18     75   1434   6548
+4.2    press cmd+a                           208     70   6252      0     18     74   1434   6549
+4.3    type "250215.IB"                      208     70   6252      0     23     69   1434   6554
+4.4    press return                          208     70   6252      0     24     69   1434   6554
+4.5    wait 1500                             208     70   6252      0   1525      -      -   8056
+5.1    click 153 138                         162     66   5332      0     19      -      -   5579
+5.2    press cmd+a                           162     66   5333      0     20      -      -   5580
+5.3    type "2026-12-16"                     162     66   5333      0     25      -      -   5586
+5.4    press return                          162     66   5333      0     26      -      -   5587
+5.5    click 155 158                         162     66   5333      0     42      -      -   5603
+5.6    press cmd+a                           162     66   5333      0     42      -      -   5603
+6.1    click 176 241                         194     71   6846      0     20      -      -   7130
+6.2    wait 1000                             194     71   6846      0   1021      -      -   8132
+7.1    click 150 228                         115     60   5259      0     18      -      -   5452
+7.2    press cmd+a                           115     60   5259      0     18      -      -   5453
+7.3    type "98"                             115     60   5259      0     23      -      -   5458
+7.4    press return                          115     60   5260      0     23      -      -   5458
+7.5    wait 1000                             115     60   5260      0   1024      -      -   6459
+8.1    answer "债券 250215.IB（25国开15），交易...    192     72   6673      0      1      -      -   6938
+8.2    done "已用万得债券计算工具完成计算。"                192     72   6674      0      0      -      -   6938
+
+capture: 273 grabs, 44 kept by change gate, last grab 75.6 ms, encode 2.7 ms
+log: <test-dir>/runs-freefall3/20261217-080809-afe4d5.jsonl

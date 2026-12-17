@@ -1,0 +1,52 @@
+[  0.000] freefall 0.2.0 | mode=LIVE | session 20261216-175312-ea7b8c
+[  0.002] provider=chatgpt:gpt-6.1-terra decider=local
+[  0.123] capture: screencapturekit display 68 1920x1080 pt @1x, <= 1280 px, 4 fps max, change-gated
+[  0.133] input tap on: Esc twice within 1 s stops everything; your input pauses the agent
+[  0.133] task: 请在这台电脑上已打开的万得金融终端里查询，并把答案直接回复给我（只查看，不要修改、导出、发送或登出任何东西）：中证500指数（000905）的基日、基点和发布日期分别是什么？
+[  0.246] turn 1: frame #1 age 123 ms, 1280x720, 102 KB -> chatgpt:gpt-6.1-terra
+[  7.673] cmd 1.1  type "000905"
+[  7.673] cmd 1.2  wait 1000
+
+[confirm] type "000905"  (risk 1.00 >= 0.6). Run it? [y/N] [  7.709]   posted: unicode('000905')
+[  7.709]   gate: allow risk=1.00 (local, 0 ms) | obs=123 net=2160 inf=5267 line=0 disp=36 app=- fb=- total=7585 ms
+[  8.710]   gate: allow | obs=123 net=2160 inf=5267 line=0 disp=1037 app=- fb=- total=8587 ms
+[  8.824] early step_done p=0.50 (0 ms)
+[  8.824] turn 2: frame #5 age 292 ms, 1280x720, 101 KB -> chatgpt:gpt-6.1-terra
+[ 16.521] cmd 2.1  press return
+[ 16.521] cmd 2.2  wait 1500
+
+[confirm] press return  (risk 1.00 >= 0.6). Run it? [y/N] [ 16.522]   posted: key_down(return=0x24) key_up(return=0x24)
+[ 16.522]   gate: allow risk=1.00 (local, 0 ms) | obs=292 net=60 inf=7637 line=0 disp=1 app=- fb=- total=7990 ms
+[ 18.023]   gate: allow | obs=292 net=60 inf=7637 line=0 disp=1502 app=- fb=- total=9491 ms
+[ 18.023] early step_done p=0.50 (0 ms)
+[ 18.023] turn 3: frame #11 age 308 ms, 1280x720, 123 KB -> chatgpt:gpt-6.1-terra
+[ 24.112] cmd 3.1  press f9
+[ 24.112] cmd 3.2  wait 1500
+
+[confirm] press f9  (risk 1.00 >= 0.6). Run it? [y/N] [ 24.114]   posted: key_down(f9=0x65) key_up(f9=0x65)
+[ 24.114]   gate: allow risk=1.00 (local, 0 ms) | obs=308 net=63 inf=6026 line=0 disp=2 app=- fb=- total=6399 ms
+[ 25.615]   gate: allow | obs=308 net=63 inf=6026 line=0 disp=1503 app=- fb=- total=7900 ms
+[ 25.616] early step_done p=0.50 (0 ms)
+[ 25.616] turn 4: frame #17 age 255 ms, 1280x720, 94 KB -> chatgpt:gpt-6.1-terra
+[ 32.698] cmd 4.1  answer "中证500指数（000905）的基日为 2004 年 12 月 31 日，基点为 1000 点，发布日期为 2007 年 1 月 15 日。"
+[ 32.698] cmd 4.2  done "已查询并回答。"
+[ 32.699] answer: 70 chars
+[ 32.699]   gate: allow | obs=255 net=72 inf=7010 line=0 disp=1 app=- fb=- total=7337 ms
+[ 32.699]   gate: allow | obs=255 net=72 inf=7011 line=0 disp=0 app=- fb=- total=7337 ms
+[ 33.585] step_done p=0.50 (local, 0 ms)
+[ 33.602] result: done after 4 turn(s), 8 command(s): 已查询并回答。
+
+Per-action clocks (ms): obs=observation net=transport inf=inference line=writing the line disp=dispatch app=app response fb=feedback
+    #  command                               obs    net    inf   line   disp    app     fb  total
+-------------------------------------------------------------------------------------------------
+1.1    type "000905"                         123   2160   5267      0     36     58   1057   7585
+1.2    wait 1000                             123   2160   5267      0   1037      -      -   8587
+2.1    press return                          292     60   7637      0      1    173   1329   7990
+2.2    wait 1500                             292     60   7637      0   1502      -      -   9491
+3.1    press f9                              308     63   6026      0      2    232   1270   6399
+3.2    wait 1500                             308     63   6026      0   1503      -      -   7900
+4.1    answer "中证500指数（000905）的基日为 200...    255     72   7010      0      1      -      -   7337
+4.2    done "已查询并回答。"                        255     72   7011      0      0      -      -   7337
+
+capture: 132 grabs, 23 kept by change gate, last grab 80.5 ms, encode 3.1 ms
+log: <test-dir>/runs-freefall/20261216-175312-ea7b8c.jsonl

@@ -1,0 +1,49 @@
+start 2026-12-16 17:28:16 idx=3 prev=5
+--- t=3 task=
+0 system dialog Skydive Launcher
+	23 text Control computer
+	2 scroll area, Secondary Actions: scroll up, scroll down
+		3 text entry area (settable) Instructions, Placeholder: Control computer
+	5 button Speak to Skydive
+	4 button Stop Skydive
+	25 text 查询中证500指数基日、基点与发布日期
+	26 button Dismiss Slow connection
+	27 text Slow connection
+
+The focused UI element is 3 text entry area (settable) Instructions, Placeholder: Control computer.
+--- t=6 task=
+0 system dialog Skydive Launcher
+	23 text Control computer
+	2 scroll area, Secondary Actions: scroll up, scroll down
+		3 text entry area (settable) Instructions, Placeholder: Control computer
+	5 button Speak to Skydive
+	4 button Stop Skydive
+	25 text 查询中证500指数基日、基点与发布日期
+	26 button Dismiss Slow connection
+	27 text Slow connection
+	28 button Dismiss usage notice
+	29 text Usage Weekly usage · 10%
+
+The focused UI element is 3 text entry area (settable) Instructions, Placeholder: Control computer.
+--- t=9 task=
+0 system dialog Skydive Launcher
+	23 text Control computer
+	2 scroll area, Secondary Actions: scroll up, scroll down
+		3 text entry area (settable) Instructions, Placeholder: Control computer
+	5 button Speak to Skydive
+	4 button Stop Skydive
+	25 text 查询中证500指数基日、基点与发布日期
+	28 button Dismiss usage notice
+	29 text Usage Weekly usage · 10%
+
+The focused UI element is 3 text entry area (settable) Instructions, Placeholder: Control computer.
+--- t=13 task=6|done|success|1797413296.4341941|1797413308.5618775
+0 system dialog Skydive Launcher
+	23 text Control computer
+	2 scroll area, Secondary Actions: scroll up, scroll down
+		3 text entry area (settable) Instructions, Placeholder: Control computer
+	4 button Stop Skydive
+	5 button Speak to Skydive
+
+The focused UI element is 0 system dialog Skydive Launcher.
+RESULT q5 status=done secs=13 task=6|done|success|1797413296.4341941|1797413308.5618775

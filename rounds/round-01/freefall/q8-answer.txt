@@ -1,0 +1,3 @@
+# q8 Freefall 答案原文（摘自 q8.log）
+[ 59.095] cmd 7.1  answer "中国2026年11月CPI当月同比为0.60%。"
+[ 60.530] result: done after 7 turn(s), 15 command(s): 已查询并回复。

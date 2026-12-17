@@ -1,0 +1,32 @@
+[  0.000] freefall 0.2.0 | mode=LIVE | session 20261216-175400-9583db
+[  0.002] provider=chatgpt:gpt-6.1-terra decider=local
+[  0.149] capture: screencapturekit display 68 1920x1080 pt @1x, <= 1280 px, 4 fps max, change-gated
+[  0.161] input tap on: Esc twice within 1 s stops everything; your input pauses the agent
+[  0.161] task: 请在这台电脑上已打开的万得金融终端里查询，并把答案直接回复给我（只查看，不要修改、导出、发送或登出任何东西）：中证500指数（000905）近52周的最高点位是多少？
+[  0.290] turn 1: frame #1 age 141 ms, 1280x720, 103 KB -> chatgpt:gpt-6.1-terra
+[  7.324] cmd 1.1  click 158 74
+[  7.324] cmd 1.2  wait 1500
+
+[confirm] click 158 74  (risk 1.00 >= 0.6). Run it? [y/N] [  7.356]   posted: mouse_move(237.8,111.8) mouse_down(237.8,111.8) left mouse_up(237.8,111.8) left
+[  7.356]   gate: allow risk=1.00 (local, 0 ms) | obs=141 net=1481 inf=5552 line=0 disp=32 app=- fb=- total=7207 ms
+[  8.857]   gate: allow | obs=141 net=1481 inf=5553 line=0 disp=1533 app=- fb=- total=8708 ms
+[  8.857] early step_done p=0.50 (0 ms)
+[  8.858] turn 2: frame #5 age 301 ms, 1280x720, 124 KB -> chatgpt:gpt-6.1-terra
+[ 19.379] cmd 2.1  answer "中证500指数（000905）近52周的最高点位是 9147.56 点。"
+[ 19.379] cmd 2.2  done "已查询中证500指数近52周最高点位。"
+[ 19.379] answer: 36 chars
+[ 19.379]   gate: allow | obs=301 net=60 inf=10462 line=0 disp=0 app=- fb=- total=10823 ms
+[ 19.379]   gate: allow | obs=301 net=60 inf=10462 line=0 disp=0 app=- fb=- total=10823 ms
+[ 20.944] step_done p=0.50 (local, 0 ms)
+[ 20.946] result: done after 2 turn(s), 4 command(s): 已查询中证500指数近52周最高点位。
+
+Per-action clocks (ms): obs=observation net=transport inf=inference line=writing the line disp=dispatch app=app response fb=feedback
+    #  command                               obs    net    inf   line   disp    app     fb  total
+-------------------------------------------------------------------------------------------------
+1.1    click 158 74                          141   1481   5552      0     32    181   1320   7207
+1.2    wait 1500                             141   1481   5553      0   1533      -      -   8708
+2.1    answer "中证500指数（000905）近52周的最高点...    301     60  10462      0      0      -      -  10823
+2.2    done "已查询中证500指数近52周最高点位。"            301     60  10462      0      0      -      -  10823
+
+capture: 82 grabs, 11 kept by change gate, last grab 72.6 ms, encode 3.0 ms
+log: <test-dir>/runs-freefall/20261216-175400-9583db.jsonl

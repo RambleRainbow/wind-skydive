@@ -1,0 +1,2 @@
+# q9 Freefall 答案原文（摘自 q9.log）
+[606.285] result: timeout after 68 turn(s), 137 command(s)

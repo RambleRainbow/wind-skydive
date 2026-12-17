@@ -1,0 +1,83 @@
+[  0.001] freefall 0.2.0 | mode=LIVE | session 20261216-175928-15ae33
+[  0.003] provider=chatgpt:gpt-6.1-terra decider=local
+[  0.141] capture: screencapturekit display 68 1920x1080 pt @1x, <= 1280 px, 4 fps max, change-gated
+[  0.154] input tap on: Esc twice within 1 s stops everything; your input pauses the agent
+[  0.154] task: 请在这台电脑上已打开的万得金融终端里查询，并把答案直接回复给我（只查看，不要修改、导出、发送或登出任何东西）：今天（2026年12月16日）美元兑人民币、欧元兑人民币的人民币汇率中间价分别是多少？
+[  0.268] turn 1: frame #1 age 127 ms, 1280x720, 118 KB -> chatgpt:gpt-6.1-terra
+[  7.919] cmd 1.1  click 18 188
+
+[confirm] click 18 188  (risk 1.00 >= 0.6). Run it? [y/N] [  7.945]   posted: mouse_move(27.8,282.8) mouse_down(27.8,282.8) left mouse_up(27.8,282.8) left
+[  7.945]   gate: allow risk=1.00 (local, 0 ms) | obs=126 net=2174 inf=5477 line=0 disp=26 app=- fb=- total=7804 ms
+[  9.557] early step_done p=0.50 (0 ms)
+[  9.557] turn 2: frame #8 age 258 ms, 1280x720, 99 KB -> chatgpt:gpt-6.1-terra
+[ 15.604] cmd 2.1  box 295 250 98 23 "人民币中间价"
+[ 15.604] cmd 2.2  click 337 261
+[ 15.604]   gate: allow | obs=258 net=65 inf=5981 line=0 disp=0 app=- fb=- total=6305 ms
+
+[confirm] click 337 261  (risk 1.00 >= 0.6). Run it? [y/N] [ 15.622]   posted: mouse_move(506.2,392.2) mouse_down(506.2,392.2) left mouse_up(506.2,392.2) left
+[ 15.622]   gate: allow risk=1.00 (local, 1 ms) | obs=258 net=65 inf=5982 line=0 disp=18 app=- fb=- total=6322 ms
+[ 17.669] early step_done p=0.50 (0 ms)
+[ 17.670] turn 3: frame #12 age 225 ms, 1280x720, 127 KB -> chatgpt:gpt-6.1-terra
+[ 25.972] cmd 3.1  click 145 32
+[ 25.972] cmd 3.2  wait 1000
+
+[confirm] click 145 32  (risk 1.00 >= 0.6). Run it? [y/N] [ 25.989]   posted: mouse_move(218.2,48.8) mouse_down(218.2,48.8) left mouse_up(218.2,48.8) left
+[ 25.989]   gate: allow risk=1.00 (local, 0 ms) | obs=225 net=71 inf=8232 line=0 disp=17 app=- fb=- total=8546 ms
+[ 26.991]   gate: allow | obs=225 net=71 inf=8232 line=0 disp=1018 app=- fb=- total=9547 ms
+[ 27.759] early step_done p=0.50 (0 ms)
+[ 27.760] turn 4: frame #17 age 128 ms, 1280x720, 107 KB -> chatgpt:gpt-6.1-terra
+[ 36.258] cmd 4.1  click 351 149
+[ 36.258] cmd 4.2  wait 1000
+
+[confirm] click 351 149  (risk 1.00 >= 0.6). Run it? [y/N] [ 36.276]   posted: mouse_move(527.2,224.2) mouse_down(527.2,224.2) left mouse_up(527.2,224.2) left
+[ 36.276]   gate: allow risk=1.00 (local, 0 ms) | obs=128 net=60 inf=8438 line=0 disp=18 app=- fb=- total=8645 ms
+[ 37.277]   gate: allow | obs=128 net=60 inf=8438 line=0 disp=1019 app=- fb=- total=9646 ms
+[ 39.301] early step_done p=0.50 (0 ms)
+[ 39.301] turn 5: frame #23 age 232 ms, 1280x720, 127 KB -> chatgpt:gpt-6.1-terra
+[ 46.067] cmd 5.1  click 145 54
+[ 46.067] cmd 5.2  wait 1000
+
+[confirm] click 145 54  (risk 1.00 >= 0.6). Run it? [y/N] [ 46.083]   posted: mouse_move(218.2,81.8) mouse_down(218.2,81.8) left mouse_up(218.2,81.8) left
+[ 46.083]   gate: allow risk=1.00 (local, 0 ms) | obs=232 net=66 inf=6700 line=0 disp=17 app=- fb=- total=7015 ms
+[ 47.084]   gate: allow | obs=232 net=66 inf=6701 line=0 disp=1018 app=- fb=- total=8016 ms
+[ 48.037] early step_done p=0.50 (0 ms)
+[ 48.038] turn 6: frame #27 age 307 ms, 1280x720, 128 KB -> chatgpt:gpt-6.1-terra
+[ 58.138] cmd 6.1  click 180 167
+[ 58.138] cmd 6.2  wait 1000
+
+[confirm] click 180 167  (risk 1.00 >= 0.6). Run it? [y/N] [ 58.157]   posted: mouse_move(270.8,251.2) mouse_down(270.8,251.2) left mouse_up(270.8,251.2) left
+[ 58.157]   gate: allow risk=1.00 (local, 0 ms) | obs=307 net=64 inf=10036 line=0 disp=19 app=- fb=- total=10427 ms
+[ 59.159]   gate: allow | obs=307 net=64 inf=10036 line=0 disp=1020 app=- fb=- total=11428 ms
+[ 60.734] early step_done p=0.50 (0 ms)
+[ 60.734] turn 7: frame #35 age 268 ms, 1280x720, 124 KB -> chatgpt:gpt-6.1-terra
+[ 69.389] cmd 7.1  inspect 530 105 125 65
+[ 69.478]   gate: allow | obs=268 net=68 inf=8587 line=0 disp=89 app=- fb=- total=9012 ms
+[ 70.550] turn 8: frame #40 age 153 ms, 1280x720, 124 KB -> chatgpt:gpt-6.1-terra
+[ 77.307] cmd 8.1  answer "2026年12月16日人民币汇率中间价：\n- 美元兑人民币：6.7061\n- 欧元兑人民币：7.2133"
+[ 77.307] cmd 8.2  done "已查询人民币汇率中间价。"
+[ 77.307] answer: 52 chars
+[ 77.307]   gate: allow | obs=153 net=63 inf=6695 line=0 disp=0 app=- fb=- total=6911 ms
+[ 77.307]   gate: allow | obs=153 net=63 inf=6695 line=0 disp=0 app=- fb=- total=6912 ms
+[ 79.818] step_done p=0.50 (local, 0 ms)
+[ 79.821] result: done after 8 turn(s), 14 command(s): 已查询人民币汇率中间价。
+
+Per-action clocks (ms): obs=observation net=transport inf=inference line=writing the line disp=dispatch app=app response fb=feedback
+    #  command                               obs    net    inf   line   disp    app     fb  total
+-------------------------------------------------------------------------------------------------
+1.1    click 18 188                          126   2174   5477      0     26     79   1533   7804
+2.1    box 295 250 98 23 "人民币中间价"            258     65   5981      0      0      -      -   6305
+2.2    click 337 261                         258     65   5982      0     18    292   1756   6322
+3.1    click 145 32                          225     71   8232      0     17    117   1653   8546
+3.2    wait 1000                             225     71   8232      0   1018      -      -   9547
+4.1    click 351 149                         128     60   8438      0     18      -      -   8645
+4.2    wait 1000                             128     60   8438      0   1019      -      -   9646
+5.1    click 145 54                          232     66   6700      0     17    121   1833   7015
+5.2    wait 1000                             232     66   6701      0   1018      -      -   8016
+6.1    click 180 167                         307     64  10036      0     19    269   2308  10427
+6.2    wait 1000                             307     64  10036      0   1020      -      -  11428
+7.1    inspect 530 105 125 65                268     68   8587      0     89      -      -   9012
+8.1    answer "2026年12月16日人民币汇率中间价：\n-...    153     63   6695      0      0      -      -   6911
+8.2    done "已查询人民币汇率中间价。"                   153     63   6695      0      0      -      -   6912
+
+capture: 313 grabs, 45 kept by change gate, last grab 53.2 ms, encode 5.1 ms
+log: <test-dir>/runs-freefall/20261216-175928-15ae33.jsonl

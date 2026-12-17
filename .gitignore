@@ -1,0 +1,10 @@
+.DS_Store
+._*
+*.mov
+*.tmp
+*.swp
+__pycache__/
+_incoming/
+rounds/*/skydive/runs/
+rounds/*/freefall/runs/
+rounds/*/*/*-before.png

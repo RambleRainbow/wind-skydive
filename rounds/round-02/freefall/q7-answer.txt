@@ -1,0 +1,2 @@
+# q7 Freefall 答案原文（摘自 q7.log）
+[604.771] result: timeout after 64 turn(s), 179 command(s)

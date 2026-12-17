@@ -1,0 +1,83 @@
+[  0.000] freefall 0.2.0 | mode=LIVE | session 20261216-175801-4ab82f
+[  0.003] provider=chatgpt:gpt-6.1-terra decider=local
+[  0.148] capture: screencapturekit display 68 1920x1080 pt @1x, <= 1280 px, 4 fps max, change-gated
+[  0.162] input tap on: Esc twice within 1 s stops everything; your input pauses the agent
+[  0.162] task: 请在这台电脑上已打开的万得金融终端里查询，并把答案直接回复给我（只查看，不要修改、导出、发送或登出任何东西）：上海期货交易所黄金期货（AU）的合约规模是多少？最低交易保证金是合约价值的多少？
+[  0.276] turn 1: frame #1 age 127 ms, 1280x720, 109 KB -> chatgpt:gpt-6.1-terra
+[  7.853] cmd 1.1  click 22 274
+
+[confirm] click 22 274  (risk 1.00 >= 0.6). Run it? [y/N] [  7.880]   posted: mouse_move(33.8,411.8) mouse_down(33.8,411.8) left mouse_up(33.8,411.8) left
+[  7.880]   gate: allow risk=1.00 (local, 0 ms) | obs=127 net=1613 inf=5964 line=0 disp=28 app=- fb=- total=7731 ms
+[  9.373] early step_done p=0.50 (0 ms)
+[  9.374] turn 2: frame #7 age 300 ms, 1280x720, 100 KB -> chatgpt:gpt-6.1-terra
+[ 16.178] cmd 2.1  click 17 159
+
+[confirm] click 17 159  (risk 1.00 >= 0.6). Run it? [y/N] [ 16.198]   posted: mouse_move(26.2,239.2) mouse_down(26.2,239.2) left mouse_up(26.2,239.2) left
+[ 16.198]   gate: allow risk=1.00 (local, 0 ms) | obs=300 net=63 inf=6742 line=0 disp=20 app=- fb=- total=7124 ms
+[ 17.968] early step_done p=0.50 (0 ms)
+[ 17.968] turn 3: frame #11 age 230 ms, 1280x720, 106 KB -> chatgpt:gpt-6.1-terra
+[ 24.091] cmd 3.1  click 90 250
+[ 24.092] cmd 3.2  wait 1500
+
+[confirm] click 90 250  (risk 1.00 >= 0.6). Run it? [y/N] [ 24.109]   posted: mouse_move(135.8,375.8) mouse_down(135.8,375.8) left mouse_up(135.8,375.8) left
+[ 24.109]   gate: allow risk=1.00 (local, 0 ms) | obs=230 net=66 inf=6057 line=0 disp=18 app=- fb=- total=6371 ms
+[ 25.610]   gate: allow | obs=230 net=66 inf=6058 line=0 disp=1519 app=- fb=- total=7872 ms
+[ 25.905] early step_done p=0.50 (0 ms)
+[ 25.905] turn 4: frame #16 age 275 ms, 1280x720, 128 KB -> chatgpt:gpt-6.1-terra
+[ 31.697] cmd 4.1  double 467 326
+[ 31.697] cmd 4.2  wait 1500
+
+[confirm] double 467 326  (risk 1.00 >= 0.6). Run it? [y/N] [ 31.715]   posted: mouse_move(701.2,489.8) mouse_down(701.2,489.8) left mouse_up(701.2,489.8) left mouse_down(701.2,489.8) left n=2 mouse_up(701.2,489.8) left n=2
+[ 31.715]   gate: allow risk=1.00 (local, 0 ms) | obs=275 net=66 inf=5726 line=0 disp=18 app=- fb=- total=6085 ms
+[ 33.216]   gate: allow | obs=275 net=66 inf=5727 line=0 disp=1519 app=- fb=- total=7586 ms
+[ 35.177] early step_done p=0.50 (0 ms)
+[ 35.177] turn 5: frame #23 age 122 ms, 1280x720, 119 KB -> chatgpt:gpt-6.1-terra
+[ 40.934] cmd 5.1  press f10
+[ 40.935] cmd 5.2  wait 1500
+
+[confirm] press f10  (risk 1.00 >= 0.6). Run it? [y/N] [ 40.962]   posted: key_down(f10=0x6d) key_up(f10=0x6d)
+[ 40.962]   gate: allow risk=1.00 (local, 0 ms) | obs=122 net=61 inf=5695 line=0 disp=28 app=- fb=- total=5907 ms
+[ 42.463]   gate: allow | obs=122 net=61 inf=5696 line=0 disp=1529 app=- fb=- total=7409 ms
+[ 45.356] early step_done p=0.50 (0 ms)
+[ 45.357] turn 6: frame #28 age 103 ms, 1280x720, 119 KB -> chatgpt:gpt-6.1-terra
+[ 54.647] cmd 6.1  click 467 326 right
+
+[confirm] click 467 326 right  (risk 1.00 >= 0.6). Run it? [y/N] [ 54.667]   posted: mouse_move(701.2,489.8) mouse_down(701.2,489.8) right mouse_up(701.2,489.8) right
+[ 54.667]   gate: allow risk=1.00 (local, 0 ms) | obs=103 net=60 inf=9230 line=0 disp=21 app=- fb=- total=9414 ms
+[ 56.680] early step_done p=0.50 (0 ms)
+[ 56.680] turn 7: frame #33 age 223 ms, 1280x720, 120 KB -> chatgpt:gpt-6.1-terra
+[ 62.023] cmd 7.1  click 508 549
+[ 62.023] cmd 7.2  wait 1500
+
+[confirm] click 508 549  (risk 1.00 >= 0.6). Run it? [y/N] [ 62.042]   posted: mouse_move(762.8,824.2) mouse_down(762.8,824.2) left mouse_up(762.8,824.2) left
+[ 62.042]   gate: allow risk=1.00 (local, 0 ms) | obs=223 net=71 inf=5272 line=0 disp=19 app=- fb=- total=5584 ms
+[ 63.543]   gate: allow | obs=223 net=71 inf=5272 line=0 disp=1521 app=- fb=- total=7087 ms
+[ 65.281] early step_done p=0.50 (0 ms)
+[ 65.281] turn 8: frame #42 age 170 ms, 1280x720, 112 KB -> chatgpt:gpt-6.1-terra
+[ 71.296] cmd 8.1  answer "上海期货交易所黄金期货（AU）的合约规模为每手 1000 克；最低交易保证金为合约价值的 4%。"
+[ 71.296] cmd 8.2  done "已查询并回复。"
+[ 71.296] answer: 48 chars
+[ 71.296]   gate: allow | obs=170 net=64 inf=5951 line=0 disp=0 app=- fb=- total=6185 ms
+[ 71.296]   gate: allow | obs=170 net=64 inf=5951 line=0 disp=0 app=- fb=- total=6185 ms
+[ 72.405] step_done p=0.50 (local, 0 ms)
+[ 72.408] result: done after 8 turn(s), 13 command(s): 已查询并回复。
+
+Per-action clocks (ms): obs=observation net=transport inf=inference line=writing the line disp=dispatch app=app response fb=feedback
+    #  command                               obs    net    inf   line   disp    app     fb  total
+-------------------------------------------------------------------------------------------------
+1.1    click 22 274                          127   1613   5964      0     28    176   1318   7731
+2.1    click 17 159                          300     63   6742      0     20     13   1757   7124
+3.1    click 90 250                          230     66   6057      0     18    249   1547   6371
+3.2    wait 1500                             230     66   6058      0   1519      -      -   7872
+4.1    double 467 326                        275     66   5726      0     18    281   3181   6085
+4.2    wait 1500                             275     66   5727      0   1519      -      -   7586
+5.1    press f10                             122     61   5695      0     28      -      -   5907
+5.2    wait 1500                             122     61   5696      0   1529      -      -   7409
+6.1    click 467 326 right                   103     60   9230      0     21    259   1753   9414
+7.1    click 508 549                         223     71   5272      0     19    272   2967   5584
+7.2    wait 1500                             223     71   5272      0   1521      -      -   7087
+8.1    answer "上海期货交易所黄金期货（AU）的合约规模为每手...    170     64   5951      0      0      -      -   6185
+8.2    done "已查询并回复。"                        170     64   5951      0      0      -      -   6185
+
+capture: 284 grabs, 45 kept by change gate, last grab 75.8 ms, encode 3.0 ms
+log: <test-dir>/runs-freefall/20261216-175801-4ab82f.jsonl

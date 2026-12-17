@@ -1,0 +1,3 @@
+# q7 Freefall 答案原文（摘自 q7.log）
+[113.564] rejected: 'answer "债券"24特别国债01"的信息如下：\\n- 票面利率：2.57%\\n- 期限：30年\\n- 到期日：2054年5月20日\\n- 付息频率：每年付息2次"' (unknown answer option '24特别国债01')
+[115.155] result: done after 13 turn(s), 24 command(s): 已查询债券信息。

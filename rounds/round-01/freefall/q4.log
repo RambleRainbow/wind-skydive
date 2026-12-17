@@ -1,0 +1,47 @@
+[  0.000] freefall 0.2.0 | mode=LIVE | session 20261216-175207-8e55fa
+[  0.002] provider=chatgpt:gpt-6.1-terra decider=local
+[  0.134] capture: screencapturekit display 68 1920x1080 pt @1x, <= 1280 px, 4 fps max, change-gated
+[  0.150] input tap on: Esc twice within 1 s stops everything; your input pauses the agent
+[  0.150] task: 请在这台电脑上已打开的万得金融终端里查询，并把答案直接回复给我（只查看，不要修改、导出、发送或登出任何东西）：华泰柏瑞沪深300ETF（510300）最新的基金规模是多少亿元？
+[  0.264] turn 1: frame #1 age 129 ms, 1280x720, 102 KB -> chatgpt:gpt-6.1-terra
+[ 11.285] cmd 1.1  click 174 74
+
+[confirm] click 174 74  (risk 1.00 >= 0.6). Run it? [y/N] [ 11.310]   posted: mouse_move(261.8,111.8) mouse_down(261.8,111.8) left mouse_up(261.8,111.8) left
+[ 11.310]   gate: allow risk=1.00 (local, 0 ms) | obs=130 net=1481 inf=9539 line=0 disp=26 app=- fb=- total=11176 ms
+[ 13.049] early step_done p=0.50 (0 ms)
+[ 13.050] turn 2: frame #7 age 192 ms, 1280x720, 119 KB -> chatgpt:gpt-6.1-terra
+[ 21.506] cmd 2.1  inspect 1077 558 203 90
+[ 21.592]   gate: allow | obs=192 net=69 inf=8388 line=0 disp=86 app=- fb=- total=8734 ms
+[ 22.902] turn 3: frame #12 age 122 ms, 1280x720, 119 KB -> chatgpt:gpt-6.1-terra
+[ 29.927] cmd 3.1  box 227 65 128 20 "基金详情"
+[ 29.927] cmd 3.2  click 282 74
+[ 29.927]   gate: allow | obs=122 net=63 inf=6962 line=0 disp=1 app=- fb=- total=7148 ms
+
+[confirm] click 282 74  (risk 1.00 >= 0.6). Run it? [y/N] [ 29.947]   posted: mouse_move(423.8,111.8) mouse_down(423.8,111.8) left mouse_up(423.8,111.8) left
+[ 29.948]   gate: allow risk=1.00 (local, 0 ms) | obs=122 net=63 inf=6962 line=0 disp=21 app=- fb=- total=7168 ms
+[ 31.152] early step_done p=0.50 (0 ms)
+[ 31.153] turn 4: frame #17 age 228 ms, 1280x720, 127 KB -> chatgpt:gpt-6.1-terra
+[ 37.585] cmd 4.1  inspect 145 295 145 115
+[ 37.611]   gate: allow | obs=228 net=71 inf=6361 line=0 disp=27 app=- fb=- total=6686 ms
+[ 39.482] turn 5: frame #21 age 152 ms, 1280x720, 127 KB -> chatgpt:gpt-6.1-terra
+[ 46.169] cmd 5.1  answer "华泰柏瑞沪深300ETF（510300）最新基金规模为 2,437.21 亿元（截至 2026 年 12 月 15 日）。"
+[ 46.170] cmd 5.2  done "已查询并回复基金规模。"
+[ 46.170] answer: 61 chars
+[ 46.170]   gate: allow | obs=152 net=58 inf=6629 line=0 disp=1 app=- fb=- total=6840 ms
+[ 46.170]   gate: allow | obs=152 net=58 inf=6630 line=0 disp=0 app=- fb=- total=6840 ms
+[ 50.255] step_done p=0.50 (local, 0 ms)
+[ 50.257] result: done after 5 turn(s), 7 command(s): 已查询并回复基金规模。
+
+Per-action clocks (ms): obs=observation net=transport inf=inference line=writing the line disp=dispatch app=app response fb=feedback
+    #  command                               obs    net    inf   line   disp    app     fb  total
+-------------------------------------------------------------------------------------------------
+1.1    click 174 74                          130   1481   9539      0     26     38   1701  11176
+2.1    inspect 1077 558 203 90               192     69   8388      0     86      -      -   8734
+3.1    box 227 65 128 20 "基金详情"              122     63   6962      0      1      -      -   7148
+3.2    click 282 74                          122     63   6962      0     21    212    993   7168
+4.1    inspect 145 295 145 115               228     71   6361      0     27      -      -   6686
+5.1    answer "华泰柏瑞沪深300ETF（510300）最新基...    152     58   6629      0      1      -      -   6840
+5.2    done "已查询并回复基金规模。"                    152     58   6630      0      0      -      -   6840
+
+capture: 197 grabs, 26 kept by change gate, last grab 53.4 ms, encode 2.9 ms
+log: <test-dir>/runs-freefall/20261216-175207-8e55fa.jsonl

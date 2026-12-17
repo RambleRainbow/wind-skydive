@@ -1,0 +1,591 @@
+start 2026-12-17 08:40:20
+[  0.001] freefall 0.2.0 | mode=LIVE | session 20261217-084020-4756ed
+[  0.002] provider=chatgpt:gpt-6.1-terra decider=local
+[  0.132] capture: screencapturekit display 70 1920x1080 pt @1x, <= 1280 px, 4 fps max, change-gated
+[  0.147] input tap on: Esc twice within 1 s stops everything; your input pauses the agent
+[  0.147] task: 在万得里查：申万钢铁行业（申万2021版一级行业）上市公司中，2026年前三季度归属母公司股东的净利润为负的有几家？合计亏损多少？亏得最多的是哪家、亏多少？（同一公司的A股/B股只算一次）不要使用万得自带的 AI 助手 Alice。
+[  0.260] turn 1: frame #1 age 128 ms, 1280x720, 113 KB -> chatgpt:gpt-6.1-terra
+[  9.700] cmd 1.1  click 329 328
+[  9.727]   posted: mouse_move(494.2,492.8) mouse_down(494.2,492.8) left mouse_up(494.2,492.8) left
+[  9.727]   gate: allow risk=0.00 (local, 0 ms) | obs=128 net=1908 inf=7531 line=0 disp=27 app=- fb=- total=9595 ms
+[ 11.383] early step_done p=0.50 (0 ms)
+[ 11.384] turn 2: frame #8 age 294 ms, 1280x720, 119 KB -> chatgpt:gpt-6.1-terra
+[ 16.745] cmd 2.1  double 145 396
+[ 16.745] cmd 2.2  wait 1500
+[ 16.762]   posted: mouse_move(218.2,594.8) mouse_down(218.2,594.8) left mouse_up(218.2,594.8) left mouse_down(218.2,594.8) left n=2 mouse_up(218.2,594.8) left n=2
+[ 16.762]   gate: allow risk=0.00 (local, 1 ms) | obs=294 net=61 inf=5300 line=0 disp=18 app=- fb=- total=5673 ms
+[ 18.264]   gate: allow | obs=294 net=61 inf=5300 line=0 disp=1519 app=- fb=- total=7174 ms
+[ 20.171] early step_done p=0.50 (0 ms)
+[ 20.172] turn 3: frame #14 age 162 ms, 1280x720, 121 KB -> chatgpt:gpt-6.1-terra
+[ 25.629] cmd 3.1  click 55 642
+[ 25.629] cmd 3.2  wait 1500
+[ 25.648]   posted: mouse_move(83.2,963.8) mouse_down(83.2,963.8) left mouse_up(83.2,963.8) left
+[ 25.648]   gate: allow risk=0.00 (local, 1 ms) | obs=162 net=66 inf=5392 line=0 disp=19 app=- fb=- total=5638 ms
+[ 27.149]   gate: allow | obs=162 net=66 inf=5392 line=0 disp=1520 app=- fb=- total=7140 ms
+[ 28.652] early step_done p=0.50 (0 ms)
+[ 28.652] turn 4: frame #19 age 227 ms, 1280x720, 125 KB -> chatgpt:gpt-6.1-terra
+[ 35.322] cmd 4.1  drag 461 499 461 260
+[ 35.322] cmd 4.2  wait 1000
+[ 35.496]   posted: mouse_move(692.2,749.2) mouse_down(692.2,749.2) left mouse_drag(692.2,704.4) left mouse_drag(692.2,659.6) left mouse_drag(692.2,614.8) left mouse_drag(692.2,570.0) left mouse_drag(692.2,525.2) left mouse_drag(692.2,480.4) left mouse_drag(692.2,435.6) left mouse_drag(692.2,390.8) left mouse_up(692.2,390.8) left
+[ 35.496]   gate: allow risk=0.00 (local, 1 ms) | obs=227 net=71 inf=6599 line=0 disp=175 app=- fb=- total=7071 ms
+[ 36.498]   gate: allow | obs=227 net=71 inf=6599 line=0 disp=1176 app=- fb=- total=8073 ms
+[ 38.443] early step_done p=0.50 (0 ms)
+[ 38.443] turn 5: frame #24 age 333 ms, 1280x720, 125 KB -> chatgpt:gpt-6.1-terra
+[ 48.052] cmd 5.1  click 351 512 right
+[ 48.052] cmd 5.2  wait 1000
+[ 48.071]   posted: mouse_move(527.2,768.8) mouse_down(527.2,768.8) right mouse_up(527.2,768.8) right
+[ 48.071]   gate: allow risk=0.00 (local, 1 ms) | obs=333 net=62 inf=9546 line=0 disp=19 app=- fb=- total=9961 ms
+[ 49.073]   gate: allow | obs=333 net=62 inf=9547 line=0 disp=1020 app=- fb=- total=10962 ms
+[ 51.151] early step_done p=0.50 (0 ms)
+[ 51.152] turn 6: frame #30 age 299 ms, 1280x720, 125 KB -> chatgpt:gpt-6.1-terra
+[ 56.056] cmd 6.1  click 385 520
+[ 56.056] cmd 6.2  wait 1000
+[ 56.074]   posted: mouse_move(578.2,780.8) mouse_down(578.2,780.8) left mouse_up(578.2,780.8) left
+[ 56.074]   gate: allow risk=0.00 (local, 1 ms) | obs=299 net=62 inf=4843 line=0 disp=18 app=- fb=- total=5221 ms
+[ 57.075]   gate: allow | obs=299 net=62 inf=4843 line=0 disp=1019 app=- fb=- total=6222 ms
+[ 57.075] early step_done p=0.50 (0 ms)
+[ 57.075] turn 7: frame #34 age 111 ms, 1280x720, 117 KB -> chatgpt:gpt-6.1-terra
+[ 62.471] cmd 7.1  click 437 122
+[ 62.471] cmd 7.2  wait 1000
+[ 62.471] cmd 7.3  box 16 476 90 21 "行业成分"
+[ 62.471] cmd 7.4  click 57 486
+[ 62.471] cmd 7.5  wait 1000
+[ 62.489]   posted: mouse_move(656.2,183.8) mouse_down(656.2,183.8) left mouse_up(656.2,183.8) left
+[ 62.489]   gate: allow risk=0.00 (local, 1 ms) | obs=111 net=58 inf=5338 line=0 disp=19 app=- fb=- total=5525 ms
+[ 63.490]   gate: allow | obs=111 net=58 inf=5338 line=0 disp=1020 app=- fb=- total=6526 ms
+[ 63.491]   gate: allow | obs=111 net=58 inf=5338 line=0 disp=1020 app=- fb=- total=6526 ms
+[ 63.507]   posted: mouse_move(86.2,729.8) mouse_down(86.2,729.8) left mouse_up(86.2,729.8) left
+[ 63.507]   gate: allow risk=0.00 (local, 1 ms) | obs=111 net=58 inf=5338 line=0 disp=1036 app=- fb=- total=6542 ms
+[ 64.508]   gate: allow | obs=111 net=58 inf=5339 line=0 disp=2037 app=- fb=- total=7544 ms
+[ 66.009] early step_done p=0.50 (0 ms)
+[ 66.010] turn 8: frame #38 age 126 ms, 1280x720, 125 KB -> chatgpt:gpt-6.1-terra
+[ 74.109] cmd 8.1  click 406 513 right
+[ 74.109] cmd 8.2  wait 1000
+[ 74.126]   posted: mouse_move(609.8,770.2) mouse_down(609.8,770.2) right mouse_up(609.8,770.2) right
+[ 74.126]   gate: allow risk=0.00 (local, 1 ms) | obs=126 net=2281 inf=5819 line=0 disp=17 app=- fb=- total=8242 ms
+[ 75.127]   gate: allow | obs=126 net=2281 inf=5819 line=0 disp=1018 app=- fb=- total=9244 ms
+[ 77.143] early step_done p=0.50 (0 ms)
+[ 77.143] turn 9: frame #44 age 294 ms, 1280x720, 125 KB -> chatgpt:gpt-6.1-terra
+[ 87.033] cmd 9.1  click 445 522
+[ 87.033] cmd 9.2  wait 1000
+[ 87.052]   posted: mouse_move(668.2,783.8) mouse_down(668.2,783.8) left mouse_up(668.2,783.8) left
+[ 87.052]   gate: allow risk=0.00 (local, 1 ms) | obs=294 net=61 inf=9828 line=0 disp=19 app=- fb=- total=10202 ms
+[ 88.054]   gate: allow | obs=294 net=61 inf=9828 line=0 disp=1020 app=- fb=- total=11204 ms
+[ 91.014] early step_done p=0.50 (0 ms)
+[ 91.014] turn 10: frame #51 age 146 ms, 1280x720, 126 KB -> chatgpt:gpt-6.1-terra
+[ 96.602] cmd 10.1  click 503 435
+[ 96.602] cmd 10.2  type "归属母公司股东的净利润"
+[ 96.602] cmd 10.3  wait 1000
+[ 96.620]   posted: mouse_move(755.2,653.2) mouse_down(755.2,653.2) left mouse_up(755.2,653.2) left
+[ 96.620]   gate: allow risk=0.00 (local, 1 ms) | obs=146 net=64 inf=5524 line=0 disp=18 app=- fb=- total=5752 ms
+[ 96.646]   posted: unicode('归属母公司股东的净利润')
+[ 96.646]   gate: allow risk=0.00 (local, 1 ms) | obs=146 net=64 inf=5524 line=0 disp=44 app=- fb=- total=5778 ms
+[ 97.647]   gate: allow | obs=146 net=64 inf=5524 line=0 disp=1045 app=- fb=- total=6779 ms
+[ 99.286] early step_done p=0.50 (0 ms)
+[ 99.286] turn 11: frame #55 age 263 ms, 1280x720, 126 KB -> chatgpt:gpt-6.1-terra
+[105.046] cmd 11.1  press cmd+a
+[105.046] cmd 11.2  type "净利润"
+[105.046] cmd 11.3  wait 1000
+[105.060]   posted: key_down(cmd=0x37) flags=0x100000 key_down(a=0x00) flags=0x100000 key_up(a=0x00) flags=0x100000 key_up(cmd=0x37)
+[105.060]   gate: allow | obs=263 net=69 inf=5691 line=0 disp=14 app=- fb=- total=6037 ms
+[105.067]   posted: unicode('净利润')
+[105.067]   gate: allow risk=0.00 (local, 1 ms) | obs=263 net=69 inf=5691 line=0 disp=20 app=- fb=- total=6044 ms
+[106.068]   gate: allow | obs=263 net=69 inf=5691 line=0 disp=1022 app=- fb=- total=7045 ms
+[108.408] early step_done p=0.50 (0 ms)
+[108.408] turn 12: frame #60 age 208 ms, 1280x720, 127 KB -> chatgpt:gpt-6.1-terra
+[114.570] cmd 12.1  press cmd+a
+[114.570] cmd 12.2  type "归母净利润"
+[114.570] cmd 12.3  wait 1000
+[114.574]   posted: key_down(cmd=0x37) flags=0x100000 key_down(a=0x00) flags=0x100000 key_up(a=0x00) flags=0x100000 key_up(cmd=0x37)
+[114.574]   gate: allow | obs=208 net=67 inf=6095 line=0 disp=4 app=- fb=- total=6374 ms
+[114.581]   posted: unicode('归母净利润')
+[114.581]   gate: allow risk=0.00 (local, 1 ms) | obs=208 net=67 inf=6096 line=0 disp=11 app=- fb=- total=6381 ms
+[115.582]   gate: allow | obs=208 net=67 inf=6096 line=0 disp=1011 app=- fb=- total=7381 ms
+[117.640] early step_done p=0.50 (0 ms)
+[117.640] turn 13: frame #64 age 261 ms, 1280x720, 127 KB -> chatgpt:gpt-6.1-terra
+[123.180] cmd 13.1  click 501 387
+[123.181] cmd 13.2  click 621 260
+[123.181] cmd 13.3  wait 1000
+[123.198]   posted: mouse_move(752.2,581.2) mouse_down(752.2,581.2) left mouse_up(752.2,581.2) left
+[123.199]   gate: allow risk=0.00 (local, 1 ms) | obs=261 net=72 inf=5468 line=0 disp=18 app=- fb=- total=5820 ms
+[123.215]   posted: mouse_move(932.2,390.8) mouse_down(932.2,390.8) left mouse_up(932.2,390.8) left
+[123.216]   gate: allow risk=0.00 (local, 1 ms) | obs=261 net=72 inf=5468 line=0 disp=35 app=- fb=- total=5837 ms
+[124.217]   gate: allow | obs=261 net=72 inf=5468 line=0 disp=1036 app=- fb=- total=6838 ms
+[125.855] early step_done p=0.50 (0 ms)
+[125.855] turn 14: frame #68 age 320 ms, 1280x720, 127 KB -> chatgpt:gpt-6.1-terra
+[131.954] cmd 14.1  double 504 387
+[131.954] cmd 14.2  wait 1000
+[131.972]   posted: mouse_move(756.8,581.2) mouse_down(756.8,581.2) left mouse_up(756.8,581.2) left mouse_down(756.8,581.2) left n=2 mouse_up(756.8,581.2) left n=2
+[131.972]   gate: allow risk=0.00 (local, 1 ms) | obs=320 net=61 inf=6038 line=0 disp=18 app=- fb=- total=6437 ms
+[132.973]   gate: allow | obs=320 net=61 inf=6038 line=0 disp=1019 app=- fb=- total=7438 ms
+[134.914] early step_done p=0.50 (0 ms)
+[134.914] turn 15: frame #73 age 197 ms, 1280x720, 129 KB -> chatgpt:gpt-6.1-terra
+[142.040] cmd 15.1  click 503 166
+[142.040] cmd 15.2  click 621 259
+[142.040] cmd 15.3  click 742 468
+[142.040] cmd 15.4  wait 1000
+[142.059]   posted: mouse_move(755.2,249.8) mouse_down(755.2,249.8) left mouse_up(755.2,249.8) left
+[142.059]   gate: allow risk=0.00 (local, 1 ms) | obs=197 net=70 inf=7056 line=0 disp=19 app=- fb=- total=7343 ms
+[142.075]   posted: mouse_move(932.2,389.2) mouse_down(932.2,389.2) left mouse_up(932.2,389.2) left
+[142.075]   gate: allow risk=0.00 (local, 1 ms) | obs=197 net=70 inf=7057 line=0 disp=35 app=- fb=- total=7359 ms
+[142.091]   posted: mouse_move(1113.8,702.8) mouse_down(1113.8,702.8) left mouse_up(1113.8,702.8) left
+[142.091]   gate: allow risk=0.00 (local, 1 ms) | obs=197 net=70 inf=7057 line=0 disp=50 app=- fb=- total=7374 ms
+[143.092]   gate: allow | obs=197 net=70 inf=7057 line=0 disp=1052 app=- fb=- total=8376 ms
+[143.762] early step_done p=0.50 (0 ms)
+[143.762] turn 16: frame #77 age 130 ms, 1280x720, 125 KB -> chatgpt:gpt-6.1-terra
+[150.373] cmd 16.1  click 485 513 right
+[150.373] cmd 16.2  wait 1000
+[150.391]   posted: mouse_move(728.2,770.2) mouse_down(728.2,770.2) right mouse_up(728.2,770.2) right
+[150.391]   gate: allow risk=0.00 (local, 1 ms) | obs=130 net=59 inf=6552 line=0 disp=18 app=- fb=- total=6759 ms
+[151.392]   gate: allow | obs=130 net=59 inf=6552 line=0 disp=1019 app=- fb=- total=7760 ms
+[153.282] early step_done p=0.50 (0 ms)
+[153.283] turn 17: frame #82 age 220 ms, 1280x720, 125 KB -> chatgpt:gpt-6.1-terra
+[159.302] cmd 17.1  click 520 523
+[159.302] cmd 17.2  wait 1000
+[159.320]   posted: mouse_move(780.8,785.2) mouse_down(780.8,785.2) left mouse_up(780.8,785.2) left
+[159.320]   gate: allow risk=0.00 (local, 1 ms) | obs=220 net=70 inf=5950 line=0 disp=18 app=- fb=- total=6258 ms
+[160.321]   gate: allow | obs=220 net=70 inf=5950 line=0 disp=1019 app=- fb=- total=7259 ms
+[160.619] early step_done p=0.50 (0 ms)
+[160.619] turn 18: frame #86 age 174 ms, 1280x720, 122 KB -> chatgpt:gpt-6.1-terra
+[166.624] cmd 18.1  inspect 427 110 426 382
+[166.720]   gate: allow | obs=174 net=66 inf=5939 line=0 disp=96 app=- fb=- total=6274 ms
+[168.472] turn 19: frame #90 age 119 ms, 1280x720, 126 KB -> chatgpt:gpt-6.1-terra
+[174.740] cmd 19.1  click 496 435
+[174.740] cmd 19.2  type "归属母公司股东的净利润"
+[174.740] cmd 19.3  wait 1000
+[174.759]   posted: mouse_move(744.8,653.2) mouse_down(744.8,653.2) left mouse_up(744.8,653.2) left
+[174.759]   gate: allow risk=0.00 (local, 2 ms) | obs=119 net=59 inf=6208 line=0 disp=19 app=- fb=- total=6406 ms
+[174.764]   posted: unicode('归属母公司股东的净利润')
+[174.764]   gate: allow risk=0.00 (local, 2 ms) | obs=119 net=59 inf=6209 line=0 disp=24 app=- fb=- total=6411 ms
+[175.765]   gate: allow | obs=119 net=59 inf=6209 line=0 disp=1025 app=- fb=- total=7412 ms
+[178.172] early step_done p=0.50 (0 ms)
+[178.172] turn 20: frame #94 age 126 ms, 1280x720, 127 KB -> chatgpt:gpt-6.1-terra
+[183.915] cmd 20.1  click 502 436
+[183.915] cmd 20.2  press cmd+a
+[183.915] cmd 20.3  type "归属母公司"
+[183.915] cmd 20.4  wait 1000
+[183.934]   posted: mouse_move(753.8,654.8) mouse_down(753.8,654.8) left mouse_up(753.8,654.8) left
+[183.943]   gate: allow risk=0.00 (local, 1 ms) | obs=126 net=60 inf=5683 line=0 disp=19 app=- fb=- total=5888 ms
+[183.947]   posted: key_down(cmd=0x37) flags=0x100000 key_down(a=0x00) flags=0x100000 key_up(a=0x00) flags=0x100000 key_up(cmd=0x37)
+[183.947]   gate: allow | obs=126 net=60 inf=5683 line=0 disp=32 app=- fb=- total=5901 ms
+[183.952]   posted: unicode('归属母公司')
+[183.952]   gate: allow risk=0.00 (local, 2 ms) | obs=126 net=60 inf=5683 line=0 disp=37 app=- fb=- total=5906 ms
+[184.953]   gate: allow | obs=126 net=60 inf=5683 line=0 disp=1038 app=- fb=- total=6907 ms
+[188.400] early step_done p=0.50 (0 ms)
+[188.401] turn 21: frame #99 age 172 ms, 1280x720, 127 KB -> chatgpt:gpt-6.1-terra
+[194.328] cmd 21.1  press cmd+a
+[194.328] cmd 21.2  type "净利润"
+[194.328] cmd 21.3  wait 1000
+[194.330]   posted: key_down(cmd=0x37) flags=0x100000 key_down(a=0x00) flags=0x100000 key_up(a=0x00) flags=0x100000 key_up(cmd=0x37)
+[194.330]   gate: allow | obs=172 net=68 inf=5860 line=0 disp=2 app=- fb=- total=6101 ms
+[194.337]   posted: unicode('净利润')
+[194.337]   gate: allow risk=0.00 (local, 1 ms) | obs=172 net=68 inf=5860 line=0 disp=9 app=- fb=- total=6108 ms
+[195.339]   gate: allow | obs=172 net=68 inf=5860 line=0 disp=1010 app=- fb=- total=7110 ms
+[196.879] early step_done p=0.50 (0 ms)
+[196.880] turn 22: frame #104 age 241 ms, 1280x720, 127 KB -> chatgpt:gpt-6.1-terra
+[202.841] cmd 22.1  inspect 440 370 140 76
+[202.847]   gate: allow | obs=241 net=71 inf=5890 line=0 disp=7 app=- fb=- total=6209 ms
+[205.599] turn 23: frame #108 age 295 ms, 1280x720, 127 KB -> chatgpt:gpt-6.1-terra
+[211.915] cmd 23.1  click 493 388
+[211.915] cmd 23.2  click 620 260
+[211.915] cmd 23.3  wait 1000
+[211.933]   posted: mouse_move(740.2,582.8) mouse_down(740.2,582.8) left mouse_up(740.2,582.8) left
+[211.933]   gate: allow risk=0.00 (local, 1 ms) | obs=295 net=60 inf=6256 line=0 disp=18 app=- fb=- total=6630 ms
+[211.950]   posted: mouse_move(930.8,390.8) mouse_down(930.8,390.8) left mouse_up(930.8,390.8) left
+[211.950]   gate: allow risk=0.00 (local, 2 ms) | obs=295 net=60 inf=6256 line=0 disp=35 app=- fb=- total=6646 ms
+[212.951]   gate: allow | obs=295 net=60 inf=6256 line=0 disp=1036 app=- fb=- total=7648 ms
+[214.529] early step_done p=0.50 (0 ms)
+[214.530] turn 24: frame #112 age 302 ms, 1280x720, 127 KB -> chatgpt:gpt-6.1-terra
+[220.612] cmd 24.1  inspect 440 375 150 55
+[220.622]   gate: allow | obs=302 net=59 inf=6024 line=0 disp=10 app=- fb=- total=6394 ms
+[224.636] turn 25: frame #117 age 209 ms, 1280x720, 127 KB -> chatgpt:gpt-6.1-terra
+[233.069] cmd 25.1  double 500 387
+[233.070] cmd 25.2  wait 1000
+[233.089]   posted: mouse_move(750.8,581.2) mouse_down(750.8,581.2) left mouse_up(750.8,581.2) left mouse_down(750.8,581.2) left n=2 mouse_up(750.8,581.2) left n=2
+[233.089]   gate: allow risk=0.00 (local, 1 ms) | obs=209 net=55 inf=8379 line=0 disp=20 app=- fb=- total=8662 ms
+[234.090]   gate: allow | obs=209 net=55 inf=8379 line=0 disp=1020 app=- fb=- total=9664 ms
+[235.699] early step_done p=0.50 (0 ms)
+[235.700] turn 26: frame #123 age 322 ms, 1280x720, 128 KB -> chatgpt:gpt-6.1-terra
+[241.708] cmd 26.1  click 499 168
+[241.709] cmd 26.2  click 620 260
+[241.709] cmd 26.3  wait 1000
+[241.727]   posted: mouse_move(749.2,252.8) mouse_down(749.2,252.8) left mouse_up(749.2,252.8) left
+[241.727]   gate: allow risk=0.00 (local, 1 ms) | obs=322 net=62 inf=5946 line=0 disp=19 app=- fb=- total=6350 ms
+[241.743]   posted: mouse_move(930.8,390.8) mouse_down(930.8,390.8) left mouse_up(930.8,390.8) left
+[241.743]   gate: allow risk=0.00 (local, 1 ms) | obs=322 net=62 inf=5947 line=0 disp=34 app=- fb=- total=6366 ms
+[242.745]   gate: allow | obs=322 net=62 inf=5947 line=0 disp=1036 app=- fb=- total=7368 ms
+[246.424] early step_done p=0.50 (0 ms)
+[246.425] turn 27: frame #128 age 86 ms, 1280x720, 129 KB -> chatgpt:gpt-6.1-terra
+[253.459] cmd 27.1  inspect 425 140 410 290
+[253.474]   gate: allow | obs=86 net=60 inf=6974 line=0 disp=15 app=- fb=- total=7136 ms
+[255.914] turn 28: frame #133 age 149 ms, 1280x720, 129 KB -> chatgpt:gpt-6.1-terra
+[262.420] cmd 28.1  click 744 468
+[262.420] cmd 28.2  wait 1000
+[262.437]   posted: mouse_move(1116.8,702.8) mouse_down(1116.8,702.8) left mouse_up(1116.8,702.8) left
+[262.437]   gate: allow risk=0.00 (local, 1 ms) | obs=149 net=65 inf=6441 line=0 disp=18 app=- fb=- total=6672 ms
+[263.438]   gate: allow | obs=149 net=65 inf=6441 line=0 disp=1019 app=- fb=- total=7674 ms
+[263.698] early step_done p=0.50 (0 ms)
+[263.698] turn 29: frame #137 age 285 ms, 1280x720, 125 KB -> chatgpt:gpt-6.1-terra
+[269.797] cmd 29.1  click 151 514 right
+[269.798] cmd 29.2  wait 1000
+[269.817]   posted: mouse_move(227.2,771.8) mouse_down(227.2,771.8) right mouse_up(227.2,771.8) right
+[269.817]   gate: allow risk=0.00 (local, 2 ms) | obs=285 net=60 inf=6039 line=0 disp=20 app=- fb=- total=6403 ms
+[270.817]   gate: allow | obs=285 net=60 inf=6040 line=0 disp=1019 app=- fb=- total=7404 ms
+[272.480] early step_done p=0.50 (0 ms)
+[272.480] turn 30: frame #141 age 141 ms, 1280x720, 126 KB -> chatgpt:gpt-6.1-terra
+[278.065] cmd 30.1  click 184 524
+[278.065] cmd 30.2  wait 1000
+[278.083]   posted: mouse_move(276.8,786.8) mouse_down(276.8,786.8) left mouse_up(276.8,786.8) left
+[278.083]   gate: allow risk=0.00 (local, 1 ms) | obs=141 net=63 inf=5522 line=0 disp=18 app=- fb=- total=5744 ms
+[279.085]   gate: allow | obs=141 net=63 inf=5523 line=0 disp=1019 app=- fb=- total=6746 ms
+[281.744] early step_done p=0.50 (0 ms)
+[281.744] turn 31: frame #146 age 236 ms, 1280x720, 127 KB -> chatgpt:gpt-6.1-terra
+[287.743] cmd 31.1  click 505 435
+[287.743] cmd 31.2  type "归属母公司股东的净利润"
+[287.743] cmd 31.3  wait 1000
+[287.761]   posted: mouse_move(758.2,653.2) mouse_down(758.2,653.2) left mouse_up(758.2,653.2) left
+[287.761]   gate: allow risk=0.00 (local, 1 ms) | obs=236 net=68 inf=5932 line=0 disp=18 app=- fb=- total=6253 ms
+[287.766]   posted: unicode('归属母公司股东的净利润')
+[287.766]   gate: allow risk=0.00 (local, 1 ms) | obs=236 net=68 inf=5932 line=0 disp=23 app=- fb=- total=6258 ms
+[288.767]   gate: allow | obs=236 net=68 inf=5932 line=0 disp=1024 app=- fb=- total=7260 ms
+[290.573] early step_done p=0.50 (0 ms)
+[290.574] turn 32: frame #150 age 144 ms, 1280x720, 128 KB -> chatgpt:gpt-6.1-terra
+[296.777] cmd 32.1  press cmd+a
+[296.777] cmd 32.2  type "净利润"
+[296.778] cmd 32.3  wait 1000
+[296.779]   posted: key_down(cmd=0x37) flags=0x100000 key_down(a=0x00) flags=0x100000 key_up(a=0x00) flags=0x100000 key_up(cmd=0x37)
+[296.780]   gate: allow | obs=144 net=63 inf=6140 line=0 disp=2 app=- fb=- total=6350 ms
+[296.787]   posted: unicode('净利润')
+[296.787]   gate: allow risk=0.00 (local, 1 ms) | obs=144 net=63 inf=6141 line=0 disp=9 app=- fb=- total=6357 ms
+[297.788]   gate: allow | obs=144 net=63 inf=6141 line=0 disp=1011 app=- fb=- total=7359 ms
+[299.874] early step_done p=0.50 (0 ms)
+[299.875] turn 33: frame #155 age 266 ms, 1280x720, 128 KB -> chatgpt:gpt-6.1-terra
+[306.647] cmd 33.1  inspect 440 375 140 55
+[306.679]   gate: allow | obs=266 net=69 inf=6704 line=0 disp=33 app=- fb=- total=7071 ms
+[309.610] turn 34: frame #160 age 311 ms, 1280x720, 128 KB -> chatgpt:gpt-6.1-terra
+[317.990] cmd 34.1  click 505 386
+[317.990] cmd 34.2  click 621 260
+[317.990] cmd 34.3  wait 1000
+[318.007]   posted: mouse_move(758.2,579.8) mouse_down(758.2,579.8) left mouse_up(758.2,579.8) left
+[318.007]   gate: allow risk=0.00 (local, 1 ms) | obs=311 net=62 inf=8318 line=0 disp=18 app=- fb=- total=8708 ms
+[318.023]   posted: mouse_move(932.2,390.8) mouse_down(932.2,390.8) left mouse_up(932.2,390.8) left
+[318.023]   gate: allow risk=0.00 (local, 1 ms) | obs=311 net=62 inf=8318 line=0 disp=34 app=- fb=- total=8724 ms
+[319.024]   gate: allow | obs=311 net=62 inf=8318 line=0 disp=1035 app=- fb=- total=9725 ms
+[320.728] early step_done p=0.50 (0 ms)
+[320.728] turn 35: frame #165 age 219 ms, 1280x720, 129 KB -> chatgpt:gpt-6.1-terra
+[326.907] cmd 35.1  inspect 440 375 140 60
+[326.920]   gate: allow | obs=219 net=70 inf=6109 line=0 disp=14 app=- fb=- total=6411 ms
+[330.128] turn 36: frame #170 age 191 ms, 1280x720, 129 KB -> chatgpt:gpt-6.1-terra
+[337.866] cmd 36.1  double 502 386
+[337.867] cmd 36.2  wait 1000
+[337.885]   posted: mouse_move(753.8,579.8) mouse_down(753.8,579.8) left mouse_up(753.8,579.8) left mouse_down(753.8,579.8) left n=2 mouse_up(753.8,579.8) left n=2
+[337.885]   gate: allow risk=0.00 (local, 1 ms) | obs=191 net=71 inf=7668 line=0 disp=18 app=- fb=- total=7949 ms
+[338.886]   gate: allow | obs=191 net=71 inf=7668 line=0 disp=1019 app=- fb=- total=8950 ms
+[340.886] early step_done p=0.50 (0 ms)
+[340.887] turn 37: frame #175 age 241 ms, 1280x720, 131 KB -> chatgpt:gpt-6.1-terra
+[409.890] cmd 37.1  click 500 167
+[409.893] cmd 37.2  click 622 260
+[409.893] cmd 37.3  wait 1000
+[409.911]   posted: mouse_move(750.8,251.2) mouse_down(750.8,251.2) left mouse_up(750.8,251.2) left
+[409.911]   gate: allow risk=0.00 (local, 1 ms) | obs=241 net=2070 inf=66934 line=0 disp=21 app=- fb=- total=69265 ms
+[409.927]   posted: mouse_move(933.8,390.8) mouse_down(933.8,390.8) left mouse_up(933.8,390.8) left
+[409.927]   gate: allow risk=0.00 (local, 1 ms) | obs=241 net=2070 inf=66937 line=0 disp=34 app=- fb=- total=69282 ms
+[410.929]   gate: allow | obs=241 net=2070 inf=66938 line=0 disp=1036 app=- fb=- total=70283 ms
+[415.237] early step_done p=0.50 (0 ms)
+[415.238] turn 38: frame #212 age 169 ms, 1280x720, 131 KB -> chatgpt:gpt-6.1-terra
+[421.032] cmd 38.1  click 744 468
+[421.032] cmd 38.2  wait 1000
+[421.049]   posted: mouse_move(1116.8,702.8) mouse_down(1116.8,702.8) left mouse_up(1116.8,702.8) left
+[421.049]   gate: allow risk=0.00 (local, 1 ms) | obs=169 net=82 inf=5712 line=0 disp=18 app=- fb=- total=5981 ms
+[422.051]   gate: allow | obs=169 net=82 inf=5712 line=0 disp=1019 app=- fb=- total=6982 ms
+[422.225] early step_done p=0.50 (0 ms)
+[422.225] turn 39: frame #215 age 274 ms, 1280x720, 127 KB -> chatgpt:gpt-6.1-terra
+[429.220] cmd 39.1  click 379 513 right
+[429.220] cmd 39.2  wait 1000
+[429.237]   posted: mouse_move(569.2,770.2) mouse_down(569.2,770.2) right mouse_up(569.2,770.2) right
+[429.237]   gate: allow risk=0.00 (local, 1 ms) | obs=274 net=63 inf=6932 line=0 disp=18 app=- fb=- total=7286 ms
+[430.239]   gate: allow | obs=274 net=63 inf=6932 line=0 disp=1019 app=- fb=- total=8288 ms
+[431.740] early step_done p=0.50 (0 ms)
+[431.740] turn 40: frame #220 age 105 ms, 1280x720, 127 KB -> chatgpt:gpt-6.1-terra
+[437.026] cmd 40.1  click 415 523
+[437.026] cmd 40.2  wait 1000
+[437.043]   posted: mouse_move(623.2,785.2) mouse_down(623.2,785.2) left mouse_up(623.2,785.2) left
+[437.043]   gate: allow risk=0.00 (local, 1 ms) | obs=106 net=62 inf=5223 line=0 disp=17 app=- fb=- total=5408 ms
+[438.043]   gate: allow | obs=106 net=62 inf=5224 line=0 disp=1017 app=- fb=- total=6408 ms
+[438.048] early step_done p=0.50 (0 ms)
+[438.049] turn 41: frame #224 age 297 ms, 1280x720, 124 KB -> chatgpt:gpt-6.1-terra
+[444.561] cmd 41.1  click 611 468
+[444.561] cmd 41.2  wait 1000
+[444.579]   posted: mouse_move(917.2,702.8) mouse_down(917.2,702.8) left mouse_up(917.2,702.8) left
+[444.580]   gate: allow risk=0.00 (local, 1 ms) | obs=296 net=57 inf=6455 line=0 disp=19 app=- fb=- total=6828 ms
+[445.581]   gate: allow | obs=296 net=57 inf=6455 line=0 disp=1020 app=- fb=- total=7829 ms
+[447.431] early step_done p=0.50 (0 ms)
+[447.431] turn 42: frame #228 age 248 ms, 1280x720, 129 KB -> chatgpt:gpt-6.1-terra
+[453.714] cmd 42.1  click 443 200
+[453.714] cmd 42.2  wait 1000
+[453.732]   posted: mouse_move(665.2,300.8) mouse_down(665.2,300.8) left mouse_up(665.2,300.8) left
+[453.732]   gate: allow risk=0.00 (local, 1 ms) | obs=248 net=70 inf=6213 line=0 disp=18 app=- fb=- total=6550 ms
+[454.733]   gate: allow | obs=248 net=70 inf=6214 line=0 disp=1019 app=- fb=- total=7551 ms
+[457.174] early step_done p=0.50 (0 ms)
+[457.174] turn 43: frame #233 age 307 ms, 1280x720, 130 KB -> chatgpt:gpt-6.1-terra
+[466.486] cmd 43.1  click 452 247
+[466.487] cmd 43.2  wait 1000
+[466.505]   posted: mouse_move(678.8,371.2) mouse_down(678.8,371.2) left mouse_up(678.8,371.2) left
+[466.505]   gate: allow risk=0.00 (local, 1 ms) | obs=307 net=63 inf=9249 line=0 disp=19 app=- fb=- total=9638 ms
+[467.506]   gate: allow | obs=307 net=63 inf=9250 line=0 disp=1020 app=- fb=- total=10639 ms
+[469.254] early step_done p=0.50 (0 ms)
+[469.254] turn 44: frame #239 age 162 ms, 1280x720, 131 KB -> chatgpt:gpt-6.1-terra
+[475.503] cmd 44.1  click 495 312
+[475.503] cmd 44.2  click 622 259
+[475.503] cmd 44.3  wait 1000
+[475.520]   posted: mouse_move(743.2,468.8) mouse_down(743.2,468.8) left mouse_up(743.2,468.8) left
+[475.520]   gate: allow risk=0.00 (local, 1 ms) | obs=162 net=60 inf=6189 line=0 disp=17 app=- fb=- total=6428 ms
+[475.536]   posted: mouse_move(933.8,389.2) mouse_down(933.8,389.2) left mouse_up(933.8,389.2) left
+[475.536]   gate: allow risk=0.00 (local, 1 ms) | obs=162 net=60 inf=6189 line=0 disp=33 app=- fb=- total=6444 ms
+[476.537]   gate: allow | obs=162 net=60 inf=6189 line=0 disp=1034 app=- fb=- total=7446 ms
+[478.339] early step_done p=0.50 (0 ms)
+[478.339] turn 45: frame #243 age 322 ms, 1280x720, 131 KB -> chatgpt:gpt-6.1-terra
+[484.150] cmd 45.1  click 622 260
+[484.150] cmd 45.2  wait 1000
+[484.150] cmd 45.3  click 742 468
+[484.150] cmd 45.4  wait 1000
+[484.169]   posted: mouse_move(933.8,390.8) mouse_down(933.8,390.8) left mouse_up(933.8,390.8) left
+[484.169]   gate: allow risk=0.00 (local, 1 ms) | obs=322 net=61 inf=5750 line=0 disp=19 app=- fb=- total=6151 ms
+[485.170]   gate: allow | obs=322 net=61 inf=5750 line=0 disp=1020 app=- fb=- total=7152 ms
+[485.187]   posted: mouse_move(1113.8,702.8) mouse_down(1113.8,702.8) left mouse_up(1113.8,702.8) left
+[485.187]   gate: allow risk=0.00 (local, 1 ms) | obs=322 net=61 inf=5750 line=0 disp=1037 app=- fb=- total=7169 ms
+[486.188]   gate: allow | obs=322 net=61 inf=5750 line=0 disp=2038 app=- fb=- total=8171 ms
+[486.189] early step_done p=0.50 (0 ms)
+[486.189] turn 46: frame #248 age 267 ms, 1280x720, 126 KB -> chatgpt:gpt-6.1-terra
+[494.140] cmd 46.1  inspect 0 35 900 65
+[494.147]   gate: allow | obs=267 net=68 inf=7882 line=0 disp=7 app=- fb=- total=8225 ms
+[495.881] turn 47: frame #253 age 274 ms, 1280x720, 127 KB -> chatgpt:gpt-6.1-terra
+[502.302] cmd 47.1  click 57 644
+[502.303] cmd 47.2  wait 1000
+[502.320]   posted: mouse_move(86.2,966.8) mouse_down(86.2,966.8) left mouse_up(86.2,966.8) left
+[502.320]   gate: allow risk=0.00 (local, 1 ms) | obs=274 net=66 inf=6356 line=0 disp=18 app=- fb=- total=6714 ms
+[503.321]   gate: allow | obs=274 net=66 inf=6356 line=0 disp=1019 app=- fb=- total=7715 ms
+[505.045] early step_done p=0.50 (0 ms)
+[505.045] turn 48: frame #257 age 260 ms, 1280x720, 127 KB -> chatgpt:gpt-6.1-terra
+[511.866] cmd 48.1  click 353 513 right
+[511.866] cmd 48.2  wait 1000
+[511.884]   posted: mouse_move(530.2,770.2) mouse_down(530.2,770.2) right mouse_up(530.2,770.2) right
+[511.884]   gate: allow risk=0.00 (local, 1 ms) | obs=260 net=71 inf=6750 line=0 disp=18 app=- fb=- total=7099 ms
+[512.885]   gate: allow | obs=260 net=71 inf=6750 line=0 disp=1019 app=- fb=- total=8100 ms
+[515.159] early step_done p=0.50 (0 ms)
+[515.159] turn 49: frame #262 age 177 ms, 1280x720, 126 KB -> chatgpt:gpt-6.1-terra
+[520.767] cmd 49.1  inspect 0 480 910 175
+[520.775]   gate: allow | obs=177 net=62 inf=5546 line=0 disp=8 app=- fb=- total=5792 ms
+[523.615] turn 50: frame #266 age 221 ms, 1280x720, 127 KB -> chatgpt:gpt-6.1-terra
+[528.813] cmd 50.1  click 392 522
+[528.813] cmd 50.2  wait 1000
+[528.830]   posted: mouse_move(588.8,783.8) mouse_down(588.8,783.8) left mouse_up(588.8,783.8) left
+[528.830]   gate: allow risk=0.00 (local, 1 ms) | obs=221 net=70 inf=5127 line=0 disp=18 app=- fb=- total=5436 ms
+[529.831]   gate: allow | obs=221 net=70 inf=5127 line=0 disp=1019 app=- fb=- total=6437 ms
+[529.832] early step_done p=0.50 (0 ms)
+[529.832] turn 51: frame #271 age 79 ms, 1280x720, 123 KB -> chatgpt:gpt-6.1-terra
+[535.466] cmd 51.1  click 495 434
+[535.466] cmd 51.2  type "归属母公司股东的净利润"
+[535.466] cmd 51.3  wait 1000
+[535.483]   posted: mouse_move(743.2,651.8) mouse_down(743.2,651.8) left mouse_up(743.2,651.8) left
+[535.483]   gate: allow risk=0.00 (local, 1 ms) | obs=79 net=62 inf=5572 line=0 disp=17 app=- fb=- total=5730 ms
+[535.489]   posted: unicode('归属母公司股东的净利润')
+[535.489]   gate: allow risk=0.00 (local, 1 ms) | obs=79 net=62 inf=5572 line=0 disp=22 app=- fb=- total=5736 ms
+[536.490]   gate: allow | obs=79 net=62 inf=5572 line=0 disp=1024 app=- fb=- total=6737 ms
+[538.385] early step_done p=0.50 (0 ms)
+[538.386] turn 52: frame #275 age 214 ms, 1280x720, 127 KB -> chatgpt:gpt-6.1-terra
+[546.602] cmd 52.1  wait 1000
+[546.602] cmd 52.2  inspect 425 135 430 315
+[547.603]   gate: allow | obs=214 net=73 inf=8144 line=0 disp=1001 app=- fb=- total=9433 ms
+[547.642]   gate: allow | obs=214 net=73 inf=8144 line=0 disp=1040 app=- fb=- total=9471 ms
+[549.291] turn 53: frame #280 age 173 ms, 1280x720, 127 KB -> chatgpt:gpt-6.1-terra
+[555.380] cmd 53.1  click 509 435
+[555.380] cmd 53.2  press cmd+a
+[555.380] cmd 53.3  type "归母净利润"
+[555.380] cmd 53.4  press return
+[555.380] cmd 53.5  wait 1000
+[555.398]   posted: mouse_move(764.2,653.2) mouse_down(764.2,653.2) left mouse_up(764.2,653.2) left
+[555.398]   gate: allow risk=0.00 (local, 1 ms) | obs=173 net=68 inf=6021 line=0 disp=18 app=- fb=- total=6281 ms
+[555.399]   posted: key_down(cmd=0x37) flags=0x100000 key_down(a=0x00) flags=0x100000 key_up(a=0x00) flags=0x100000 key_up(cmd=0x37)
+[555.399]   gate: allow | obs=173 net=68 inf=6022 line=0 disp=19 app=- fb=- total=6281 ms
+[555.404]   posted: unicode('归母净利润')
+[555.404]   gate: allow risk=0.00 (local, 1 ms) | obs=173 net=68 inf=6022 line=0 disp=24 app=- fb=- total=6286 ms
+
+[confirm] press return  (the focused element is unknown). Run it? [y/N] [555.404]   posted: key_down(return=0x24) key_up(return=0x24)
+[555.404]   gate: allow risk=0.00 (local, 1 ms) | obs=173 net=68 inf=6022 line=0 disp=24 app=- fb=- total=6287 ms
+[556.406]   gate: allow | obs=173 net=68 inf=6022 line=0 disp=1025 app=- fb=- total=7288 ms
+[558.080] early step_done p=0.50 (0 ms)
+[558.080] turn 54: frame #284 age 299 ms, 1280x720, 129 KB -> chatgpt:gpt-6.1-terra
+[565.783] cmd 54.1  click 504 388
+[565.783] cmd 54.2  click 622 259
+[565.783] cmd 54.3  wait 1000
+[565.800]   posted: mouse_move(756.8,582.8) mouse_down(756.8,582.8) left mouse_up(756.8,582.8) left
+[565.800]   gate: allow risk=0.00 (local, 1 ms) | obs=299 net=62 inf=7641 line=0 disp=18 app=- fb=- total=8020 ms
+[565.816]   posted: mouse_move(933.8,389.2) mouse_down(933.8,389.2) left mouse_up(933.8,389.2) left
+[565.816]   gate: allow risk=0.00 (local, 1 ms) | obs=299 net=62 inf=7641 line=0 disp=34 app=- fb=- total=8035 ms
+[566.818]   gate: allow | obs=299 net=62 inf=7641 line=0 disp=1035 app=- fb=- total=9037 ms
+[568.452] early step_done p=0.50 (0 ms)
+[568.452] turn 55: frame #290 age 225 ms, 1280x720, 128 KB -> chatgpt:gpt-6.1-terra
+[574.892] cmd 55.1  click 744 468
+[574.892] cmd 55.2  wait 1500
+[574.909]   posted: mouse_move(1116.8,702.8) mouse_down(1116.8,702.8) left mouse_up(1116.8,702.8) left
+[574.909]   gate: allow risk=0.00 (local, 1 ms) | obs=225 net=70 inf=6370 line=0 disp=17 app=- fb=- total=6682 ms
+[576.409]   gate: allow | obs=225 net=70 inf=6370 line=0 disp=1517 app=- fb=- total=8182 ms
+[576.410] early step_done p=0.50 (0 ms)
+[576.410] turn 56: frame #294 age 284 ms, 1280x720, 126 KB -> chatgpt:gpt-6.1-terra
+[583.901] cmd 56.1  click 57 643
+[583.901] cmd 56.2  wait 1500
+[583.918]   posted: mouse_move(86.2,965.2) mouse_down(86.2,965.2) left mouse_up(86.2,965.2) left
+[583.919]   gate: allow risk=0.00 (local, 1 ms) | obs=284 net=58 inf=7433 line=0 disp=18 app=- fb=- total=7793 ms
+[585.420]   gate: allow | obs=284 net=58 inf=7433 line=0 disp=1519 app=- fb=- total=9294 ms
+[587.352] early step_done p=0.50 (0 ms)
+[587.352] turn 57: frame #299 age 262 ms, 1280x720, 126 KB -> chatgpt:gpt-6.1-terra
+[594.049] cmd 57.1  inspect 0 470 910 180
+[594.053]   gate: allow | obs=262 net=71 inf=6626 line=0 disp=5 app=- fb=- total=6963 ms
+[596.609] turn 58: frame #304 age 342 ms, 1280x720, 125 KB -> chatgpt:gpt-6.1-terra
+[606.593] cmd 58.1  click 898 514 right
+[606.593] cmd 58.2  wait 1000
+[606.611]   posted: mouse_move(1347.8,771.8) mouse_down(1347.8,771.8) right mouse_up(1347.8,771.8) right
+[606.611]   gate: allow risk=0.00 (local, 1 ms) | obs=342 net=60 inf=9925 line=0 disp=18 app=- fb=- total=10344 ms
+[607.612]   gate: allow | obs=342 net=60 inf=9925 line=0 disp=1019 app=- fb=- total=11345 ms
+[613.434] result: timeout after 58 turn(s), 133 command(s)
+
+Per-action clocks (ms): obs=observation net=transport inf=inference line=writing the line disp=dispatch app=app response fb=feedback
+    #  command                               obs    net    inf   line   disp    app     fb  total
+-------------------------------------------------------------------------------------------------
+1.1    click 329 328                         128   1908   7531      0     27    347   1310   9595
+2.1    double 145 396                        294     61   5300      0     18    190   3220   5673
+2.2    wait 1500                             294     61   5300      0   1519      -      -   7174
+3.1    click 55 642                          162     66   5392      0     19      -      -   5638
+3.2    wait 1500                             162     66   5392      0   1520      -      -   7140
+4.1    drag 461 499 461 260                  227     71   6599      0    175      -      -   7071
+4.2    wait 1000                             227     71   6599      0   1176      -      -   8073
+5.1    click 351 512 right                   333     62   9546      0     19      -      -   9961
+5.2    wait 1000                             333     62   9547      0   1020      -      -  10962
+6.1    click 385 520                         299     62   4843      0     18    636    366   5221
+6.2    wait 1000                             299     62   4843      0   1019      -      -   6222
+7.1    click 437 122                         111     58   5338      0     19     79   3441   5525
+7.2    wait 1000                             111     58   5338      0   1020      -      -   6526
+7.3    box 16 476 90 21 "行业成分"               111     58   5338      0   1020      -      -   6526
+7.4    click 57 486                          111     58   5338      0   1036      -      -   6542
+7.5    wait 1000                             111     58   5339      0   2037      -      -   7544
+8.1    click 406 513 right                   126   2281   5819      0     17      -      -   8242
+8.2    wait 1000                             126   2281   5819      0   1018      -      -   9244
+9.1    click 445 522                         294     61   9828      0     19    504   3459  10202
+9.2    wait 1000                             294     61   9828      0   1020      -      -  11204
+10.1    click 503 435                         146     64   5524      0     18      -      -   5752
+10.2    type "归属母公司股东的净利润"                    146     64   5524      0     44      -      -   5778
+10.3    wait 1000                             146     64   5524      0   1045      -      -   6779
+11.1    press cmd+a                           263     69   5691      0     14      -      -   6037
+11.2    type "净利润"                            263     69   5691      0     20      -      -   6044
+11.3    wait 1000                             263     69   5691      0   1022      -      -   7045
+12.1    press cmd+a                           208     67   6095      0      4      -      -   6374
+12.2    type "归母净利润"                          208     67   6096      0     11      -      -   6381
+12.3    wait 1000                             208     67   6096      0   1011      -      -   7381
+13.1    click 501 387                         261     72   5468      0     18      -      -   5820
+13.2    click 621 260                         261     72   5468      0     35      -      -   5837
+13.3    wait 1000                             261     72   5468      0   1036      -      -   6838
+14.1    double 504 387                        320     61   6038      0     18      -      -   6437
+14.2    wait 1000                             320     61   6038      0   1019      -      -   7438
+15.1    click 503 166                         197     70   7056      0     19    297   1405   7343
+15.2    click 621 259                         197     70   7057      0     35    281   1405   7359
+15.3    click 742 468                         197     70   7057      0     50    266   1405   7374
+15.4    wait 1000                             197     70   7057      0   1052      -      -   8376
+16.1    click 485 513 right                   130     59   6552      0     18      -      -   6759
+16.2    wait 1000                             130     59   6552      0   1019      -      -   7760
+17.1    click 520 523                         220     70   5950      0     18    615    684   6258
+17.2    wait 1000                             220     70   5950      0   1019      -      -   7259
+18.1    inspect 427 110 426 382               174     66   5939      0     96      -      -   6274
+19.1    click 496 435                         119     59   6208      0     19      -      -   6406
+19.2    type "归属母公司股东的净利润"                    119     59   6209      0     24      -      -   6411
+19.3    wait 1000                             119     59   6209      0   1025      -      -   7412
+20.1    click 502 436                         126     60   5683      0     19      -      -   5888
+20.2    press cmd+a                           126     60   5683      0     32      -      -   5901
+20.3    type "归属母公司"                          126     60   5683      0     37      -      -   5906
+20.4    wait 1000                             126     60   5683      0   1038      -      -   6907
+21.1    press cmd+a                           172     68   5860      0      2      -      -   6101
+21.2    type "净利润"                            172     68   5860      0      9      -      -   6108
+21.3    wait 1000                             172     68   5860      0   1010      -      -   7110
+22.1    inspect 440 370 140 76                241     71   5890      0      7      -      -   6209
+23.1    click 493 388                         295     60   6256      0     18      -      -   6630
+23.2    click 620 260                         295     60   6256      0     35      -      -   6646
+23.3    wait 1000                             295     60   6256      0   1036      -      -   7648
+24.1    inspect 440 375 150 55                302     59   6024      0     10      -      -   6394
+25.1    double 500 387                        209     55   8379      0     20      -      -   8662
+25.2    wait 1000                             209     55   8379      0   1020      -      -   9664
+26.1    click 499 168                         322     62   5946      0     19      -      -   6350
+26.2    click 620 260                         322     62   5947      0     34      -      -   6366
+26.3    wait 1000                             322     62   5947      0   1036      -      -   7368
+27.1    inspect 425 140 410 290                86     60   6974      0     15      -      -   7136
+28.1    click 744 468                         149     65   6441      0     18    211   1050   6672
+28.2    wait 1000                             149     65   6441      0   1019      -      -   7674
+29.1    click 151 514 right                   285     60   6039      0     20      -      -   6403
+29.2    wait 1000                             285     60   6040      0   1019      -      -   7404
+30.1    click 184 524                         141     63   5522      0     18    619   3042   5744
+30.2    wait 1000                             141     63   5523      0   1019      -      -   6746
+31.1    click 505 435                         236     68   5932      0     18      -      -   6253
+31.2    type "归属母公司股东的净利润"                    236     68   5932      0     23      -      -   6258
+31.3    wait 1000                             236     68   5932      0   1024      -      -   7260
+32.1    press cmd+a                           144     63   6140      0      2      -      -   6350
+32.2    type "净利润"                            144     63   6141      0      9      -      -   6357
+32.3    wait 1000                             144     63   6141      0   1011      -      -   7359
+33.1    inspect 440 375 140 55                266     69   6704      0     33      -      -   7071
+34.1    click 505 386                         311     62   8318      0     18      -      -   8708
+34.2    click 621 260                         311     62   8318      0     34      -      -   8724
+34.3    wait 1000                             311     62   8318      0   1035      -      -   9725
+35.1    inspect 440 375 140 60                219     70   6109      0     14      -      -   6411
+36.1    double 502 386                        191     71   7668      0     18      -      -   7949
+36.2    wait 1000                             191     71   7668      0   1019      -      -   8950
+37.1    click 500 167                         241   2070  66934      0     21      -      -  69265
+37.2    click 622 260                         241   2070  66937      0     34      -      -  69282
+37.3    wait 1000                             241   2070  66938      0   1036      -      -  70283
+38.1    click 744 468                         169     82   5712      0     18    137   1039   5981
+38.2    wait 1000                             169     82   5712      0   1019      -      -   6982
+39.1    click 379 513 right                   274     63   6932      0     18      -      -   7286
+39.2    wait 1000                             274     63   6932      0   1019      -      -   8288
+40.1    click 415 523                         106     62   5223      0     17    455    551   5408
+40.2    wait 1000                             106     62   5224      0   1017      -      -   6408
+41.1    click 611 468                         296     57   6455      0     19      -      -   6828
+41.2    wait 1000                             296     57   6455      0   1020      -      -   7829
+42.1    click 443 200                         248     70   6213      0     18      -      -   6550
+42.2    wait 1000                             248     70   6214      0   1019      -      -   7551
+43.1    click 452 247                         307     63   9249      0     19      -      -   9638
+43.2    wait 1000                             307     63   9250      0   1020      -      -  10639
+44.1    click 495 312                         162     60   6189      0     17      -      -   6428
+44.2    click 622 259                         162     60   6189      0     33      -      -   6444
+44.3    wait 1000                             162     60   6189      0   1034      -      -   7446
+45.1    click 622 260                         322     61   5750      0     19   1244    777   6151
+45.2    wait 1000                             322     61   5750      0   1020      -      -   7152
+45.3    click 742 468                         322     61   5750      0   1037    226    777   7169
+45.4    wait 1000                             322     61   5750      0   2038      -      -   8171
+46.1    inspect 0 35 900 65                   267     68   7882      0      7      -      -   8225
+47.1    click 57 644                          274     66   6356      0     18      -      -   6714
+47.2    wait 1000                             274     66   6356      0   1019      -      -   7715
+48.1    click 353 513 right                   260     71   6750      0     18      -      -   7099
+48.2    wait 1000                             260     71   6750      0   1019      -      -   8100
+49.1    inspect 0 480 910 175                 177     62   5546      0      8      -      -   5792
+50.1    click 392 522                         221     70   5127      0     18    418    584   5436
+50.2    wait 1000                             221     70   5127      0   1019      -      -   6437
+51.1    click 495 434                          79     62   5572      0     17      -      -   5730
+51.2    type "归属母公司股东的净利润"                     79     62   5572      0     22      -      -   5736
+51.3    wait 1000                              79     62   5572      0   1024      -      -   6737
+52.1    wait 1000                             214     73   8144      0   1001      -      -   9433
+52.2    inspect 425 135 430 315               214     73   8144      0   1040      -      -   9471
+53.1    click 509 435                         173     68   6021      0     18      -      -   6281
+53.2    press cmd+a                           173     68   6022      0     19      -      -   6281
+53.3    type "归母净利润"                          173     68   6022      0     24      -      -   6286
+53.4    press return                          173     68   6022      0     24      -      -   6287
+53.5    wait 1000                             173     68   6022      0   1025      -      -   7288
+54.1    click 504 388                         299     62   7641      0     18      -      -   8020
+54.2    click 622 259                         299     62   7641      0     34      -      -   8035
+54.3    wait 1000                             299     62   7641      0   1035      -      -   9037
+55.1    click 744 468                         225     70   6370      0     17    196   1304   6682
+55.2    wait 1500                             225     70   6370      0   1517      -      -   8182
+56.1    click 57 643                          284     58   7433      0     18      -      -   7793
+56.2    wait 1500                             284     58   7433      0   1519      -      -   9294
+57.1    inspect 0 470 910 180                 262     71   6626      0      5      -      -   6963
+58.1    click 898 514 right                   342     60   9925      0     18      -      -  10344
+58.2    wait 1000                             342     60   9925      0   1019      -      -  11345
+
+capture: 2407 grabs, 312 kept by change gate, last grab 87.5 ms, encode 2.2 ms
+log: <test-dir>/runs-freefall3/20261217-084020-4756ed.jsonl

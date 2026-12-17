@@ -1,0 +1,137 @@
+[  0.000] freefall 0.2.0 | mode=LIVE | session 20261216-175435-96f705
+[  0.002] provider=chatgpt:gpt-6.1-terra decider=local
+[  0.120] capture: screencapturekit display 68 1920x1080 pt @1x, <= 1280 px, 4 fps max, change-gated
+[  0.132] input tap on: Esc twice within 1 s stops everything; your input pauses the agent
+[  0.132] task: 请在这台电脑上已打开的万得金融终端里查询，并把答案直接回复给我（只查看，不要修改、导出、发送或登出任何东西）：债券“24特别国债01”的票面利率、期限、到期日和付息频率分别是什么？
+[  0.229] turn 1: frame #1 age 110 ms, 1280x720, 101 KB -> chatgpt:gpt-6.1-terra
+[  7.326] cmd 1.1  click 20 128
+
+[confirm] click 20 128  (risk 1.00 >= 0.6). Run it? [y/N] [  7.353]   posted: mouse_move(30.8,192.8) mouse_down(30.8,192.8) left mouse_up(30.8,192.8) left
+[  7.353]   gate: allow risk=1.00 (local, 0 ms) | obs=110 net=1509 inf=5587 line=0 disp=27 app=- fb=- total=7233 ms
+[  8.643] early step_done p=0.50 (0 ms)
+[  8.643] turn 2: frame #7 age 113 ms, 1280x720, 103 KB -> chatgpt:gpt-6.1-terra
+[ 13.830] cmd 2.1  click 145 32
+[ 13.831] cmd 2.2  type "24特别国债01"
+[ 13.831] cmd 2.3  wait 1500
+
+[confirm] click 145 32  (risk 1.00 >= 0.6). Run it? [y/N] [ 13.850]   posted: mouse_move(218.2,48.8) mouse_down(218.2,48.8) left mouse_up(218.2,48.8) left
+[ 13.851]   gate: allow risk=1.00 (local, 1 ms) | obs=113 net=60 inf=5128 line=0 disp=20 app=- fb=- total=5320 ms
+
+[confirm] type "24特别国债01"  (risk 1.00 >= 0.6). Run it? [y/N] [ 13.901]   posted: unicode('24特别国债01')
+[ 13.901]   gate: allow risk=1.00 (local, 0 ms) | obs=113 net=60 inf=5128 line=0 disp=70 app=- fb=- total=5371 ms
+[ 15.401]   gate: allow | obs=113 net=60 inf=5128 line=0 disp=1570 app=- fb=- total=6871 ms
+[ 15.632] early step_done p=0.50 (0 ms)
+[ 15.632] turn 3: frame #10 age 223 ms, 1280x720, 103 KB -> chatgpt:gpt-6.1-terra
+[ 23.520] cmd 3.1  double 1194 519
+[ 23.521] cmd 3.2  wait 1500
+
+[confirm] double 1194 519  (risk 1.00 >= 0.6). Run it? [y/N] [ 23.539]   posted: mouse_move(1791.8,779.2) mouse_down(1791.8,779.2) left mouse_up(1791.8,779.2) left mouse_down(1791.8,779.2) left n=2 mouse_up(1791.8,779.2) left n=2
+[ 23.540]   gate: allow risk=1.00 (local, 0 ms) | obs=223 net=69 inf=7819 line=0 disp=19 app=- fb=- total=8130 ms
+[ 25.040]   gate: allow | obs=223 net=69 inf=7819 line=0 disp=1520 app=- fb=- total=9631 ms
+[ 25.232] early step_done p=0.50 (0 ms)
+[ 25.233] turn 4: frame #19 age 150 ms, 1280x720, 111 KB -> chatgpt:gpt-6.1-terra
+[ 31.947] cmd 4.1  inspect 0 20 650 65
+[ 32.041]   gate: allow | obs=150 net=63 inf=6652 line=0 disp=94 app=- fb=- total=6959 ms
+[ 33.239] turn 5: frame #23 age 269 ms, 1280x720, 108 KB -> chatgpt:gpt-6.1-terra
+[ 42.739] cmd 5.1  click 25 75
+[ 42.739] cmd 5.2  wait 1500
+
+[confirm] click 25 75  (risk 1.00 >= 0.6). Run it? [y/N] [ 42.756]   posted: mouse_move(38.2,113.2) mouse_down(38.2,113.2) left mouse_up(38.2,113.2) left
+[ 42.756]   gate: allow risk=1.00 (local, 0 ms) | obs=270 net=69 inf=9432 line=0 disp=17 app=- fb=- total=9787 ms
+[ 44.257]   gate: allow | obs=270 net=69 inf=9432 line=0 disp=1518 app=- fb=- total=11288 ms
+[ 44.258] early step_done p=0.50 (0 ms)
+[ 44.258] turn 6: frame #35 age 85 ms, 1280x720, 104 KB -> chatgpt:gpt-6.1-terra
+[ 54.311] interrupted: waiting for the user to be idle for 1.5 s
+[ 54.311] turn 7: frame #42 age 213 ms, 1280x720, 110 KB -> chatgpt:gpt-6.1-terra
+[ 60.160] cmd 7.1  click 145 32
+[ 60.161] cmd 7.2  type "24特别国债01"
+[ 60.161] cmd 7.3  wait 1500
+
+[confirm] click 145 32  (risk 1.00 >= 0.6). Run it? [y/N] [ 60.180]   posted: mouse_move(218.2,48.8) mouse_down(218.2,48.8) left mouse_up(218.2,48.8) left
+[ 60.180]   gate: allow risk=1.00 (local, 0 ms) | obs=213 net=68 inf=5782 line=0 disp=20 app=- fb=- total=6082 ms
+
+[confirm] type "24特别国债01"  (risk 1.00 >= 0.6). Run it? [y/N] [ 60.185]   posted: unicode('24特别国债01')
+[ 60.186]   gate: allow risk=1.00 (local, 0 ms) | obs=213 net=68 inf=5782 line=0 disp=25 app=- fb=- total=6087 ms
+[ 61.686]   gate: allow | obs=213 net=68 inf=5782 line=0 disp=1525 app=- fb=- total=7588 ms
+[ 61.687] early step_done p=0.50 (0 ms)
+[ 61.687] turn 8: frame #47 age 198 ms, 1280x720, 96 KB -> chatgpt:gpt-6.1-terra
+[ 69.345] cmd 8.1  click 352 149
+[ 69.345] cmd 8.2  type "24特别国债01"
+[ 69.346] cmd 8.3  wait 1500
+
+[confirm] click 352 149  (risk 1.00 >= 0.6). Run it? [y/N] [ 69.363]   posted: mouse_move(528.8,224.2) mouse_down(528.8,224.2) left mouse_up(528.8,224.2) left
+[ 69.363]   gate: allow risk=1.00 (local, 0 ms) | obs=198 net=68 inf=7590 line=0 disp=18 app=- fb=- total=7874 ms
+
+[confirm] type "24特别国债01"  (risk 1.00 >= 0.6). Run it? [y/N] [ 69.369]   posted: unicode('24特别国债01')
+[ 69.369]   gate: allow risk=1.00 (local, 0 ms) | obs=198 net=68 inf=7590 line=0 disp=24 app=- fb=- total=7880 ms
+[ 70.871]   gate: allow | obs=198 net=68 inf=7590 line=0 disp=1525 app=- fb=- total=9382 ms
+[ 70.871] early step_done p=0.50 (0 ms)
+[ 70.872] turn 9: frame #52 age 193 ms, 1280x720, 105 KB -> chatgpt:gpt-6.1-terra
+[ 78.987] cmd 9.1  click 1127 608
+[ 78.987] cmd 9.2  type "24特别国债01"
+[ 78.987] cmd 9.3  wait 1500
+
+[confirm] click 1127 608  (risk 1.00 >= 0.6). Run it? [y/N] [ 79.005]   posted: mouse_move(1691.2,912.8) mouse_down(1691.2,912.8) left mouse_up(1691.2,912.8) left
+[ 79.005]   gate: allow risk=1.00 (local, 0 ms) | obs=193 net=71 inf=8045 line=0 disp=18 app=- fb=- total=8326 ms
+
+[confirm] type "24特别国债01"  (risk 1.00 >= 0.6). Run it? [y/N] [ 79.010]   posted: unicode('24特别国债01')
+[ 79.010]   gate: allow risk=1.00 (local, 0 ms) | obs=193 net=71 inf=8045 line=0 disp=23 app=- fb=- total=8332 ms
+[ 80.512]   gate: allow | obs=193 net=71 inf=8045 line=0 disp=1524 app=- fb=- total=9833 ms
+[ 80.512] early step_done p=0.50 (0 ms)
+[ 80.512] turn 10: frame #60 age 149 ms, 1280x720, 106 KB -> chatgpt:gpt-6.1-terra
+[ 86.137] cmd 10.1  box 1055 509 219 22 "债券详情"
+[ 86.137] cmd 10.2  click 1160 519
+[ 86.137] cmd 10.3  wait 1500
+[ 86.137]   gate: allow | obs=149 net=64 inf=5561 line=0 disp=0 app=- fb=- total=5774 ms
+
+[confirm] click 1160 519  (risk 1.00 >= 0.6). Run it? [y/N] [ 86.155]   posted: mouse_move(1740.8,779.2) mouse_down(1740.8,779.2) left mouse_up(1740.8,779.2) left
+[ 86.155]   gate: allow risk=1.00 (local, 0 ms) | obs=149 net=64 inf=5561 line=0 disp=18 app=- fb=- total=5792 ms
+[ 87.656]   gate: allow | obs=149 net=64 inf=5561 line=0 disp=1520 app=- fb=- total=7294 ms
+[ 87.657] early step_done p=0.50 (0 ms)
+[ 87.657] turn 11: frame #68 age 172 ms, 1280x720, 97 KB -> chatgpt:gpt-6.1-terra
+[ 94.913] interrupted: waiting for the user to be idle for 1.5 s
+[ 94.914] turn 12: frame #71 age 294 ms, 1280x720, 99 KB -> chatgpt:gpt-6.1-terra
+[102.983] cmd 12.1  click 31 94
+[102.983] cmd 12.2  wait 1500
+
+[confirm] click 31 94  (risk 1.00 >= 0.6). Run it? [y/N] [103.001]   posted: mouse_move(47.2,141.8) mouse_down(47.2,141.8) left mouse_up(47.2,141.8) left
+[103.002]   gate: allow risk=1.00 (local, 0 ms) | obs=294 net=61 inf=8008 line=0 disp=19 app=- fb=- total=8382 ms
+[104.503]   gate: allow | obs=294 net=61 inf=8009 line=0 disp=1520 app=- fb=- total=9884 ms
+[105.876] early step_done p=0.50 (0 ms)
+[105.876] turn 13: frame #78 age 312 ms, 1280x720, 80 KB -> chatgpt:gpt-6.1-terra
+[113.564] rejected: 'answer "债券"24特别国债01"的信息如下：\\n- 票面利率：2.57%\\n- 期限：30年\\n- 到期日：2054年5月20日\\n- 付息频率：每年付息2次"' (unknown answer option '24特别国债01')
+[113.565] cmd 13.1  done "已查询债券信息。"
+[113.565]   gate: allow | obs=312 net=59 inf=7630 line=0 disp=0 app=- fb=- total=8001 ms
+[115.152] step_done p=0.50 (local, 0 ms)
+[115.155] result: done after 13 turn(s), 24 command(s): 已查询债券信息。
+
+Per-action clocks (ms): obs=observation net=transport inf=inference line=writing the line disp=dispatch app=app response fb=feedback
+    #  command                               obs    net    inf   line   disp    app     fb  total
+-------------------------------------------------------------------------------------------------
+1.1    click 20 128                          110   1509   5587      0     27    157   1133   7233
+2.1    click 145 32                          113     60   5128      0     20    284   1498   5320
+2.2    type "24特别国债01"                       113     60   5128      0     70    233   1498   5371
+2.3    wait 1500                             113     60   5128      0   1570      -      -   6871
+3.1    double 1194 519                       223     69   7819      0     19     18   1675   8130
+3.2    wait 1500                             223     69   7819      0   1520      -      -   9631
+4.1    inspect 0 20 650 65                   150     63   6652      0     94      -      -   6959
+5.1    click 25 75                           270     69   9432      0     17    142   1359   9787
+5.2    wait 1500                             270     69   9432      0   1518      -      -  11288
+7.1    click 145 32                          213     68   5782      0     20     36   1472   6082
+7.2    type "24特别国债01"                       213     68   5782      0     25     30   1472   6087
+7.3    wait 1500                             213     68   5782      0   1525      -      -   7588
+8.1    click 352 149                         198     68   7590      0     18     40   1469   7874
+8.2    type "24特别国债01"                       198     68   7590      0     24     34   1469   7880
+8.3    wait 1500                             198     68   7590      0   1525      -      -   9382
+9.1    click 1127 608                        193     71   8045      0     18   1358    149   8326
+9.2    type "24特别国债01"                       193     71   8045      0     23   1353    149   8332
+9.3    wait 1500                             193     71   8045      0   1524      -      -   9833
+10.1    box 1055 509 219 22 "债券详情"            149     64   5561      0      0      -      -   5774
+10.2    click 1160 519                        149     64   5561      0     18     63   1439   5792
+10.3    wait 1500                             149     64   5561      0   1520      -      -   7294
+12.1    click 31 94                           294     61   8008      0     19     20   2854   8382
+12.2    wait 1500                             294     61   8009      0   1520      -      -   9884
+13.1    done "已查询债券信息。"                       312     59   7630      0      0      -      -   8001
+
+capture: 452 grabs, 82 kept by change gate, last grab 70.4 ms, encode 2.8 ms
+log: <test-dir>/runs-freefall/20261216-175435-96f705.jsonl

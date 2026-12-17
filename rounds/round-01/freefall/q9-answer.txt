@@ -1,0 +1,3 @@
+# q9 Freefall 答案原文（摘自 q9.log）
+[ 71.296] cmd 8.1  answer "上海期货交易所黄金期货（AU）的合约规模为每手 1000 克；最低交易保证金为合约价值的 4%。"
+[ 72.408] result: done after 8 turn(s), 13 command(s): 已查询并回复。

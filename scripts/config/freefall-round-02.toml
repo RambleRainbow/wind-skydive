@@ -1,0 +1,7 @@
+# 第 2 轮 Freefall 配置（原文件 freefall-r3.toml），仅通过 --config 生效
+# 与第 1 轮不同：max_seconds 300 -> 600、max_turns 40 -> 80（第 2 轮规则每题 600 秒）
+codex_effort = "xhigh"
+exclude_bundle_ids = ["com.citrolabs.ego.lite", "com.anysphere.sand"]
+max_turns = 80
+max_seconds = 600.0
+runs_dir = "rounds/round-02/freefall/runs"

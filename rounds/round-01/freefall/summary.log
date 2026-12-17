@@ -1,0 +1,10 @@
+RESULT q1 rc=0 secs=149 [148.023] result: done after 14 turn(s), 23 command(s): 已查询贵州茅台员工总数及控股股东持股比例。
+RESULT q2 rc=0 secs=93 [ 92.531] result: done after 9 turn(s), 16 command(s): 已查询并回复。
+RESULT q3 rc=0 secs=143 [142.947] result: done after 14 turn(s), 26 command(s): 已查询成立日期和现任基金经理。
+RESULT q4 rc=0 secs=51 [ 50.257] result: done after 5 turn(s), 7 command(s): 已查询并回复基金规模。
+RESULT q5 rc=0 secs=34 [ 33.602] result: done after 4 turn(s), 8 command(s): 已查询并回答。
+RESULT q6 rc=0 secs=21 [ 20.946] result: done after 2 turn(s), 4 command(s): 已查询中证500指数近52周最高点位。
+RESULT q7 rc=0 secs=115 [115.155] result: done after 13 turn(s), 24 command(s): 已查询债券信息。
+RESULT q8 rc=0 secs=61 [ 60.530] result: done after 7 turn(s), 15 command(s): 已查询并回复。
+RESULT q9 rc=0 secs=73 [ 72.408] result: done after 8 turn(s), 13 command(s): 已查询并回复。
+RESULT q10 rc=0 secs=80 [ 79.821] result: done after 8 turn(s), 14 command(s): 已查询人民币汇率中间价。

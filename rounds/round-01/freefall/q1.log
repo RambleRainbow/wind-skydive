@@ -1,0 +1,125 @@
+[  0.000] freefall 0.2.0 | mode=LIVE | session 20261216-174500-0449c3
+[  0.002] provider=chatgpt:gpt-6.1-terra decider=local
+[  0.122] capture: screencapturekit display 68 1920x1080 pt @1x, <= 1280 px, 4 fps max, change-gated
+[  0.134] input tap on: Esc twice within 1 s stops everything; your input pauses the agent
+[  0.134] task: 请在这台电脑上已打开的万得金融终端里查询，并把答案直接回复给我（只查看，不要修改、导出、发送或登出任何东西）：贵州茅台（600519）目前的员工总数是多少？控股股东是谁，持股比例是多少？
+[  0.231] turn 1: frame #1 age 109 ms, 1280x720, 100 KB -> chatgpt:gpt-6.1-terra
+[ 12.214] cmd 1.1  type "600519"
+[ 12.214] cmd 1.2  wait 1000
+
+[confirm] type "600519"  (risk 1.00 >= 0.6). Run it? [y/N] [ 12.240]   posted: unicode('600519')
+[ 12.240]   gate: allow risk=1.00 (local, 0 ms) | obs=109 net=1896 inf=10087 line=0 disp=27 app=- fb=- total=12118 ms
+[ 13.242]   gate: allow | obs=109 net=1896 inf=10087 line=0 disp=1028 app=- fb=- total=13120 ms
+[ 14.574] early step_done p=0.50 (0 ms)
+[ 14.575] turn 2: frame #8 age 177 ms, 1280x720, 97 KB -> chatgpt:gpt-6.1-terra
+[ 21.369] cmd 2.1  click 1124 519
+[ 21.369] cmd 2.2  wait 1500
+
+[confirm] click 1124 519  (risk 1.00 >= 0.6). Run it? [y/N] [ 21.389]   posted: mouse_move(1686.8,779.2) mouse_down(1686.8,779.2) left mouse_up(1686.8,779.2) left
+[ 21.389]   gate: allow risk=1.00 (local, 0 ms) | obs=177 net=69 inf=6725 line=0 disp=20 app=- fb=- total=6991 ms
+[ 22.890]   gate: allow | obs=177 net=69 inf=6725 line=0 disp=1521 app=- fb=- total=8492 ms
+[ 22.890] early step_done p=0.50 (0 ms)
+[ 22.890] turn 3: frame #13 age 80 ms, 1280x720, 117 KB -> chatgpt:gpt-6.1-terra
+[ 30.393] cmd 3.1  press f10
+[ 30.394] cmd 3.2  wait 1500
+
+[confirm] press f10  (risk 1.00 >= 0.6). Run it? [y/N] [ 30.396]   posted: key_down(f10=0x6d) key_up(f10=0x6d)
+[ 30.396]   gate: allow risk=1.00 (local, 0 ms) | obs=80 net=60 inf=7443 line=0 disp=2 app=- fb=- total=7586 ms
+[ 31.897]   gate: allow | obs=80 net=60 inf=7443 line=0 disp=1504 app=- fb=- total=9087 ms
+[ 33.399] early step_done p=0.50 (0 ms)
+[ 33.399] turn 4: frame #18 age 140 ms, 1280x720, 118 KB -> chatgpt:gpt-6.1-terra
+[ 44.682] cmd 4.1  click 1239 97
+[ 44.682] cmd 4.2  wait 1500
+
+[confirm] click 1239 97  (risk 1.00 >= 0.6). Run it? [y/N] [ 44.700]   posted: mouse_move(1859.2,146.2) mouse_down(1859.2,146.2) left mouse_up(1859.2,146.2) left
+[ 44.700]   gate: allow risk=1.00 (local, 0 ms) | obs=140 net=60 inf=11222 line=0 disp=18 app=- fb=- total=11440 ms
+[ 46.201]   gate: allow | obs=140 net=60 inf=11223 line=0 disp=1519 app=- fb=- total=12942 ms
+[ 47.702] early step_done p=0.50 (0 ms)
+[ 47.703] turn 5: frame #25 age 168 ms, 1280x720, 118 KB -> chatgpt:gpt-6.1-terra
+[ 54.672] cmd 5.1  inspect 0 70 300 360
+[ 54.751]   gate: allow | obs=168 net=65 inf=6905 line=0 disp=79 app=- fb=- total=7216 ms
+[ 57.347] interrupted: waiting for the user to be idle for 1.5 s
+[ 57.348] turn 6: frame #30 age 171 ms, 1280x720, 118 KB -> chatgpt:gpt-6.1-terra
+[ 67.685] interrupted: waiting for the user to be idle for 1.5 s
+[ 67.685] turn 7: frame #35 age 93 ms, 1280x720, 118 KB -> chatgpt:gpt-6.1-terra
+[ 73.423] cmd 7.1  inspect 0 65 260 390
+[ 73.436]   gate: allow | obs=93 net=63 inf=5675 line=0 disp=13 app=- fb=- total=5843 ms
+[ 76.848] turn 8: frame #40 age 109 ms, 1280x720, 118 KB -> chatgpt:gpt-6.1-terra
+[ 84.137] cmd 8.1  click 363 54
+[ 84.138] cmd 8.2  wait 1000
+
+[confirm] click 363 54  (risk 1.00 >= 0.6). Run it? [y/N] [ 84.156]   posted: mouse_move(545.2,81.8) mouse_down(545.2,81.8) left mouse_up(545.2,81.8) left
+[ 84.156]   gate: allow risk=1.00 (local, 0 ms) | obs=109 net=60 inf=7230 line=0 disp=18 app=- fb=- total=7417 ms
+[ 85.157]   gate: allow | obs=109 net=60 inf=7230 line=0 disp=1019 app=- fb=- total=8419 ms
+[ 85.965] early step_done p=0.50 (0 ms)
+[ 85.966] turn 9: frame #44 age 84 ms, 1280x720, 119 KB -> chatgpt:gpt-6.1-terra
+[ 92.722] cmd 9.1  move 384 73
+[ 92.723] cmd 9.2  wait 1000
+[ 92.724]   posted: mouse_move(576.8,110.2)
+[ 92.724]   gate: allow | obs=84 net=60 inf=6697 line=0 disp=1 app=- fb=- total=6842 ms
+[ 93.726]   gate: allow | obs=84 net=60 inf=6697 line=0 disp=1003 app=- fb=- total=7844 ms
+[ 94.049] turn 10: frame #48 age 273 ms, 1280x720, 121 KB -> chatgpt:gpt-6.1-terra
+[101.660] cmd 10.1  click 477 73
+[101.661] cmd 10.2  wait 1500
+
+[confirm] click 477 73  (risk 1.00 >= 0.6). Run it? [y/N] [101.678]   posted: mouse_move(716.2,110.2) mouse_down(716.2,110.2) left mouse_up(716.2,110.2) left
+[101.678]   gate: allow risk=1.00 (local, 0 ms) | obs=273 net=65 inf=7547 line=0 disp=18 app=- fb=- total=7903 ms
+[103.180]   gate: allow | obs=273 net=65 inf=7547 line=0 disp=1519 app=- fb=- total=9405 ms
+[103.528] early step_done p=0.50 (0 ms)
+[103.528] turn 11: frame #56 age 71 ms, 1280x720, 80 KB -> chatgpt:gpt-6.1-terra
+[109.419] cmd 11.1  click 151 74
+[109.419] cmd 11.2  wait 1500
+
+[confirm] click 151 74  (risk 1.00 >= 0.6). Run it? [y/N] [109.436]   posted: mouse_move(227.2,111.8) mouse_down(227.2,111.8) left mouse_up(227.2,111.8) left
+[109.437]   gate: allow risk=1.00 (local, 0 ms) | obs=71 net=60 inf=5832 line=0 disp=17 app=- fb=- total=5979 ms
+[110.938]   gate: allow | obs=71 net=60 inf=5832 line=0 disp=1518 app=- fb=- total=7480 ms
+[111.559] early step_done p=0.50 (0 ms)
+[111.559] turn 12: frame #60 age 209 ms, 1280x720, 118 KB -> chatgpt:gpt-6.1-terra
+[119.721] cmd 12.1  press f9
+[119.721] cmd 12.2  wait 1500
+
+[confirm] press f9  (risk 1.00 >= 0.6). Run it? [y/N] [119.724]   posted: key_down(f9=0x65) key_up(f9=0x65)
+[119.724]   gate: allow risk=1.00 (local, 0 ms) | obs=209 net=70 inf=8092 line=0 disp=3 app=- fb=- total=8374 ms
+[121.226]   gate: allow | obs=209 net=70 inf=8092 line=0 disp=1504 app=- fb=- total=9875 ms
+[121.226] early step_done p=0.50 (0 ms)
+[121.226] turn 13: frame #69 age 224 ms, 1280x720, 76 KB -> chatgpt:gpt-6.1-terra
+[127.205] cmd 13.1  wait 10000
+[137.206]   gate: allow | obs=224 net=68 inf=5911 line=0 disp=10001 app=- fb=- total=16203 ms
+[137.206] turn 14: frame #77 age 191 ms, 1280x720, 139 KB -> chatgpt:gpt-6.1-terra
+[144.958] cmd 14.1  answer "贵州茅台（600519.SH）：\n- 员工总数：34,992 人\n- 控股股东：中国贵州茅台酒厂（集团）有限责任公司\n- 持股比例：54.50%\n\n来源：万得金融终端公司信息。"
+[144.958] cmd 14.2  done "已查询贵州茅台员工总数及控股股东持股比例。"
+[144.958] answer: 88 chars
+[144.959]   gate: allow | obs=190 net=60 inf=7692 line=0 disp=0 app=- fb=- total=7943 ms
+[144.959]   gate: allow | obs=190 net=60 inf=7692 line=0 disp=0 app=- fb=- total=7943 ms
+[147.976] step_done p=0.50 (local, 0 ms)
+[148.023] result: done after 14 turn(s), 23 command(s): 已查询贵州茅台员工总数及控股股东持股比例。
+
+Per-action clocks (ms): obs=observation net=transport inf=inference line=writing the line disp=dispatch app=app response fb=feedback
+    #  command                               obs    net    inf   line   disp    app     fb  total
+-------------------------------------------------------------------------------------------------
+1.1    type "600519"                         109   1896  10087      0     27    118   2216  12118
+1.2    wait 1000                             109   1896  10087      0   1028      -      -  13120
+2.1    click 1124 519                        177     69   6725      0     20    146   1356   6991
+2.2    wait 1500                             177     69   6725      0   1521      -      -   8492
+3.1    press f10                              80     60   7443      0      2      -      -   7586
+3.2    wait 1500                              80     60   7443      0   1504      -      -   9087
+4.1    click 1239 97                         140     60  11222      0     18      -      -  11440
+4.2    wait 1500                             140     60  11223      0   1519      -      -  12942
+5.1    inspect 0 70 300 360                  168     65   6905      0     79      -      -   7216
+7.1    inspect 0 65 260 390                   93     63   5675      0     13      -      -   5843
+8.1    click 363 54                          109     60   7230      0     18    714   1096   7417
+8.2    wait 1000                             109     60   7230      0   1019      -      -   8419
+9.1    move 384 73                            84     60   6697      0      1      -      -   6842
+9.2    wait 1000                              84     60   6697      0   1003      -      -   7844
+10.1    click 477 73                          273     65   7547      0     18    256   1594   7903
+10.2    wait 1500                             273     65   7547      0   1519      -      -   9405
+11.1    click 151 74                           71     60   5832      0     17    133   1989   5979
+11.2    wait 1500                              71     60   5832      0   1518      -      -   7480
+12.1    press f9                              209     70   8092      0      3    263   1239   8374
+12.2    wait 1500                             209     70   8092      0   1504      -      -   9875
+13.1    wait 10000                            224     68   5911      0  10001      -      -  16203
+14.1    answer "贵州茅台（600519.SH）：\n- 员工总...    190     60   7692      0      0      -      -   7943
+14.2    done "已查询贵州茅台员工总数及控股股东持股比例。"          190     60   7692      0      0      -      -   7943
+
+capture: 582 grabs, 83 kept by change gate, last grab 73.3 ms, encode 2.4 ms
+log: <test-dir>/runs-freefall/20261216-174500-0449c3.jsonl

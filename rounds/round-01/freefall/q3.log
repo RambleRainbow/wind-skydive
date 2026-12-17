@@ -1,0 +1,132 @@
+[  0.000] freefall 0.2.0 | mode=LIVE | session 20261216-174929-0ef5ea
+[  0.002] provider=chatgpt:gpt-6.1-terra decider=local
+[  0.122] capture: screencapturekit display 68 1920x1080 pt @1x, <= 1280 px, 4 fps max, change-gated
+[  0.133] input tap on: Esc twice within 1 s stops everything; your input pauses the agent
+[  0.133] task: 请在这台电脑上已打开的万得金融终端里查询，并把答案直接回复给我（只查看，不要修改、导出、发送或登出任何东西）：华泰柏瑞沪深300ETF（510300）的成立日期是哪天？现任基金经理是谁？
+[  0.246] turn 1: frame #1 age 124 ms, 1280x720, 102 KB -> chatgpt:gpt-6.1-terra
+[  7.780] cmd 1.1  type "510300"
+[  7.780] cmd 1.2  wait 1500
+
+[confirm] type "510300"  (risk 1.00 >= 0.6). Run it? [y/N] [  7.804]   posted: unicode('510300')
+[  7.804]   gate: allow risk=1.00 (local, 0 ms) | obs=124 net=1501 inf=6033 line=0 disp=24 app=- fb=- total=7682 ms
+[  9.305]   gate: allow | obs=124 net=1501 inf=6033 line=0 disp=1525 app=- fb=- total=9183 ms
+[  9.599] early step_done p=0.50 (0 ms)
+[  9.599] turn 2: frame #5 age 294 ms, 1280x720, 105 KB -> chatgpt:gpt-6.1-terra
+[ 14.797] cmd 2.1  click 1145 519
+[ 14.797] cmd 2.2  wait 1500
+
+[confirm] click 1145 519  (risk 1.00 >= 0.6). Run it? [y/N] [ 14.817]   posted: mouse_move(1718.2,779.2) mouse_down(1718.2,779.2) left mouse_up(1718.2,779.2) left
+[ 14.817]   gate: allow risk=1.00 (local, 0 ms) | obs=294 net=60 inf=5137 line=0 disp=21 app=- fb=- total=5512 ms
+[ 16.318]   gate: allow | obs=294 net=60 inf=5138 line=0 disp=1522 app=- fb=- total=7014 ms
+[ 16.319] early step_done p=0.50 (0 ms)
+[ 16.319] turn 3: frame #10 age 135 ms, 1280x720, 119 KB -> chatgpt:gpt-6.1-terra
+[ 24.600] cmd 3.1  press f10
+[ 24.601] cmd 3.2  wait 1500
+
+[confirm] press f10  (risk 1.00 >= 0.6). Run it? [y/N] [ 24.604]   posted: key_down(f10=0x6d) key_up(f10=0x6d)
+[ 24.604]   gate: allow risk=1.00 (local, 1 ms) | obs=135 net=63 inf=8219 line=0 disp=3 app=- fb=- total=8419 ms
+[ 26.104]   gate: allow | obs=135 net=63 inf=8219 line=0 disp=1504 app=- fb=- total=9920 ms
+[ 27.753] early step_done p=0.50 (0 ms)
+[ 27.753] turn 4: frame #16 age 110 ms, 1280x720, 118 KB -> chatgpt:gpt-6.1-terra
+[ 34.175] cmd 4.1  inspect 1080 560 200 95
+[ 34.255]   gate: allow | obs=110 net=60 inf=6362 line=0 disp=80 app=- fb=- total=6612 ms
+[ 37.449] turn 5: frame #20 age 132 ms, 1280x720, 119 KB -> chatgpt:gpt-6.1-terra
+[ 44.599] cmd 5.1  inspect 640 70 640 95
+[ 44.611]   gate: allow | obs=132 net=63 inf=7088 line=0 disp=12 app=- fb=- total=7294 ms
+[ 47.660] turn 6: frame #25 age 159 ms, 1280x720, 120 KB -> chatgpt:gpt-6.1-terra
+[ 56.024] cmd 6.1  inspect 1080 540 200 115
+[ 56.024] cmd 6.2  inspect 640 80 240 30
+[ 56.031]   gate: allow | obs=159 net=67 inf=8297 line=0 disp=8 app=- fb=- total=8531 ms
+[ 56.035]   gate: allow | obs=159 net=67 inf=8297 line=0 disp=11 app=- fb=- total=8535 ms
+[ 59.006] turn 7: frame #31 age 305 ms, 1280x720, 118 KB -> chatgpt:gpt-6.1-terra
+[ 65.598] cmd 7.1  click 718 92
+[ 65.598] cmd 7.2  wait 1500
+
+[confirm] click 718 92  (risk 1.00 >= 0.6). Run it? [y/N] [ 65.616]   posted: mouse_move(1077.8,138.8) mouse_down(1077.8,138.8) left mouse_up(1077.8,138.8) left
+[ 65.616]   gate: allow risk=1.00 (local, 1 ms) | obs=305 net=62 inf=6530 line=0 disp=18 app=- fb=- total=6915 ms
+[ 67.117]   gate: allow | obs=305 net=62 inf=6530 line=0 disp=1519 app=- fb=- total=8416 ms
+[ 68.619] early step_done p=0.50 (0 ms)
+[ 68.619] turn 8: frame #36 age 236 ms, 1280x720, 119 KB -> chatgpt:gpt-6.1-terra
+[ 76.381] cmd 8.1  press f9
+[ 76.381] cmd 8.2  wait 1500
+
+[confirm] press f9  (risk 1.00 >= 0.6). Run it? [y/N] [ 76.382]   posted: key_down(f9=0x65) key_up(f9=0x65)
+[ 76.382]   gate: allow risk=1.00 (local, 0 ms) | obs=236 net=70 inf=7692 line=0 disp=2 app=- fb=- total=8000 ms
+[ 77.884]   gate: allow | obs=236 net=70 inf=7692 line=0 disp=1502 app=- fb=- total=9501 ms
+[ 80.292] early step_done p=0.50 (0 ms)
+[ 80.292] turn 9: frame #41 age 188 ms, 1280x720, 119 KB -> chatgpt:gpt-6.1-terra
+[ 89.309] cmd 9.1  scroll 1190 601 0 524
+[ 89.309] cmd 9.2  wait 1200
+[ 89.311]   posted: mouse_move(1785.8,902.2) scroll(1785.8,902.2 dx=0 dy=-13)
+[ 89.311]   gate: allow | obs=188 net=69 inf=8948 line=0 disp=2 app=- fb=- total=9206 ms
+[ 90.512]   gate: allow | obs=188 net=69 inf=8948 line=0 disp=1203 app=- fb=- total=10407 ms
+[ 92.381] early step_done p=0.50 (0 ms)
+[ 92.381] turn 10: frame #47 age 296 ms, 1280x720, 119 KB -> chatgpt:gpt-6.1-terra
+[ 99.750] cmd 10.1  scroll 1190 600 0 553
+[ 99.750] cmd 10.2  wait 1200
+[ 99.750] cmd 10.3  inspect 1080 350 200 300
+[ 99.751]   posted: mouse_move(1785.8,900.8) scroll(1785.8,900.8 dx=0 dy=-14)
+[ 99.751]   gate: allow | obs=296 net=62 inf=7307 line=0 disp=1 app=- fb=- total=7667 ms
+[100.952]   gate: allow | obs=296 net=62 inf=7308 line=0 disp=1201 app=- fb=- total=8867 ms
+[100.965]   gate: allow | obs=296 net=62 inf=7308 line=0 disp=1215 app=- fb=- total=8881 ms
+[102.626] early step_done p=0.50 (0 ms)
+[102.626] turn 11: frame #52 age 94 ms, 1280x720, 119 KB -> chatgpt:gpt-6.1-terra
+[109.474] cmd 11.1  press f10
+[109.474] cmd 11.2  wait 1500
+
+[confirm] press f10  (risk 1.00 >= 0.6). Run it? [y/N] [109.476]   posted: key_down(f10=0x6d) key_up(f10=0x6d)
+[109.476]   gate: allow risk=1.00 (local, 0 ms) | obs=94 net=62 inf=6786 line=0 disp=1 app=- fb=- total=6944 ms
+[110.977]   gate: allow | obs=94 net=62 inf=6786 line=0 disp=1502 app=- fb=- total=8445 ms
+[113.531] early step_done p=0.50 (0 ms)
+[113.531] turn 12: frame #58 age 287 ms, 1280x720, 119 KB -> chatgpt:gpt-6.1-terra
+[122.512] cmd 12.1  double 1172 99
+[122.512] cmd 12.2  wait 1500
+
+[confirm] double 1172 99  (risk 1.00 >= 0.6). Run it? [y/N] [122.528]   posted: mouse_move(1758.8,149.2) mouse_down(1758.8,149.2) left mouse_up(1758.8,149.2) left mouse_down(1758.8,149.2) left n=2 mouse_up(1758.8,149.2) left n=2
+[122.528]   gate: allow risk=1.00 (local, 0 ms) | obs=287 net=59 inf=8922 line=0 disp=16 app=- fb=- total=9285 ms
+[124.029]   gate: allow | obs=287 net=59 inf=8922 line=0 disp=1517 app=- fb=- total=10786 ms
+[124.029] early step_done p=0.50 (0 ms)
+[124.030] turn 13: frame #65 age 87 ms, 1280x720, 88 KB -> chatgpt:gpt-6.1-terra
+[129.569] cmd 13.1  inspect 145 294 144 92
+[129.575]   gate: allow | obs=87 net=60 inf=5480 line=0 disp=6 app=- fb=- total=5632 ms
+[131.248] turn 14: frame #70 age 176 ms, 1280x720, 127 KB -> chatgpt:gpt-6.1-terra
+[139.800] cmd 14.1  answer "华泰柏瑞沪深300ETF（510300）的成立日期为 2012 年 5 月 4 日，现任基金经理为柳军。"
+[139.800] cmd 14.2  done "已查询成立日期和现任基金经理。"
+[139.800] answer: 52 chars
+[139.800]   gate: allow | obs=176 net=65 inf=8488 line=0 disp=0 app=- fb=- total=8729 ms
+[139.800]   gate: allow | obs=176 net=65 inf=8488 line=0 disp=0 app=- fb=- total=8729 ms
+[142.945] step_done p=0.50 (local, 0 ms)
+[142.947] result: done after 14 turn(s), 26 command(s): 已查询成立日期和现任基金经理。
+
+Per-action clocks (ms): obs=observation net=transport inf=inference line=writing the line disp=dispatch app=app response fb=feedback
+    #  command                               obs    net    inf   line   disp    app     fb  total
+-------------------------------------------------------------------------------------------------
+1.1    type "510300"                         124   1501   6033      0     24    225   1570   7682
+1.2    wait 1500                             124   1501   6033      0   1525      -      -   9183
+2.1    click 1145 519                        294     60   5137      0     21     98   1404   5512
+2.2    wait 1500                             294     60   5138      0   1522      -      -   7014
+3.1    press f10                             135     63   8219      0      3      -      -   8419
+3.2    wait 1500                             135     63   8219      0   1504      -      -   9920
+4.1    inspect 1080 560 200 95               110     60   6362      0     80      -      -   6612
+5.1    inspect 640 70 640 95                 132     63   7088      0     12      -      -   7294
+6.1    inspect 1080 540 200 115              159     67   8297      0      8      -      -   8531
+6.2    inspect 640 80 240 30                 159     67   8297      0     11      -      -   8535
+7.1    click 718 92                          305     62   6530      0     18      -      -   6915
+7.2    wait 1500                             305     62   6530      0   1519      -      -   8416
+8.1    press f9                              236     70   7692      0      2      -      -   8000
+8.2    wait 1500                             236     70   7692      0   1502      -      -   9501
+9.1    scroll 1190 601 0 524                 188     69   8948      0      2      -      -   9206
+9.2    wait 1200                             188     69   8948      0   1203      -      -  10407
+10.1    scroll 1190 600 0 553                 296     62   7307      0      1      -      -   7667
+10.2    wait 1200                             296     62   7308      0   1201      -      -   8867
+10.3    inspect 1080 350 200 300              296     62   7308      0   1215      -      -   8881
+11.1    press f10                              94     62   6786      0      1      -      -   6944
+11.2    wait 1500                              94     62   6786      0   1502      -      -   8445
+12.1    double 1172 99                        287     59   8922      0     16    659    842   9285
+12.2    wait 1500                             287     59   8922      0   1517      -      -  10786
+13.1    inspect 145 294 144 92                 87     60   5480      0      6      -      -   5632
+14.1    answer "华泰柏瑞沪深300ETF（510300）的成立...    176     65   8488      0      0      -      -   8729
+14.2    done "已查询成立日期和现任基金经理。"                176     65   8488      0      0      -      -   8729
+
+capture: 561 grabs, 75 kept by change gate, last grab 93.2 ms, encode 3.2 ms
+log: <test-dir>/runs-freefall/20261216-174929-0ef5ea.jsonl

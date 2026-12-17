@@ -1,0 +1,173 @@
+start 2026-12-17 08:10:06
+[  0.000] freefall 0.2.0 | mode=LIVE | session 20261217-081007-b449a2
+[  0.001] provider=chatgpt:gpt-6.1-terra decider=local
+[  0.114] capture: screencapturekit display 70 1920x1080 pt @1x, <= 1280 px, 4 fps max, change-gated
+[  0.125] input tap on: Esc twice within 1 s stops everything; your input pauses the agent
+[  0.125] task: 用万得的计算工具算：国债 260016.IB（26附息国债16），交易日和结算日都取2026年12月16日，若按到期收益率 1.80% 定价，净价、全价和修正久期各是多少？不要使用万得自带的 AI 助手 Alice。
+[  0.239] turn 1: frame #1 age 125 ms, 1280x720, 106 KB -> chatgpt:gpt-6.1-terra
+[  8.441] cmd 1.1  click 333 347
+[  8.468]   posted: mouse_move(500.2,521.2) mouse_down(500.2,521.2) left mouse_up(500.2,521.2) left
+[  8.468]   gate: allow risk=0.00 (local, 0 ms) | obs=125 net=3304 inf=4898 line=0 disp=27 app=- fb=- total=8354 ms
+[  9.670] early step_done p=0.50 (0 ms)
+[  9.670] turn 2: frame #9 age 137 ms, 1280x720, 66 KB -> chatgpt:gpt-6.1-terra
+[ 14.462] cmd 2.1  click 149 118
+[ 14.462] cmd 2.2  press cmd+a
+[ 14.462] cmd 2.3  type "260016.IB"
+[ 14.462] cmd 2.4  wait 1500
+[ 14.480]   posted: mouse_move(224.2,177.8) mouse_down(224.2,177.8) left mouse_up(224.2,177.8) left
+[ 14.480]   gate: allow risk=0.00 (local, 1 ms) | obs=137 net=62 inf=4730 line=0 disp=18 app=- fb=- total=4947 ms
+[ 14.508]   posted: key_down(cmd=0x37) flags=0x100000 key_down(a=0x00) flags=0x100000 key_up(a=0x00) flags=0x100000 key_up(cmd=0x37)
+[ 14.508]   gate: allow | obs=137 net=62 inf=4730 line=0 disp=46 app=- fb=- total=4976 ms
+[ 14.514]   posted: unicode('260016.IB')
+[ 14.515]   gate: allow risk=0.00 (local, 1 ms) | obs=137 net=62 inf=4730 line=0 disp=52 app=- fb=- total=4982 ms
+[ 16.016]   gate: allow | obs=137 net=62 inf=4730 line=0 disp=1554 app=- fb=- total=6483 ms
+[ 17.517] early step_done p=0.50 (0 ms)
+[ 17.517] turn 3: frame #13 age 333 ms, 1280x720, 95 KB -> chatgpt:gpt-6.1-terra
+[ 24.625] cmd 3.1  press return
+[ 24.625] cmd 3.2  wait 1000
+[ 24.625] cmd 3.3  inspect 0 100 480 220
+
+[confirm] press return  (the focused element is unknown). Run it? [y/N] [ 24.627]   posted: key_down(return=0x24) key_up(return=0x24)
+[ 24.628]   gate: allow risk=0.00 (local, 1 ms) | obs=333 net=60 inf=7048 line=0 disp=2 app=- fb=- total=7443 ms
+[ 25.629]   gate: allow | obs=333 net=60 inf=7048 line=0 disp=1003 app=- fb=- total=8444 ms
+[ 25.713]   gate: allow | obs=333 net=60 inf=7048 line=0 disp=1087 app=- fb=- total=8528 ms
+[ 26.481] early step_done p=0.50 (0 ms)
+[ 26.482] turn 4: frame #18 age 115 ms, 1280x720, 68 KB -> chatgpt:gpt-6.1-terra
+[ 31.722] cmd 4.1  click 190 55
+[ 31.722] cmd 4.2  wait 1000
+[ 31.741]   posted: mouse_move(285.8,83.2) mouse_down(285.8,83.2) left mouse_up(285.8,83.2) left
+[ 31.741]   gate: allow risk=0.00 (local, 1 ms) | obs=115 net=58 inf=5183 line=0 disp=19 app=- fb=- total=5375 ms
+[ 32.742]   gate: allow | obs=115 net=58 inf=5183 line=0 disp=1019 app=- fb=- total=6375 ms
+[ 35.215] early step_done p=0.50 (0 ms)
+[ 35.215] turn 5: frame #23 age 181 ms, 1280x720, 101 KB -> chatgpt:gpt-6.1-terra
+[ 41.324] cmd 5.1  click 150 138
+[ 41.324] cmd 5.2  press cmd+a
+[ 41.324] cmd 5.3  type "2026-12-16"
+[ 41.324] cmd 5.4  press return
+[ 41.324] cmd 5.5  wait 500
+[ 41.342]   posted: mouse_move(225.8,207.8) mouse_down(225.8,207.8) left mouse_up(225.8,207.8) left
+[ 41.342]   gate: allow risk=0.00 (local, 1 ms) | obs=181 net=68 inf=6040 line=0 disp=19 app=- fb=- total=6308 ms
+[ 41.343]   posted: key_down(cmd=0x37) flags=0x100000 key_down(a=0x00) flags=0x100000 key_up(a=0x00) flags=0x100000 key_up(cmd=0x37)
+[ 41.343]   gate: allow | obs=181 net=68 inf=6040 line=0 disp=19 app=- fb=- total=6310 ms
+[ 41.348]   posted: unicode('2026-12-16')
+[ 41.348]   gate: allow risk=0.00 (local, 1 ms) | obs=181 net=68 inf=6041 line=0 disp=24 app=- fb=- total=6314 ms
+
+[confirm] press return  (the focused element is unknown). Run it? [y/N] [ 41.349]   posted: key_down(return=0x24) key_up(return=0x24)
+[ 41.349]   gate: allow risk=0.00 (local, 1 ms) | obs=181 net=68 inf=6041 line=0 disp=25 app=- fb=- total=6315 ms
+[ 41.849]   gate: allow | obs=181 net=68 inf=6041 line=0 disp=525 app=- fb=- total=6816 ms
+[ 43.083] early step_done p=0.50 (0 ms)
+[ 43.083] turn 6: frame #27 age 150 ms, 1280x720, 103 KB -> chatgpt:gpt-6.1-terra
+[ 49.775] cmd 6.1  inspect 0 110 480 205
+[ 49.793]   gate: allow | obs=150 net=61 inf=6630 line=0 disp=18 app=- fb=- total=6860 ms
+[ 51.035] turn 7: frame #31 age 197 ms, 1280x720, 100 KB -> chatgpt:gpt-6.1-terra
+[ 56.993] cmd 7.1  click 228 138
+[ 56.993] cmd 7.2  wait 500
+[ 57.010]   posted: mouse_move(342.8,207.8) mouse_down(342.8,207.8) left mouse_up(342.8,207.8) left
+[ 57.010]   gate: allow risk=0.00 (local, 1 ms) | obs=197 net=70 inf=5888 line=0 disp=17 app=- fb=- total=6172 ms
+[ 57.511]   gate: allow | obs=197 net=70 inf=5888 line=0 disp=518 app=- fb=- total=6673 ms
+[ 58.215] early step_done p=0.50 (0 ms)
+[ 58.216] turn 8: frame #35 age 244 ms, 1280x720, 101 KB -> chatgpt:gpt-6.1-terra
+[ 63.703] cmd 8.1  click 176 242
+[ 63.703] cmd 8.2  wait 500
+[ 63.703] cmd 8.3  inspect 0 110 480 310
+[ 63.721]   posted: mouse_move(264.8,363.8) mouse_down(264.8,363.8) left mouse_up(264.8,363.8) left
+[ 63.721]   gate: allow risk=0.00 (local, 1 ms) | obs=244 net=72 inf=5415 line=0 disp=18 app=- fb=- total=5750 ms
+[ 64.222]   gate: allow | obs=244 net=72 inf=5415 line=0 disp=519 app=- fb=- total=6251 ms
+[ 64.234]   gate: allow | obs=244 net=72 inf=5415 line=0 disp=532 app=- fb=- total=6263 ms
+[ 67.743] early step_done p=0.50 (0 ms)
+[ 67.743] turn 9: frame #40 age 83 ms, 1280x720, 101 KB -> chatgpt:gpt-6.1-terra
+[ 77.002] cmd 9.1  click 176 242
+[ 77.003] cmd 9.2  wait 1000
+[ 77.021]   posted: mouse_move(264.8,363.8) mouse_down(264.8,363.8) left mouse_up(264.8,363.8) left
+[ 77.021]   gate: allow risk=0.00 (local, 1 ms) | obs=83 net=62 inf=9198 line=0 disp=19 app=- fb=- total=9362 ms
+[ 78.022]   gate: allow | obs=83 net=62 inf=9198 line=0 disp=1020 app=- fb=- total=10363 ms
+[ 80.316] early step_done p=0.50 (0 ms)
+[ 80.316] turn 10: frame #46 age 168 ms, 1280x720, 102 KB -> chatgpt:gpt-6.1-terra
+[ 86.256] cmd 10.1  double 161 288
+[ 86.257] cmd 10.2  press cmd+a
+[ 86.257] cmd 10.3  type "1.80"
+[ 86.257] cmd 10.4  press return
+[ 86.257] cmd 10.5  wait 1000
+[ 86.257] cmd 10.6  inspect 0 175 480 205
+[ 86.275]   posted: mouse_move(242.2,432.8) mouse_down(242.2,432.8) left mouse_up(242.2,432.8) left mouse_down(242.2,432.8) left n=2 mouse_up(242.2,432.8) left n=2
+[ 86.276]   gate: allow risk=0.00 (local, 1 ms) | obs=168 net=65 inf=5876 line=0 disp=19 app=- fb=- total=6128 ms
+[ 86.276]   posted: key_down(cmd=0x37) flags=0x100000 key_down(a=0x00) flags=0x100000 key_up(a=0x00) flags=0x100000 key_up(cmd=0x37)
+[ 86.276]   gate: allow | obs=168 net=65 inf=5876 line=0 disp=20 app=- fb=- total=6129 ms
+[ 86.281]   posted: unicode('1.80')
+[ 86.281]   gate: allow risk=0.00 (local, 2 ms) | obs=168 net=65 inf=5876 line=0 disp=25 app=- fb=- total=6134 ms
+
+[confirm] press return  (the focused element is unknown). Run it? [y/N] [ 86.282]   posted: key_down(return=0x24) key_up(return=0x24)
+[ 86.282]   gate: allow risk=0.00 (local, 1 ms) | obs=168 net=65 inf=5876 line=0 disp=25 app=- fb=- total=6134 ms
+[ 87.283]   gate: allow | obs=168 net=65 inf=5876 line=0 disp=1026 app=- fb=- total=7136 ms
+[ 87.297]   gate: allow | obs=168 net=65 inf=5876 line=0 disp=1040 app=- fb=- total=7150 ms
+[ 89.489] early step_done p=0.50 (0 ms)
+[ 89.490] turn 11: frame #50 age 164 ms, 1280x720, 102 KB -> chatgpt:gpt-6.1-terra
+[ 96.972] cmd 11.1  double 160 288
+[ 96.972] cmd 11.2  press cmd+a
+[ 96.972] cmd 11.3  type "1.80"
+[ 96.972] cmd 11.4  press tab
+[ 96.972] cmd 11.5  wait 1000
+[ 96.972] cmd 11.6  inspect 0 175 480 205
+[ 96.991]   posted: mouse_move(240.8,432.8) mouse_down(240.8,432.8) left mouse_up(240.8,432.8) left mouse_down(240.8,432.8) left n=2 mouse_up(240.8,432.8) left n=2
+[ 96.991]   gate: allow risk=0.00 (local, 1 ms) | obs=164 net=67 inf=7416 line=0 disp=19 app=- fb=- total=7666 ms
+[ 96.992]   posted: key_down(cmd=0x37) flags=0x100000 key_down(a=0x00) flags=0x100000 key_up(a=0x00) flags=0x100000 key_up(cmd=0x37)
+[ 96.992]   gate: allow | obs=164 net=67 inf=7416 line=0 disp=20 app=- fb=- total=7666 ms
+[ 96.997]   posted: unicode('1.80')
+[ 96.997]   gate: allow risk=0.00 (local, 2 ms) | obs=164 net=67 inf=7416 line=0 disp=25 app=- fb=- total=7672 ms
+[ 96.997]   posted: key_down(tab=0x30) key_up(tab=0x30)
+[ 96.997]   gate: allow | obs=164 net=67 inf=7416 line=0 disp=25 app=- fb=- total=7672 ms
+[ 97.998]   gate: allow | obs=164 net=67 inf=7416 line=0 disp=1026 app=- fb=- total=8673 ms
+[ 98.010]   gate: allow | obs=164 net=67 inf=7416 line=0 disp=1038 app=- fb=- total=8685 ms
+[ 99.719] early step_done p=0.50 (0 ms)
+[ 99.720] turn 12: frame #55 age 201 ms, 1280x720, 102 KB -> chatgpt:gpt-6.1-terra
+[107.117] cmd 12.1  answer "使用万得债券计算工具，按交易日、结算日均为 2026-12-16，到期收益率 1.80% 计算：\n- 净价：98.7622 元\n- 全价：99.3171 元\n- 修正久期：8.8408 年"
+[107.117] cmd 12.2  done "已用万得计算工具完成定价，未使用 Alice。"
+[107.117] answer: 94 chars
+[107.117]   gate: allow | obs=201 net=70 inf=7327 line=0 disp=1 app=- fb=- total=7598 ms
+[107.117]   gate: allow | obs=201 net=70 inf=7328 line=0 disp=0 app=- fb=- total=7599 ms
+[110.474] step_done p=0.50 (local, 0 ms)
+[110.478] result: done after 12 turn(s), 37 command(s): 已用万得计算工具完成定价，未使用 Alice。
+
+Per-action clocks (ms): obs=observation net=transport inf=inference line=writing the line disp=dispatch app=app response fb=feedback
+    #  command                               obs    net    inf   line   disp    app     fb  total
+-------------------------------------------------------------------------------------------------
+1.1    click 333 347                         125   3304   4898      0     27    302    900   8354
+2.1    click 149 118                         137     62   4730      0     18      -      -   4947
+2.2    press cmd+a                           137     62   4730      0     46      -      -   4976
+2.3    type "260016.IB"                      137     62   4730      0     52      -      -   4982
+2.4    wait 1500                             137     62   4730      0   1554      -      -   6483
+3.1    press return                          333     60   7048      0      2    209   1645   7443
+3.2    wait 1000                             333     60   7048      0   1003      -      -   8444
+3.3    inspect 0 100 480 220                 333     60   7048      0   1087      -      -   8528
+4.1    click 190 55                          115     58   5183      0     19      -      -   5375
+4.2    wait 1000                             115     58   5183      0   1019      -      -   6375
+5.1    click 150 138                         181     68   6040      0     19    316   1425   6308
+5.2    press cmd+a                           181     68   6040      0     19    314   1425   6310
+5.3    type "2026-12-16"                     181     68   6041      0     24    310   1425   6314
+5.4    press return                          181     68   6041      0     25    309   1425   6315
+5.5    wait 500                              181     68   6041      0    525      -      -   6816
+6.1    inspect 0 110 480 205                 150     61   6630      0     18      -      -   6860
+7.1    click 228 138                         197     70   5888      0     17    196   1009   6172
+7.2    wait 500                              197     70   5888      0    518      -      -   6673
+8.1    click 176 242                         244     72   5415      0     18      -      -   5750
+8.2    wait 500                              244     72   5415      0    519      -      -   6251
+8.3    inspect 0 110 480 310                 244     72   5415      0    532      -      -   6263
+9.1    click 176 242                          83     62   9198      0     19      -      -   9362
+9.2    wait 1000                              83     62   9198      0   1020      -      -  10363
+10.1    double 161 288                        168     65   5876      0     19      -      -   6128
+10.2    press cmd+a                           168     65   5876      0     20      -      -   6129
+10.3    type "1.80"                           168     65   5876      0     25      -      -   6134
+10.4    press return                          168     65   5876      0     25      -      -   6134
+10.5    wait 1000                             168     65   5876      0   1026      -      -   7136
+10.6    inspect 0 175 480 205                 168     65   5876      0   1040      -      -   7150
+11.1    double 160 288                        164     67   7416      0     19      -      -   7666
+11.2    press cmd+a                           164     67   7416      0     20      -      -   7666
+11.3    type "1.80"                           164     67   7416      0     25      -      -   7672
+11.4    press tab                             164     67   7416      0     25      -      -   7672
+11.5    wait 1000                             164     67   7416      0   1026      -      -   8673
+11.6    inspect 0 175 480 205                 164     67   7416      0   1038      -      -   8685
+12.1    answer "使用万得债券计算工具，按交易日、结算日均为 2...    201     70   7327      0      1      -      -   7598
+12.2    done "已用万得计算工具完成定价，未使用 Alice。"        201     70   7328      0      0      -      -   7599
+
+capture: 433 grabs, 61 kept by change gate, last grab 74.6 ms, encode 3.1 ms
+log: <test-dir>/runs-freefall3/20261217-081007-b449a2.jsonl

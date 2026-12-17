@@ -1,0 +1,8 @@
+# 第 1 轮 Freefall 配置（原文件 freefall-formal.toml），仅通过 --config 生效，不改 Freefall 全局配置
+codex_effort = "xhigh"
+# 截屏时排除的程序（原测试中为 ego lite 与 Grok Bot 的窗口）
+exclude_bundle_ids = ["com.citrolabs.ego.lite", "com.anysphere.sand"]
+max_turns = 40
+max_seconds = 300.0
+# 原值是测试机上的绝对路径，这里改成相对路径（相对运行脚本时所在的仓库根目录）
+runs_dir = "rounds/round-01/freefall/runs"

@@ -1,0 +1,737 @@
+start 2026-12-17 07:35:29
+[  0.001] freefall 0.2.0 | mode=LIVE | session 20261217-073529-b9f0fe
+[  0.002] provider=chatgpt:gpt-6.1-terra decider=local
+[  0.128] capture: screencapturekit display 70 1920x1080 pt @1x, <= 1280 px, 4 fps max, change-gated
+[  0.143] input tap on: Esc twice within 1 s stops everything; your input pauses the agent
+[  0.143] task: 在万得里看贵州茅台（600519）的日K线，并把上证指数叠加上去对比。请回答：①截至2026年12月16日，茅台日K的20日、60日均线各是多少？②近60个交易日，茅台和上证指数各涨跌了多少，茅台跑赢（或跑输）上证指数多少个百分点？③茅台的 Wind ESG 评级是什么？不要使用万得自带的 AI 助手 Alice。
+[  0.257] turn 1: frame #1 age 128 ms, 1280x720, 111 KB -> chatgpt:gpt-6.1-terra
+[  8.624] cmd 1.1  type "600519"
+[  8.624] cmd 1.2  wait 1000
+[  8.652]   posted: unicode('600519')
+[  8.652]   gate: allow risk=0.00 (local, 0 ms) | obs=128 net=2128 inf=6239 line=0 disp=29 app=- fb=- total=8524 ms
+[  9.653]   gate: allow | obs=128 net=2128 inf=6239 line=0 disp=1030 app=- fb=- total=9525 ms
+[ 11.024] early step_done p=0.50 (0 ms)
+[ 11.025] turn 2: frame #7 age 213 ms, 1280x720, 109 KB -> chatgpt:gpt-6.1-terra
+[ 16.782] cmd 2.1  box 1031 509 242 21 "贵州茅台"
+[ 16.783] cmd 2.2  click 1142 519
+[ 16.783] cmd 2.3  wait 1500
+[ 16.783]   gate: allow | obs=213 net=68 inf=5690 line=0 disp=0 app=- fb=- total=5971 ms
+[ 16.803]   posted: mouse_move(1713.8,779.2) mouse_down(1713.8,779.2) left mouse_up(1713.8,779.2) left
+[ 16.803]   gate: allow risk=0.00 (local, 1 ms) | obs=213 net=68 inf=5690 line=0 disp=21 app=- fb=- total=5992 ms
+[ 18.304]   gate: allow | obs=213 net=68 inf=5690 line=0 disp=1521 app=- fb=- total=7492 ms
+[ 18.304] early step_done p=0.50 (0 ms)
+[ 18.304] turn 3: frame #11 age 105 ms, 1280x720, 116 KB -> chatgpt:gpt-6.1-terra
+[ 24.209] cmd 3.1  click 295 91
+[ 24.209] cmd 3.2  wait 1000
+[ 24.227]   posted: mouse_move(443.2,137.2) mouse_down(443.2,137.2) left mouse_up(443.2,137.2) left
+[ 24.227]   gate: allow risk=0.00 (local, 1 ms) | obs=105 net=63 inf=5842 line=0 disp=18 app=- fb=- total=6028 ms
+[ 25.229]   gate: allow | obs=105 net=63 inf=5842 line=0 disp=1019 app=- fb=- total=7030 ms
+[ 25.392] early step_done p=0.50 (0 ms)
+[ 25.392] turn 4: frame #16 age 315 ms, 1280x720, 116 KB -> chatgpt:gpt-6.1-terra
+[ 30.982] cmd 4.1  click 275 91
+[ 30.982] cmd 4.2  wait 1000
+[ 31.000]   posted: mouse_move(413.2,137.2) mouse_down(413.2,137.2) left mouse_up(413.2,137.2) left
+[ 31.000]   gate: allow risk=0.00 (local, 1 ms) | obs=315 net=56 inf=5534 line=0 disp=18 app=- fb=- total=5923 ms
+[ 32.001]   gate: allow | obs=315 net=56 inf=5534 line=0 disp=1019 app=- fb=- total=6924 ms
+[ 32.216] early step_done p=0.50 (0 ms)
+[ 32.217] turn 5: frame #20 age 267 ms, 1280x720, 113 KB -> chatgpt:gpt-6.1-terra
+[ 39.504] cmd 5.1  click 500 250 right
+[ 39.504] cmd 5.2  wait 1000
+[ 39.522]   posted: mouse_move(750.8,375.8) mouse_down(750.8,375.8) right mouse_up(750.8,375.8) right
+[ 39.523]   gate: allow risk=0.00 (local, 1 ms) | obs=267 net=71 inf=7217 line=0 disp=18 app=- fb=- total=7573 ms
+[ 40.523]   gate: allow | obs=267 net=71 inf=7217 line=0 disp=1019 app=- fb=- total=8574 ms
+[ 42.547] early step_done p=0.50 (0 ms)
+[ 42.547] turn 6: frame #25 age 152 ms, 1280x720, 118 KB -> chatgpt:gpt-6.1-terra
+[ 49.168] cmd 6.1  press escape
+[ 49.168] cmd 6.2  click 809 155
+[ 49.168] cmd 6.3  wait 1000
+[ 49.168] cmd 6.4  inspect 0 80 900 120
+[ 49.169]   posted: key_down(escape=0x35) key_up(escape=0x35)
+[ 49.169]   gate: allow | obs=152 net=66 inf=6555 line=0 disp=1 app=- fb=- total=6774 ms
+[ 49.186]   posted: mouse_move(1214.2,233.2) mouse_down(1214.2,233.2) left mouse_up(1214.2,233.2) left
+[ 49.186]   gate: allow risk=0.00 (local, 1 ms) | obs=152 net=66 inf=6556 line=0 disp=18 app=- fb=- total=6792 ms
+[ 50.188]   gate: allow | obs=152 net=66 inf=6556 line=0 disp=1020 app=- fb=- total=7793 ms
+[ 50.264]   gate: allow | obs=152 net=66 inf=6556 line=0 disp=1096 app=- fb=- total=7870 ms
+[ 51.766] early step_done p=0.50 (0 ms)
+[ 51.767] turn 7: frame #30 age 199 ms, 1280x720, 116 KB -> chatgpt:gpt-6.1-terra
+[ 59.949] cmd 7.1  move 838 166
+[ 59.949] cmd 7.2  wait 800
+[ 59.949] cmd 7.3  inspect 0 80 900 180
+[ 59.950]   posted: mouse_move(1257.8,249.8)
+[ 59.951]   gate: allow | obs=199 net=71 inf=8111 line=0 disp=2 app=- fb=- total=8384 ms
+[ 60.752]   gate: allow | obs=199 net=71 inf=8112 line=0 disp=803 app=- fb=- total=9185 ms
+[ 60.759]   gate: allow | obs=199 net=71 inf=8112 line=0 disp=810 app=- fb=- total=9192 ms
+[ 62.546] turn 8: frame #35 age 276 ms, 1280x720, 116 KB -> chatgpt:gpt-6.1-terra
+[ 69.231] cmd 8.1  click 500 250 right
+[ 69.231] cmd 8.2  wait 700
+[ 69.248]   posted: mouse_move(750.8,375.8) mouse_down(750.8,375.8) right mouse_up(750.8,375.8) right
+[ 69.248]   gate: allow risk=0.00 (local, 1 ms) | obs=276 net=64 inf=6621 line=0 disp=17 app=- fb=- total=6978 ms
+[ 69.949]   gate: allow | obs=276 net=64 inf=6621 line=0 disp=718 app=- fb=- total=7679 ms
+[ 72.275] cmd 8.3  inspect 300 150 500 500
+[ 72.288]   gate: allow | obs=276 net=64 inf=9665 line=0 disp=13 app=- fb=- total=10018 ms
+[ 75.616] early step_done p=0.50 (0 ms)
+[ 75.616] turn 9: frame #41 age 94 ms, 1280x720, 118 KB -> chatgpt:gpt-6.1-terra
+[ 84.372] cmd 9.1  move 837 175
+[ 84.372] cmd 9.2  wait 800
+[ 84.372] cmd 9.3  inspect 0 80 900 100
+[ 84.374]   posted: mouse_move(1256.2,263.2)
+[ 84.375]   gate: allow | obs=94 net=60 inf=8696 line=0 disp=2 app=- fb=- total=8852 ms
+[ 85.176]   gate: allow | obs=94 net=60 inf=8696 line=0 disp=804 app=- fb=- total=9654 ms
+[ 85.185]   gate: allow | obs=94 net=60 inf=8696 line=0 disp=813 app=- fb=- total=9664 ms
+[ 87.007] turn 10: frame #47 age 283 ms, 1280x720, 118 KB -> chatgpt:gpt-6.1-terra
+[ 93.956] cmd 10.1  click 834 153
+[ 93.956] cmd 10.2  wait 800
+[ 93.956] cmd 10.3  inspect 0 80 900 100
+[ 93.973]   posted: mouse_move(1251.8,230.2) mouse_down(1251.8,230.2) left mouse_up(1251.8,230.2) left
+[ 93.973]   gate: allow risk=0.00 (local, 1 ms) | obs=283 net=64 inf=6886 line=0 disp=18 app=- fb=- total=7250 ms
+[ 94.774]   gate: allow | obs=283 net=64 inf=6886 line=0 disp=818 app=- fb=- total=8051 ms
+[ 94.780]   gate: allow | obs=283 net=64 inf=6886 line=0 disp=824 app=- fb=- total=8057 ms
+[ 96.431] early step_done p=0.50 (0 ms)
+[ 96.432] turn 11: frame #51 age 270 ms, 1280x720, 116 KB -> chatgpt:gpt-6.1-terra
+[102.674] cmd 11.1  click 500 250 right
+[102.674] cmd 11.2  wait 700
+[102.692]   posted: mouse_move(750.8,375.8) mouse_down(750.8,375.8) right mouse_up(750.8,375.8) right
+[102.692]   gate: allow risk=0.00 (local, 2 ms) | obs=270 net=67 inf=6176 line=0 disp=18 app=- fb=- total=6531 ms
+[103.393]   gate: allow | obs=270 net=67 inf=6176 line=0 disp=719 app=- fb=- total=7232 ms
+[105.916] early step_done p=0.50 (0 ms)
+[105.916] turn 12: frame #56 age 72 ms, 1280x720, 118 KB -> chatgpt:gpt-6.1-terra
+[112.458] cmd 12.1  press esc
+[112.459] cmd 12.2  inspect 0 80 900 570
+[112.461]   posted: key_down(escape=0x35) key_up(escape=0x35)
+[112.461]   gate: allow | obs=72 net=59 inf=6484 line=0 disp=2 app=- fb=- total=6617 ms
+[112.470]   gate: allow | obs=72 net=59 inf=6484 line=0 disp=12 app=- fb=- total=6627 ms
+[115.334] early step_done p=0.50 (0 ms)
+[115.335] turn 13: frame #61 age 313 ms, 1280x720, 117 KB -> chatgpt:gpt-6.1-terra
+[120.933] cmd 13.1  click 400 300 right
+[120.933] cmd 13.2  wait 500
+[120.951]   posted: mouse_move(600.8,450.8) mouse_down(600.8,450.8) right mouse_up(600.8,450.8) right
+[120.951]   gate: allow risk=0.00 (local, 1 ms) | obs=314 net=61 inf=5537 line=0 disp=18 app=- fb=- total=5930 ms
+[121.452]   gate: allow | obs=314 net=61 inf=5538 line=0 disp=519 app=- fb=- total=6431 ms
+[122.102] early step_done p=0.50 (0 ms)
+[122.102] turn 14: frame #65 age 199 ms, 1280x720, 118 KB -> chatgpt:gpt-6.1-terra
+[127.828] cmd 14.1  move 477 297
+[127.828] cmd 14.2  wait 800
+[127.829]   posted: mouse_move(716.2,446.2)
+[127.829]   gate: allow | obs=199 net=72 inf=5654 line=0 disp=1 app=- fb=- total=5926 ms
+[128.630]   gate: allow | obs=199 net=72 inf=5655 line=0 disp=802 app=- fb=- total=6727 ms
+[129.915] turn 15: frame #69 age 110 ms, 1280x720, 119 KB -> chatgpt:gpt-6.1-terra
+[136.168] cmd 15.1  box 536 376 78 18 "显示均线"
+[136.168] cmd 15.2  click 572 385
+[136.168] cmd 15.3  wait 800
+[136.168] cmd 15.4  inspect 0 80 900 120
+[136.168]   gate: allow | obs=110 net=61 inf=6192 line=0 disp=0 app=- fb=- total=6364 ms
+[136.187]   posted: mouse_move(858.8,578.2) mouse_down(858.8,578.2) left mouse_up(858.8,578.2) left
+[136.187]   gate: allow risk=0.00 (local, 2 ms) | obs=110 net=61 inf=6192 line=0 disp=19 app=- fb=- total=6382 ms
+[136.988]   gate: allow | obs=110 net=61 inf=6192 line=0 disp=820 app=- fb=- total=7184 ms
+[137.003]   gate: allow | obs=110 net=61 inf=6192 line=0 disp=835 app=- fb=- total=7199 ms
+[137.470] early step_done p=0.50 (0 ms)
+[137.470] turn 16: frame #73 age 277 ms, 1280x720, 116 KB -> chatgpt:gpt-6.1-terra
+[143.761] cmd 16.1  move 838 158
+[143.761] cmd 16.2  wait 700
+[143.762] cmd 16.3  inspect 0 85 900 100
+[143.764]   posted: mouse_move(1257.8,237.8)
+[143.764]   gate: allow | obs=277 net=67 inf=6224 line=0 disp=2 app=- fb=- total=6570 ms
+[144.466]   gate: allow | obs=277 net=67 inf=6225 line=0 disp=705 app=- fb=- total=7274 ms
+[144.472]   gate: allow | obs=277 net=67 inf=6225 line=0 disp=711 app=- fb=- total=7280 ms
+[145.053] turn 17: frame #77 age 215 ms, 1280x720, 116 KB -> chatgpt:gpt-6.1-terra
+[153.032] cmd 17.1  click 400 300 right
+[153.032] cmd 17.2  wait 500
+[153.050]   posted: mouse_move(600.8,450.8) mouse_down(600.8,450.8) right mouse_up(600.8,450.8) right
+[153.050]   gate: allow risk=0.00 (local, 1 ms) | obs=214 net=2403 inf=5576 line=0 disp=18 app=- fb=- total=8211 ms
+[153.551]   gate: allow | obs=214 net=2403 inf=5577 line=0 disp=519 app=- fb=- total=8712 ms
+[154.296] early step_done p=0.50 (0 ms)
+[154.296] turn 18: frame #82 age 291 ms, 1280x720, 118 KB -> chatgpt:gpt-6.1-terra
+[159.565] cmd 18.1  move 474 298
+[159.565] cmd 18.2  wait 800
+[159.567]   posted: mouse_move(711.8,447.8)
+[159.567]   gate: allow | obs=291 net=61 inf=5208 line=0 disp=2 app=- fb=- total=5562 ms
+[160.368]   gate: allow | obs=291 net=61 inf=5209 line=0 disp=803 app=- fb=- total=6363 ms
+[160.849] turn 19: frame #86 age 214 ms, 1280x720, 119 KB -> chatgpt:gpt-6.1-terra
+[167.057] cmd 19.1  box 536 392 80 19 "均线设置"
+[167.057] cmd 19.2  click 570 402
+[167.057] cmd 19.3  wait 700
+[167.057]   gate: allow | obs=214 net=70 inf=6138 line=0 disp=0 app=- fb=- total=6423 ms
+[167.074]   posted: mouse_move(855.8,603.8) mouse_down(855.8,603.8) left mouse_up(855.8,603.8) left
+[167.074]   gate: allow risk=0.00 (local, 1 ms) | obs=214 net=70 inf=6138 line=0 disp=17 app=- fb=- total=6440 ms
+[167.775]   gate: allow | obs=214 net=70 inf=6138 line=0 disp=718 app=- fb=- total=7141 ms
+[168.110] early step_done p=0.50 (0 ms)
+[168.111] turn 20: frame #91 age 88 ms, 1280x720, 117 KB -> chatgpt:gpt-6.1-terra
+[173.061] cmd 20.1  press return
+[173.062] cmd 20.2  wait 500
+[173.062] cmd 20.3  click 400 300 right
+[173.062] cmd 20.4  wait 500
+
+[confirm] press return  (the focused element is unknown). Run it? [y/N] [173.068]   posted: key_down(return=0x24) key_up(return=0x24)
+[173.068]   gate: allow risk=0.00 (local, 2 ms) | obs=88 net=60 inf=4890 line=0 disp=7 app=- fb=- total=5045 ms
+[173.569]   gate: allow | obs=88 net=60 inf=4891 line=0 disp=508 app=- fb=- total=5546 ms
+[173.586]   posted: mouse_move(600.8,450.8) mouse_down(600.8,450.8) right mouse_up(600.8,450.8) right
+[173.586]   gate: allow risk=0.00 (local, 2 ms) | obs=88 net=60 inf=4891 line=0 disp=524 app=- fb=- total=5563 ms
+[174.087]   gate: allow | obs=88 net=60 inf=4891 line=0 disp=1025 app=- fb=- total=6065 ms
+[174.191] early step_done p=0.50 (0 ms)
+[174.192] turn 21: frame #95 age 313 ms, 1280x720, 118 KB -> chatgpt:gpt-6.1-terra
+[179.834] cmd 21.1  move 473 297
+[179.834] cmd 21.2  wait 800
+[179.834]   posted: mouse_move(710.2,446.2)
+[179.834]   gate: allow | obs=313 net=61 inf=5582 line=0 disp=0 app=- fb=- total=5956 ms
+[180.635]   gate: allow | obs=313 net=61 inf=5582 line=0 disp=802 app=- fb=- total=6757 ms
+[181.241] turn 22: frame #99 age 228 ms, 1280x720, 119 KB -> chatgpt:gpt-6.1-terra
+[187.578] cmd 22.1  click 572 297
+[187.579] cmd 22.2  wait 700
+[187.598]   posted: mouse_move(858.8,446.2) mouse_down(858.8,446.2) left mouse_up(858.8,446.2) left
+[187.598]   gate: allow risk=0.00 (local, 2 ms) | obs=228 net=68 inf=6269 line=0 disp=19 app=- fb=- total=6584 ms
+[188.299]   gate: allow | obs=228 net=68 inf=6270 line=0 disp=721 app=- fb=- total=7286 ms
+[188.922] early step_done p=0.50 (0 ms)
+[188.922] turn 23: frame #103 age 277 ms, 1280x720, 116 KB -> chatgpt:gpt-6.1-terra
+[196.011] cmd 23.1  inspect 0 75 900 65
+[196.011] cmd 23.2  inspect 1090 120 190 85
+[196.022]   gate: allow | obs=277 net=66 inf=7023 line=0 disp=11 app=- fb=- total=7377 ms
+[196.032]   gate: allow | obs=277 net=66 inf=7023 line=0 disp=21 app=- fb=- total=7387 ms
+[197.290] turn 24: frame #107 age 235 ms, 1280x720, 123 KB -> chatgpt:gpt-6.1-terra
+[203.688] cmd 24.1  move 837 169
+[203.688] cmd 24.2  wait 800
+[203.688] cmd 24.3  inspect 0 85 900 45
+[203.688] cmd 24.4  inspect 1090 130 190 130
+[203.691]   posted: mouse_move(1256.2,254.2)
+[203.691]   gate: allow | obs=234 net=69 inf=6329 line=0 disp=3 app=- fb=- total=6635 ms
+[204.492]   gate: allow | obs=234 net=69 inf=6329 line=0 disp=805 app=- fb=- total=7437 ms
+[204.504]   gate: allow | obs=234 net=69 inf=6329 line=0 disp=816 app=- fb=- total=7449 ms
+[204.511]   gate: allow | obs=234 net=69 inf=6329 line=0 disp=823 app=- fb=- total=7456 ms
+[206.812] turn 25: frame #112 age 333 ms, 1280x720, 125 KB -> chatgpt:gpt-6.1-terra
+[215.202] cmd 25.1  inspect 75 108 420 14
+[215.202] cmd 25.2  inspect 1125 195 110 52
+[215.227]   gate: allow | obs=333 net=59 inf=8331 line=0 disp=24 app=- fb=- total=8748 ms
+[215.231]   gate: allow | obs=333 net=59 inf=8332 line=0 disp=29 app=- fb=- total=8752 ms
+[218.026] turn 26: frame #117 age 329 ms, 1280x720, 124 KB -> chatgpt:gpt-6.1-terra
+[224.122] cmd 26.1  inspect 915 125 365 110
+[224.122] cmd 26.2  inspect 20 100 600 25
+[224.137]   gate: allow | obs=329 net=61 inf=6035 line=0 disp=14 app=- fb=- total=6440 ms
+[224.141]   gate: allow | obs=329 net=61 inf=6036 line=0 disp=18 app=- fb=- total=6444 ms
+[226.906] turn 27: frame #122 age 282 ms, 1280x720, 124 KB -> chatgpt:gpt-6.1-terra
+[237.688] cmd 27.1  inspect 1090 125 190 95
+[237.689] cmd 27.2  inspect 70 106 340 18
+[237.695]   gate: allow | obs=282 net=64 inf=10719 line=0 disp=6 app=- fb=- total=11072 ms
+[237.704]   gate: allow | obs=282 net=64 inf=10720 line=0 disp=15 app=- fb=- total=11081 ms
+[240.988] turn 28: frame #129 age 87 ms, 1280x720, 124 KB -> chatgpt:gpt-6.1-terra
+[251.287] cmd 28.1  type "000001.SH"
+[251.288] cmd 28.2  wait 1000
+[251.295]   posted: unicode('000001.SH')
+[251.295]   gate: allow risk=0.00 (local, 2 ms) | obs=87 net=61 inf=10239 line=0 disp=8 app=- fb=- total=10394 ms
+[252.297]   gate: allow | obs=87 net=61 inf=10239 line=0 disp=1009 app=- fb=- total=11396 ms
+[252.297] early step_done p=0.50 (0 ms)
+[252.298] turn 29: frame #135 age 190 ms, 1280x720, 120 KB -> chatgpt:gpt-6.1-terra
+[258.171] cmd 29.1  box 1031 508 239 23 "上证指数"
+[258.172] cmd 29.2  click 1143 519
+[258.172] cmd 29.3  wait 1000
+[258.172]   gate: allow | obs=190 net=70 inf=5804 line=0 disp=1 app=- fb=- total=6065 ms
+[258.191]   posted: mouse_move(1715.2,779.2) mouse_down(1715.2,779.2) left mouse_up(1715.2,779.2) left
+[258.191]   gate: allow risk=0.00 (local, 2 ms) | obs=190 net=70 inf=5804 line=0 disp=20 app=- fb=- total=6084 ms
+[259.193]   gate: allow | obs=190 net=70 inf=5804 line=0 disp=1021 app=- fb=- total=7086 ms
+[259.478] early step_done p=0.50 (0 ms)
+[259.478] turn 30: frame #140 age 248 ms, 1280x720, 122 KB -> chatgpt:gpt-6.1-terra
+[265.394] cmd 30.1  type "600519"
+[265.394] cmd 30.2  wait 1000
+[265.401]   posted: unicode('600519')
+[265.401]   gate: allow risk=0.00 (local, 1 ms) | obs=248 net=72 inf=5844 line=0 disp=7 app=- fb=- total=6171 ms
+[266.402]   gate: allow | obs=248 net=72 inf=5845 line=0 disp=1008 app=- fb=- total=7172 ms
+[266.917] early step_done p=0.50 (0 ms)
+[266.917] turn 31: frame #144 age 299 ms, 1280x720, 115 KB -> chatgpt:gpt-6.1-terra
+[274.587] cmd 31.1  box 1032 508 239 23 "贵州茅台"
+[274.587] cmd 31.2  click 1143 519
+[274.587] cmd 31.3  wait 1000
+[274.587]   gate: allow | obs=299 net=62 inf=7608 line=0 disp=0 app=- fb=- total=7969 ms
+[274.604]   posted: mouse_move(1715.2,779.2) mouse_down(1715.2,779.2) left mouse_up(1715.2,779.2) left
+[274.604]   gate: allow risk=0.00 (local, 1 ms) | obs=299 net=62 inf=7608 line=0 disp=17 app=- fb=- total=7985 ms
+[275.604]   gate: allow | obs=299 net=62 inf=7608 line=0 disp=1017 app=- fb=- total=8986 ms
+[275.673] early step_done p=0.50 (0 ms)
+[275.673] turn 32: frame #150 age 138 ms, 1280x720, 116 KB -> chatgpt:gpt-6.1-terra
+[283.383] cmd 32.1  inspect 0 72 520 65
+[283.383] cmd 32.2  inspect 0 625 480 30
+[283.391]   gate: allow | obs=138 net=62 inf=7648 line=0 disp=8 app=- fb=- total=7856 ms
+[283.398]   gate: allow | obs=138 net=62 inf=7648 line=0 disp=15 app=- fb=- total=7864 ms
+[285.088] turn 33: frame #154 age 127 ms, 1280x720, 116 KB -> chatgpt:gpt-6.1-terra
+[291.317] cmd 33.1  click 418 260 right
+[291.317] cmd 33.2  wait 1000
+[291.336]   posted: mouse_move(627.8,390.8) mouse_down(627.8,390.8) right mouse_up(627.8,390.8) right
+[291.336]   gate: allow risk=0.00 (local, 1 ms) | obs=127 net=61 inf=6168 line=0 disp=19 app=- fb=- total=6376 ms
+[292.338]   gate: allow | obs=127 net=61 inf=6168 line=0 disp=1020 app=- fb=- total=7377 ms
+[293.873] early step_done p=0.50 (0 ms)
+[293.874] turn 34: frame #159 age 246 ms, 1280x720, 117 KB -> chatgpt:gpt-6.1-terra
+[300.438] cmd 34.1  click 446 268
+[300.438] cmd 34.2  wait 1000
+[300.457]   posted: mouse_move(669.8,402.8) mouse_down(669.8,402.8) left mouse_up(669.8,402.8) left
+[300.457]   gate: allow risk=0.00 (local, 2 ms) | obs=246 net=72 inf=6492 line=0 disp=19 app=- fb=- total=6829 ms
+[301.458]   gate: allow | obs=246 net=72 inf=6492 line=0 disp=1019 app=- fb=- total=7830 ms
+[301.459] early step_done p=0.50 (0 ms)
+[301.459] turn 35: frame #163 age 180 ms, 1280x720, 117 KB -> chatgpt:gpt-6.1-terra
+[307.862] cmd 35.1  click 706 468
+[307.862] cmd 35.2  click 305 193 right
+[307.863] cmd 35.3  wait 1000
+[307.881]   posted: mouse_move(1059.8,702.8) mouse_down(1059.8,702.8) left mouse_up(1059.8,702.8) left
+[307.881]   gate: allow risk=0.00 (local, 2 ms) | obs=180 net=69 inf=6335 line=0 disp=19 app=- fb=- total=6602 ms
+[307.897]   posted: mouse_move(458.2,290.2) mouse_down(458.2,290.2) right mouse_up(458.2,290.2) right
+[307.897]   gate: allow risk=0.00 (local, 2 ms) | obs=180 net=69 inf=6335 line=0 disp=35 app=- fb=- total=6618 ms
+[308.899]   gate: allow | obs=180 net=69 inf=6335 line=0 disp=1036 app=- fb=- total=7620 ms
+[308.993] early step_done p=0.50 (0 ms)
+[308.993] turn 36: frame #167 age 326 ms, 1280x720, 119 KB -> chatgpt:gpt-6.1-terra
+[314.910] cmd 36.1  move 375 273
+[314.910] cmd 36.2  wait 1000
+[314.911]   posted: mouse_move(563.2,410.2)
+[314.911]   gate: allow | obs=326 net=60 inf=5857 line=0 disp=1 app=- fb=- total=6245 ms
+[315.912]   gate: allow | obs=326 net=60 inf=5858 line=0 disp=1002 app=- fb=- total=7246 ms
+[316.274] turn 37: frame #171 age 222 ms, 1280x720, 120 KB -> chatgpt:gpt-6.1-terra
+[321.841] cmd 37.1  click 479 360
+[321.842] cmd 37.2  wait 1000
+[321.860]   posted: mouse_move(719.2,540.8) mouse_down(719.2,540.8) left mouse_up(719.2,540.8) left
+[321.860]   gate: allow risk=0.00 (local, 2 ms) | obs=222 net=67 inf=5500 line=0 disp=18 app=- fb=- total=5807 ms
+[322.861]   gate: allow | obs=222 net=67 inf=5500 line=0 disp=1020 app=- fb=- total=6809 ms
+[323.097] early step_done p=0.50 (0 ms)
+[323.098] turn 38: frame #175 age 166 ms, 1280x720, 117 KB -> chatgpt:gpt-6.1-terra
+[329.337] cmd 38.1  click 479 360 right
+[329.338] cmd 38.2  wait 1000
+[329.356]   posted: mouse_move(719.2,540.8) mouse_down(719.2,540.8) right mouse_up(719.2,540.8) right
+[329.356]   gate: allow risk=0.00 (local, 1 ms) | obs=166 net=67 inf=6174 line=0 disp=18 app=- fb=- total=6424 ms
+[330.356]   gate: allow | obs=166 net=67 inf=6174 line=0 disp=1018 app=- fb=- total=7424 ms
+[330.531] early step_done p=0.50 (0 ms)
+[330.532] turn 39: frame #179 age 203 ms, 1280x720, 119 KB -> chatgpt:gpt-6.1-terra
+[335.383] cmd 39.1  move 550 297
+[335.383] cmd 39.2  wait 1000
+[335.384]   posted: mouse_move(825.8,446.2)
+[335.385]   gate: allow | obs=203 net=67 inf=4785 line=0 disp=2 app=- fb=- total=5056 ms
+[336.386]   gate: allow | obs=203 net=67 inf=4785 line=0 disp=1003 app=- fb=- total=6057 ms
+[336.386] turn 40: frame #182 age 196 ms, 1280x720, 120 KB -> chatgpt:gpt-6.1-terra
+[342.258] cmd 40.1  click 654 385
+[342.258] cmd 40.2  wait 1000
+[342.277]   posted: mouse_move(981.8,578.2) mouse_down(981.8,578.2) left mouse_up(981.8,578.2) left
+[342.277]   gate: allow risk=0.00 (local, 1 ms) | obs=196 net=58 inf=5813 line=0 disp=20 app=- fb=- total=6087 ms
+[343.279]   gate: allow | obs=196 net=58 inf=5814 line=0 disp=1021 app=- fb=- total=7089 ms
+[343.484] early step_done p=0.50 (0 ms)
+[343.484] turn 41: frame #186 age 167 ms, 1280x720, 116 KB -> chatgpt:gpt-6.1-terra
+[350.942] cmd 41.1  inspect 900 85 380 170
+[350.954]   gate: allow | obs=167 net=65 inf=7393 line=0 disp=12 app=- fb=- total=7637 ms
+[353.520] cmd 41.2  move 834 160
+[353.520] cmd 41.3  wait 1000
+[353.520] cmd 41.4  inspect 10 90 880 65
+[353.523]   posted: mouse_move(1251.8,240.8)
+[353.523]   gate: allow | obs=167 net=65 inf=9971 line=0 disp=3 app=- fb=- total=10206 ms
+[354.525]   gate: allow | obs=167 net=65 inf=9971 line=0 disp=1005 app=- fb=- total=11208 ms
+[354.536]   gate: allow | obs=167 net=65 inf=9971 line=0 disp=1015 app=- fb=- total=11219 ms
+[354.989] turn 42: frame #192 age 204 ms, 1280x720, 116 KB -> chatgpt:gpt-6.1-terra
+[364.317] cmd 42.1  click 570 210 right
+[364.317] cmd 42.2  wait 1000
+[364.335]   posted: mouse_move(855.8,315.8) mouse_down(855.8,315.8) right mouse_up(855.8,315.8) right
+[364.335]   gate: allow risk=0.00 (local, 1 ms) | obs=204 net=66 inf=9262 line=0 disp=18 app=- fb=- total=9550 ms
+[365.336]   gate: allow | obs=204 net=66 inf=9262 line=0 disp=1019 app=- fb=- total=10552 ms
+[366.077] early step_done p=0.50 (0 ms)
+[366.077] turn 43: frame #197 age 88 ms, 1280x720, 119 KB -> chatgpt:gpt-6.1-terra
+[372.334] cmd 43.1  click 626 289
+[372.334] cmd 43.2  wait 1000
+[372.353]   posted: mouse_move(939.8,434.2) mouse_down(939.8,434.2) left mouse_up(939.8,434.2) left
+[372.353]   gate: allow risk=0.00 (local, 1 ms) | obs=88 net=60 inf=6197 line=0 disp=19 app=- fb=- total=6364 ms
+[373.354]   gate: allow | obs=88 net=60 inf=6198 line=0 disp=1020 app=- fb=- total=7365 ms
+[373.371] early step_done p=0.50 (0 ms)
+[373.372] turn 44: frame #201 age 247 ms, 1280x720, 120 KB -> chatgpt:gpt-6.1-terra
+[379.443] cmd 44.1  click 752 394
+[379.443] cmd 44.2  wait 1000
+[379.462]   posted: mouse_move(1128.8,591.8) mouse_down(1128.8,591.8) left mouse_up(1128.8,591.8) left
+[379.462]   gate: allow risk=0.00 (local, 2 ms) | obs=247 net=71 inf=6000 line=0 disp=19 app=- fb=- total=6337 ms
+[380.463]   gate: allow | obs=247 net=71 inf=6001 line=0 disp=1020 app=- fb=- total=7339 ms
+[381.619] early step_done p=0.50 (0 ms)
+[381.620] turn 45: frame #206 age 92 ms, 1280x720, 117 KB -> chatgpt:gpt-6.1-terra
+[388.570] cmd 45.1  click 639 254
+[388.570] cmd 45.2  move 838 146
+[388.570] cmd 45.3  wait 1000
+[388.570] cmd 45.4  inspect 10 85 890 55
+[388.571] cmd 45.5  inspect 910 85 370 130
+[388.589]   posted: mouse_move(959.2,381.8) mouse_down(959.2,381.8) left mouse_up(959.2,381.8) left
+[388.589]   gate: allow risk=0.00 (local, 2 ms) | obs=92 net=62 inf=6889 line=0 disp=18 app=- fb=- total=7061 ms
+[388.589]   posted: mouse_move(1257.8,219.8)
+[388.589]   gate: allow | obs=92 net=62 inf=6889 line=0 disp=18 app=- fb=- total=7062 ms
+[389.590]   gate: allow | obs=92 net=62 inf=6889 line=0 disp=1020 app=- fb=- total=8063 ms
+[389.596]   gate: allow | obs=92 net=62 inf=6889 line=0 disp=1026 app=- fb=- total=8069 ms
+[389.604]   gate: allow | obs=92 net=62 inf=6889 line=0 disp=1034 app=- fb=- total=8077 ms
+[389.605] early step_done p=0.50 (0 ms)
+[389.605] turn 46: frame #211 age 176 ms, 1280x720, 116 KB -> chatgpt:gpt-6.1-terra
+[396.747] cmd 46.1  click 550 230 right
+[396.747] cmd 46.2  wait 1000
+[396.766]   posted: mouse_move(825.8,345.8) mouse_down(825.8,345.8) right mouse_up(825.8,345.8) right
+[396.767]   gate: allow risk=0.00 (local, 2 ms) | obs=176 net=51 inf=7091 line=0 disp=19 app=- fb=- total=7338 ms
+[397.768]   gate: allow | obs=176 net=51 inf=7092 line=0 disp=1020 app=- fb=- total=8340 ms
+[398.006] early step_done p=0.50 (0 ms)
+[398.007] turn 47: frame #215 age 167 ms, 1280x720, 118 KB -> chatgpt:gpt-6.1-terra
+[404.198] cmd 47.1  move 620 298
+[404.198] cmd 47.2  wait 1000
+[404.199]   posted: mouse_move(930.8,447.8)
+[404.200]   gate: allow | obs=167 net=61 inf=6130 line=0 disp=2 app=- fb=- total=6360 ms
+[405.201]   gate: allow | obs=167 net=61 inf=6130 line=0 disp=1003 app=- fb=- total=7362 ms
+[405.201] turn 48: frame #219 age 224 ms, 1280x720, 120 KB -> chatgpt:gpt-6.1-terra
+[411.064] cmd 48.1  click 727 402
+[411.064] cmd 48.2  wait 1000
+[411.083]   posted: mouse_move(1091.2,603.8) mouse_down(1091.2,603.8) left mouse_up(1091.2,603.8) left
+[411.083]   gate: allow risk=0.00 (local, 1 ms) | obs=224 net=60 inf=5802 line=0 disp=19 app=- fb=- total=6105 ms
+[412.084]   gate: allow | obs=224 net=60 inf=5803 line=0 disp=1020 app=- fb=- total=7107 ms
+[412.512] early step_done p=0.50 (0 ms)
+[412.512] turn 49: frame #224 age 139 ms, 1280x720, 117 KB -> chatgpt:gpt-6.1-terra
+[419.754] cmd 49.1  click 640 255
+[419.755] cmd 49.2  click 19 642
+[419.755] cmd 49.3  wait 1000
+[419.773]   posted: mouse_move(960.8,383.2) mouse_down(960.8,383.2) left mouse_up(960.8,383.2) left
+[419.773]   gate: allow risk=0.00 (local, 2 ms) | obs=139 net=62 inf=7180 line=0 disp=19 app=- fb=- total=7400 ms
+[419.789]   posted: mouse_move(29.2,963.8) mouse_down(29.2,963.8) left mouse_up(29.2,963.8) left
+[419.789]   gate: allow risk=0.00 (local, 2 ms) | obs=139 net=62 inf=7181 line=0 disp=34 app=- fb=- total=7416 ms
+[420.790]   gate: allow | obs=139 net=62 inf=7181 line=0 disp=1035 app=- fb=- total=8417 ms
+[422.162] early step_done p=0.50 (0 ms)
+[422.162] turn 50: frame #230 age 110 ms, 1280x720, 117 KB -> chatgpt:gpt-6.1-terra
+[430.484] cmd 50.1  click 610 220 right
+[430.484] cmd 50.2  wait 1000
+[430.503]   posted: mouse_move(915.8,330.8) mouse_down(915.8,330.8) right mouse_up(915.8,330.8) right
+[430.503]   gate: allow risk=0.00 (local, 2 ms) | obs=110 net=1842 inf=6480 line=0 disp=19 app=- fb=- total=8451 ms
+[431.504]   gate: allow | obs=110 net=1842 inf=6481 line=0 disp=1020 app=- fb=- total=9452 ms
+[431.849] early step_done p=0.50 (0 ms)
+[431.849] turn 51: frame #235 age 114 ms, 1280x720, 119 KB -> chatgpt:gpt-6.1-terra
+[439.551] cmd 51.1  move 685 297
+[439.551] cmd 51.2  wait 1000
+[439.552]   posted: mouse_move(1028.2,446.2)
+[439.552]   gate: allow | obs=114 net=59 inf=7643 line=0 disp=1 app=- fb=- total=7817 ms
+[440.553]   gate: allow | obs=114 net=59 inf=7643 line=0 disp=1002 app=- fb=- total=8818 ms
+[440.787] turn 52: frame #239 age 140 ms, 1280x720, 119 KB -> chatgpt:gpt-6.1-terra
+[446.365] cmd 52.1  move 729 297
+[446.366] cmd 52.2  wait 1000
+[446.366]   posted: mouse_move(1094.2,446.2)
+[446.366]   gate: allow | obs=140 net=60 inf=5519 line=0 disp=1 app=- fb=- total=5719 ms
+[447.367]   gate: allow | obs=140 net=60 inf=5519 line=0 disp=1002 app=- fb=- total=6720 ms
+[449.092] turn 53: frame #243 age 300 ms, 1280x720, 120 KB -> chatgpt:gpt-6.1-terra
+[456.341] cmd 53.1  click 789 401
+[456.341] cmd 53.2  wait 1000
+[456.359]   posted: mouse_move(1184.2,602.2) mouse_down(1184.2,602.2) left mouse_up(1184.2,602.2) left
+[456.359]   gate: allow risk=0.00 (local, 2 ms) | obs=300 net=63 inf=7186 line=0 disp=18 app=- fb=- total=7567 ms
+[457.360]   gate: allow | obs=300 net=63 inf=7186 line=0 disp=1020 app=- fb=- total=8568 ms
+[459.079] early step_done p=0.50 (0 ms)
+[459.079] turn 54: frame #249 age 89 ms, 1280x720, 117 KB -> chatgpt:gpt-6.1-terra
+[464.964] cmd 54.1  click 640 255
+[464.964] cmd 54.2  click 495 210 right
+[464.964] cmd 54.3  wait 1000
+[464.982]   posted: mouse_move(960.8,383.2) mouse_down(960.8,383.2) left mouse_up(960.8,383.2) left
+[464.982]   gate: allow risk=0.00 (local, 1 ms) | obs=89 net=58 inf=5826 line=0 disp=18 app=- fb=- total=5992 ms
+[464.998]   posted: mouse_move(743.2,315.8) mouse_down(743.2,315.8) right mouse_up(743.2,315.8) right
+[464.998]   gate: allow risk=0.00 (local, 1 ms) | obs=89 net=58 inf=5827 line=0 disp=34 app=- fb=- total=6008 ms
+[465.999]   gate: allow | obs=89 net=58 inf=5827 line=0 disp=1035 app=- fb=- total=7010 ms
+[466.219] early step_done p=0.50 (0 ms)
+[466.219] turn 55: frame #253 age 91 ms, 1280x720, 119 KB -> chatgpt:gpt-6.1-terra
+[472.606] cmd 55.1  move 590 290
+[472.606] cmd 55.2  wait 1000
+[472.607]   posted: mouse_move(885.8,435.8)
+[472.607]   gate: allow | obs=91 net=57 inf=6330 line=0 disp=1 app=- fb=- total=6479 ms
+[473.608]   gate: allow | obs=91 net=57 inf=6330 line=0 disp=1002 app=- fb=- total=7480 ms
+[474.100] turn 56: frame #257 age 336 ms, 1280x720, 121 KB -> chatgpt:gpt-6.1-terra
+[479.342] cmd 56.1  click 670 392
+[479.342] cmd 56.2  wait 1000
+[479.363]   posted: mouse_move(1005.8,588.8) mouse_down(1005.8,588.8) left mouse_up(1005.8,588.8) left
+[479.363]   gate: allow risk=0.00 (local, 2 ms) | obs=336 net=61 inf=5182 line=0 disp=21 app=- fb=- total=5599 ms
+[480.364]   gate: allow | obs=336 net=61 inf=5182 line=0 disp=1021 app=- fb=- total=6600 ms
+[480.690] early step_done p=0.50 (0 ms)
+[480.690] turn 57: frame #262 age 308 ms, 1280x720, 118 KB -> chatgpt:gpt-6.1-terra
+[486.562] cmd 57.1  click 640 255
+[486.562] cmd 57.2  wait 1000
+[486.562] cmd 57.3  click 350 91
+[486.562] cmd 57.4  wait 1000
+[486.580]   posted: mouse_move(960.8,383.2) mouse_down(960.8,383.2) left mouse_up(960.8,383.2) left
+[486.580]   gate: allow risk=0.00 (local, 1 ms) | obs=308 net=57 inf=5815 line=0 disp=18 app=- fb=- total=6198 ms
+[487.581]   gate: allow | obs=308 net=57 inf=5815 line=0 disp=1019 app=- fb=- total=7199 ms
+[487.597]   posted: mouse_move(525.8,137.2) mouse_down(525.8,137.2) left mouse_up(525.8,137.2) left
+[487.597]   gate: allow risk=0.00 (local, 1 ms) | obs=308 net=57 inf=5815 line=0 disp=1035 app=- fb=- total=7215 ms
+[488.598]   gate: allow | obs=308 net=57 inf=5815 line=0 disp=2036 app=- fb=- total=8216 ms
+[490.100] early step_done p=0.50 (0 ms)
+[490.100] turn 58: frame #267 age 289 ms, 1280x720, 117 KB -> chatgpt:gpt-6.1-terra
+[496.403] cmd 58.1  click 495 210 right
+[496.403] cmd 58.2  wait 1000
+[496.421]   posted: mouse_move(743.2,315.8) mouse_down(743.2,315.8) right mouse_up(743.2,315.8) right
+[496.421]   gate: allow risk=0.00 (local, 1 ms) | obs=290 net=61 inf=6242 line=0 disp=18 app=- fb=- total=6610 ms
+[497.422]   gate: allow | obs=290 net=61 inf=6242 line=0 disp=1019 app=- fb=- total=7612 ms
+[497.763] early step_done p=0.50 (0 ms)
+[497.763] turn 59: frame #271 age 313 ms, 1280x720, 120 KB -> chatgpt:gpt-6.1-terra
+[503.532] cmd 59.1  move 578 290
+[503.532] cmd 59.2  wait 1000
+[503.533]   posted: mouse_move(867.8,435.8)
+[503.533]   gate: allow | obs=313 net=61 inf=5707 line=0 disp=2 app=- fb=- total=6083 ms
+[504.535]   gate: allow | obs=313 net=61 inf=5708 line=0 disp=1003 app=- fb=- total=7085 ms
+[504.723] turn 60: frame #274 age 135 ms, 1280x720, 120 KB -> chatgpt:gpt-6.1-terra
+[509.782] cmd 60.1  move 615 290
+[509.782] cmd 60.2  wait 1000
+[509.782]   posted: mouse_move(923.2,435.8)
+[509.782]   gate: allow | obs=135 net=60 inf=4999 line=0 disp=0 app=- fb=- total=5194 ms
+[510.783]   gate: allow | obs=135 net=60 inf=4999 line=0 disp=1001 app=- fb=- total=6195 ms
+[510.798] turn 61: frame #277 age 89 ms, 1280x720, 121 KB -> chatgpt:gpt-6.1-terra
+[516.065] cmd 61.1  click 670 392
+[516.066] cmd 61.2  wait 1000
+[516.084]   posted: mouse_move(1005.8,588.8) mouse_down(1005.8,588.8) left mouse_up(1005.8,588.8) left
+[516.084]   gate: allow risk=0.00 (local, 1 ms) | obs=89 net=60 inf=5208 line=0 disp=19 app=- fb=- total=5376 ms
+[517.086]   gate: allow | obs=89 net=60 inf=5208 line=0 disp=1020 app=- fb=- total=6378 ms
+[517.390] early step_done p=0.50 (0 ms)
+[517.391] turn 62: frame #282 age 313 ms, 1280x720, 118 KB -> chatgpt:gpt-6.1-terra
+[523.169] cmd 62.1  click 640 255
+[523.169] cmd 62.2  move 832 170
+[523.169] cmd 62.3  wait 1000
+[523.188]   posted: mouse_move(960.8,383.2) mouse_down(960.8,383.2) left mouse_up(960.8,383.2) left
+[523.188]   gate: allow risk=0.00 (local, 2 ms) | obs=313 net=63 inf=5716 line=0 disp=20 app=- fb=- total=6111 ms
+[523.189]   posted: mouse_move(1248.8,255.8)
+[523.189]   gate: allow | obs=313 net=63 inf=5716 line=0 disp=19 app=- fb=- total=6111 ms
+[524.190]   gate: allow | obs=313 net=63 inf=5716 line=0 disp=1021 app=- fb=- total=7113 ms
+[525.477] early step_done p=0.50 (0 ms)
+[525.477] turn 63: frame #287 age 245 ms, 1280x720, 117 KB -> chatgpt:gpt-6.1-terra
+[532.999] cmd 63.1  click 450 250 right
+[532.999] cmd 63.2  wait 1000
+[533.017]   posted: mouse_move(675.8,375.8) mouse_down(675.8,375.8) right mouse_up(675.8,375.8) right
+[533.017]   gate: allow risk=0.00 (local, 1 ms) | obs=244 net=67 inf=7455 line=0 disp=18 app=- fb=- total=7785 ms
+[534.018]   gate: allow | obs=244 net=67 inf=7455 line=0 disp=1019 app=- fb=- total=8786 ms
+[536.022] early step_done p=0.50 (0 ms)
+[536.022] turn 64: frame #292 age 79 ms, 1280x720, 118 KB -> chatgpt:gpt-6.1-terra
+[541.945] cmd 64.1  click 450 250
+[541.945] cmd 64.2  press cmd+f
+[541.945] cmd 64.3  wait 1000
+[541.962]   posted: mouse_move(675.8,375.8) mouse_down(675.8,375.8) left mouse_up(675.8,375.8) left
+[541.962]   gate: allow risk=0.00 (local, 1 ms) | obs=79 net=60 inf=5863 line=0 disp=18 app=- fb=- total=6018 ms
+[541.979]   posted: key_down(cmd=0x37) flags=0x100000 key_down(f=0x03) flags=0x100000 key_up(f=0x03) flags=0x100000 key_up(cmd=0x37)
+[541.979]   gate: allow | obs=79 net=60 inf=5863 line=0 disp=34 app=- fb=- total=6035 ms
+[542.980]   gate: allow | obs=79 net=60 inf=5863 line=0 disp=1035 app=- fb=- total=7036 ms
+[544.951] early step_done p=0.50 (0 ms)
+[544.951] turn 65: frame #296 age 85 ms, 1280x720, 118 KB -> chatgpt:gpt-6.1-terra
+[553.522] cmd 65.1  click 478 258
+[553.522] cmd 65.2  wait 1000
+[553.542]   posted: mouse_move(717.8,387.8) mouse_down(717.8,387.8) left mouse_up(717.8,387.8) left
+[553.542]   gate: allow risk=0.00 (local, 2 ms) | obs=85 net=62 inf=8509 line=0 disp=20 app=- fb=- total=8675 ms
+[554.543]   gate: allow | obs=85 net=62 inf=8509 line=0 disp=1021 app=- fb=- total=9677 ms
+[554.845] early step_done p=0.50 (0 ms)
+[554.845] turn 66: frame #302 age 291 ms, 1280x720, 117 KB -> chatgpt:gpt-6.1-terra
+[561.774] cmd 66.1  click 707 468
+[561.774] cmd 66.2  move 831 157
+[561.774] cmd 66.3  wait 1000
+[561.790]   posted: mouse_move(1061.2,702.8) mouse_down(1061.2,702.8) left mouse_up(1061.2,702.8) left
+[561.790]   gate: allow risk=0.00 (local, 1 ms) | obs=291 net=61 inf=6867 line=0 disp=17 app=- fb=- total=7236 ms
+[561.791]   posted: mouse_move(1247.2,236.2)
+[561.791]   gate: allow | obs=291 net=61 inf=6867 line=0 disp=17 app=- fb=- total=7236 ms
+[562.792]   gate: allow | obs=291 net=61 inf=6868 line=0 disp=1018 app=- fb=- total=8237 ms
+[563.199] early step_done p=0.50 (0 ms)
+[563.200] turn 67: frame #306 age 245 ms, 1280x720, 118 KB -> chatgpt:gpt-6.1-terra
+[569.456] cmd 67.1  inspect 900 85 380 125
+[569.456] cmd 67.2  inspect 15 85 870 290
+[569.463]   gate: allow | obs=245 net=72 inf=6184 line=0 disp=8 app=- fb=- total=6509 ms
+[569.472]   gate: allow | obs=245 net=72 inf=6185 line=0 disp=16 app=- fb=- total=6517 ms
+[570.521] turn 68: frame #310 age 173 ms, 1280x720, 118 KB -> chatgpt:gpt-6.1-terra
+[577.181] cmd 68.1  click 440 220
+[577.181] cmd 68.2  type "MA"
+[577.181] cmd 68.3  press return
+[577.181] cmd 68.4  wait 1000
+[577.200]   posted: mouse_move(660.8,330.8) mouse_down(660.8,330.8) left mouse_up(660.8,330.8) left
+[577.200]   gate: allow risk=0.00 (local, 2 ms) | obs=173 net=66 inf=6594 line=0 disp=19 app=- fb=- total=6852 ms
+[577.205]   posted: unicode('MA')
+[577.206]   gate: allow risk=0.00 (local, 2 ms) | obs=173 net=66 inf=6594 line=0 disp=25 app=- fb=- total=6858 ms
+
+[confirm] press return  (the focused element is unknown). Run it? [y/N] [577.207]   posted: key_down(return=0x24) key_up(return=0x24)
+[577.207]   gate: allow risk=0.00 (local, 1 ms) | obs=173 net=66 inf=6594 line=0 disp=26 app=- fb=- total=6859 ms
+[578.208]   gate: allow | obs=173 net=66 inf=6594 line=0 disp=1027 app=- fb=- total=7860 ms
+[578.607] early step_done p=0.50 (0 ms)
+[578.607] turn 69: frame #314 age 104 ms, 1280x720, 120 KB -> chatgpt:gpt-6.1-terra
+[583.788] cmd 69.1  click 1121 519
+[583.788] cmd 69.2  wait 1000
+[583.806]   posted: mouse_move(1682.2,779.2) mouse_down(1682.2,779.2) left mouse_up(1682.2,779.2) left
+[583.807]   gate: allow risk=0.00 (local, 2 ms) | obs=104 net=60 inf=5121 line=0 disp=18 app=- fb=- total=5303 ms
+[584.808]   gate: allow | obs=104 net=60 inf=5121 line=0 disp=1020 app=- fb=- total=6305 ms
+[584.980] early step_done p=0.50 (0 ms)
+[584.980] turn 70: frame #321 age 103 ms, 1280x720, 62 KB -> chatgpt:gpt-6.1-terra
+[590.037] cmd 70.1  click 153 75
+[590.037] cmd 70.2  wait 1000
+[590.054]   posted: mouse_move(230.2,113.2) mouse_down(230.2,113.2) left mouse_up(230.2,113.2) left
+[590.054]   gate: allow risk=0.00 (local, 1 ms) | obs=103 net=61 inf=4996 line=0 disp=17 app=- fb=- total=5178 ms
+[591.055]   gate: allow | obs=103 net=61 inf=4996 line=0 disp=1018 app=- fb=- total=6179 ms
+[591.830] early step_done p=0.50 (0 ms)
+[591.830] turn 71: frame #325 age 329 ms, 1280x720, 120 KB -> chatgpt:gpt-6.1-terra
+[601.199] cmd 71.1  move 837 163
+[601.199] cmd 71.2  wait 1000
+[601.199] cmd 71.3  inspect 15 85 875 80
+[601.199]   posted: mouse_move(1256.2,245.2)
+[601.199]   gate: allow | obs=329 net=62 inf=9307 line=0 disp=1 app=- fb=- total=9699 ms
+[602.201]   gate: allow | obs=329 net=62 inf=9307 line=0 disp=1002 app=- fb=- total=10700 ms
+[602.210]   gate: allow | obs=329 net=62 inf=9307 line=0 disp=1011 app=- fb=- total=10709 ms
+[602.609] result: timeout after 71 turn(s), 175 command(s)
+
+Per-action clocks (ms): obs=observation net=transport inf=inference line=writing the line disp=dispatch app=app response fb=feedback
+    #  command                               obs    net    inf   line   disp    app     fb  total
+-------------------------------------------------------------------------------------------------
+1.1    type "600519"                         128   2128   6239      0     29    123   2249   8524
+1.2    wait 1000                             128   2128   6239      0   1030      -      -   9525
+2.1    box 1031 509 242 21 "贵州茅台"            213     68   5690      0      0      -      -   5971
+2.2    click 1142 519                        213     68   5690      0     21    121   1380   5992
+2.3    wait 1500                             213     68   5690      0   1521      -      -   7492
+3.1    click 295 91                          105     63   5842      0     18     88   1076   6028
+3.2    wait 1000                             105     63   5842      0   1019      -      -   7030
+4.1    click 275 91                          315     56   5534      0     18    187   1029   5923
+4.2    wait 1000                             315     56   5534      0   1019      -      -   6924
+5.1    click 500 250 right                   267     71   7217      0     18      -      -   7573
+5.2    wait 1000                             267     71   7217      0   1019      -      -   8574
+6.1    press escape                          152     66   6555      0      1      -      -   6774
+6.2    click 809 155                         152     66   6556      0     18      -      -   6792
+6.3    wait 1000                             152     66   6556      0   1020      -      -   7793
+6.4    inspect 0 80 900 120                  152     66   6556      0   1096      -      -   7870
+7.1    move 838 166                          199     71   8111      0      2      -      -   8384
+7.2    wait 800                              199     71   8112      0    803      -      -   9185
+7.3    inspect 0 80 900 180                  199     71   8112      0    810      -      -   9192
+8.1    click 500 250 right                   276     64   6621      0     17      -      -   6978
+8.2    wait 700                              276     64   6621      0    718      -      -   7679
+8.3    inspect 300 150 500 500               276     64   9665      0     13      -      -  10018
+9.1    move 837 175                           94     60   8696      0      2      -      -   8852
+9.2    wait 800                               94     60   8696      0    804      -      -   9654
+9.3    inspect 0 80 900 100                   94     60   8696      0    813      -      -   9664
+10.1    click 834 153                         283     64   6886      0     18      -      -   7250
+10.2    wait 800                              283     64   6886      0    818      -      -   8051
+10.3    inspect 0 80 900 100                  283     64   6886      0    824      -      -   8057
+11.1    click 500 250 right                   270     67   6176      0     18      -      -   6531
+11.2    wait 700                              270     67   6176      0    719      -      -   7232
+12.1    press esc                              72     59   6484      0      2      -      -   6617
+12.2    inspect 0 80 900 570                   72     59   6484      0     12      -      -   6627
+13.1    click 400 300 right                   314     61   5537      0     18    187    964   5930
+13.2    wait 500                              314     61   5538      0    519      -      -   6431
+14.1    move 477 297                          199     72   5654      0      1      -      -   5926
+14.2    wait 800                              199     72   5655      0    802      -      -   6727
+15.1    box 536 376 78 18 "显示均线"              110     61   6192      0      0      -      -   6364
+15.2    click 572 385                         110     61   6192      0     19    241   1042   6382
+15.3    wait 800                              110     61   6192      0    820      -      -   7184
+15.4    inspect 0 80 900 120                  110     61   6192      0    835      -      -   7199
+16.1    move 838 158                          277     67   6224      0      2      -      -   6570
+16.2    wait 700                              277     67   6225      0    705      -      -   7274
+16.3    inspect 0 85 900 100                  277     67   6225      0    711      -      -   7280
+17.1    click 400 300 right                   214   2403   5576      0     18    190   1056   8211
+17.2    wait 500                              214   2403   5577      0    519      -      -   8712
+18.1    move 474 298                          291     61   5208      0      2      -      -   5562
+18.2    wait 800                              291     61   5209      0    803      -      -   6363
+19.1    box 536 392 80 19 "均线设置"              214     70   6138      0      0      -      -   6423
+19.2    click 570 402                         214     70   6138      0     17    183    853   6440
+19.3    wait 700                              214     70   6138      0    718      -      -   7141
+20.1    press return                           88     60   4890      0      7     49   1075   5045
+20.2    wait 500                               88     60   4891      0    508      -      -   5546
+20.3    click 400 300 right                    88     60   4891      0    524     37    568   5563
+20.4    wait 500                               88     60   4891      0   1025      -      -   6065
+21.1    move 473 297                          313     61   5582      0      0      -      -   5956
+21.2    wait 800                              313     61   5582      0    802      -      -   6757
+22.1    click 572 297                         228     68   6269      0     19    291   1034   6584
+22.2    wait 700                              228     68   6270      0    721      -      -   7286
+23.1    inspect 0 75 900 65                   277     66   7023      0     11      -      -   7377
+23.2    inspect 1090 120 190 85               277     66   7023      0     21      -      -   7387
+24.1    move 837 169                          234     69   6329      0      3      -      -   6635
+24.2    wait 800                              234     69   6329      0    805      -      -   7437
+24.3    inspect 0 85 900 45                   234     69   6329      0    816      -      -   7449
+24.4    inspect 1090 130 190 130              234     69   6329      0    823      -      -   7456
+25.1    inspect 75 108 420 14                 333     59   8331      0     24      -      -   8748
+25.2    inspect 1125 195 110 52               333     59   8332      0     29      -      -   8752
+26.1    inspect 915 125 365 110               329     61   6035      0     14      -      -   6440
+26.2    inspect 20 100 600 25                 329     61   6036      0     18      -      -   6444
+27.1    inspect 1090 125 190 95               282     64  10719      0      6      -      -  11072
+27.2    inspect 70 106 340 18                 282     64  10720      0     15      -      -  11081
+28.1    type "000001.SH"                       87     61  10239      0      8     47    956  10394
+28.2    wait 1000                              87     61  10239      0   1009      -      -  11396
+29.1    box 1031 508 239 23 "上证指数"            190     70   5804      0      1      -      -   6065
+29.2    click 1143 519                        190     70   5804      0     20     22   1265   6084
+29.3    wait 1000                             190     70   5804      0   1021      -      -   7086
+30.1    type "600519"                         248     72   5844      0      7    203   1314   6171
+30.2    wait 1000                             248     72   5845      0   1008      -      -   7172
+31.1    box 1032 508 239 23 "贵州茅台"            299     62   7608      0      0      -      -   7969
+31.2    click 1143 519                        299     62   7608      0     17    165    904   7985
+31.3    wait 1000                             299     62   7608      0   1017      -      -   8986
+32.1    inspect 0 72 520 65                   138     62   7648      0      8      -      -   7856
+32.2    inspect 0 625 480 30                  138     62   7648      0     15      -      -   7864
+33.1    click 418 260 right                   127     61   6168      0     19      -      -   6376
+33.2    wait 1000                             127     61   6168      0   1020      -      -   7377
+34.1    click 446 268                         246     72   6492      0     19    567    435   6829
+34.2    wait 1000                             246     72   6492      0   1019      -      -   7830
+35.1    click 706 468                         180     69   6335      0     19    276    837   6602
+35.2    click 305 193 right                   180     69   6335      0     35    259    837   6618
+35.3    wait 1000                             180     69   6335      0   1036      -      -   7620
+36.1    move 375 273                          326     60   5857      0      1      -      -   6245
+36.2    wait 1000                             326     60   5858      0   1002      -      -   7246
+37.1    click 479 360                         222     67   5500      0     18    307    931   5807
+37.2    wait 1000                             222     67   5500      0   1020      -      -   6809
+38.1    click 479 360 right                   166     67   6174      0     18    208    968   6424
+38.2    wait 1000                             166     67   6174      0   1018      -      -   7424
+39.1    move 550 297                          203     67   4785      0      2      -      -   5056
+39.2    wait 1000                             203     67   4785      0   1003      -      -   6057
+40.1    click 654 385                         196     58   5813      0     20    279    928   6087
+40.2    wait 1000                             196     58   5814      0   1021      -      -   7089
+41.1    inspect 900 85 380 170                167     65   7393      0     12      -      -   7637
+41.2    move 834 160                          167     65   9971      0      3      -      -  10206
+41.3    wait 1000                             167     65   9971      0   1005      -      -  11208
+41.4    inspect 10 90 880 65                  167     65   9971      0   1015      -      -  11219
+42.1    click 570 210 right                   204     66   9262      0     18    124   1617   9550
+42.2    wait 1000                             204     66   9262      0   1019      -      -  10552
+43.1    click 626 289                          88     60   6197      0     19      6   1012   6364
+43.2    wait 1000                              88     60   6198      0   1020      -      -   7365
+44.1    click 752 394                         247     71   6000      0     19    280   1878   6337
+44.2    wait 1000                             247     71   6001      0   1020      -      -   7339
+45.1    click 639 254                          92     62   6889      0     18     75    941   7061
+45.2    move 838 146                           92     62   6889      0     18      -      -   7062
+45.3    wait 1000                              92     62   6889      0   1020      -      -   8063
+45.4    inspect 10 85 890 55                   92     62   6889      0   1026      -      -   8069
+45.5    inspect 910 85 370 130                 92     62   6889      0   1034      -      -   8077
+46.1    click 550 230 right                   176     51   7091      0     19     53   1187   7338
+46.2    wait 1000                             176     51   7092      0   1020      -      -   8340
+47.1    move 620 298                          167     61   6130      0      2      -      -   6360
+47.2    wait 1000                             167     61   6130      0   1003      -      -   7362
+48.1    click 727 402                         224     60   5802      0     19    271   1158   6105
+48.2    wait 1000                             224     60   5803      0   1020      -      -   7107
+49.1    click 640 255                         139     62   7180      0     19    241   2147   7400
+49.2    click 19 642                          139     62   7181      0     34    226   2147   7416
+49.3    wait 1000                             139     62   7181      0   1035      -      -   8417
+50.1    click 610 220 right                   110   1842   6480      0     19    217   1129   8451
+50.2    wait 1000                             110   1842   6481      0   1020      -      -   9452
+51.1    move 685 297                          114     59   7643      0      1      -      -   7817
+51.2    wait 1000                             114     59   7643      0   1002      -      -   8818
+52.1    move 729 297                          140     60   5519      0      1      -      -   5719
+52.2    wait 1000                             140     60   5519      0   1002      -      -   6720
+53.1    click 789 401                         300     63   7186      0     18    335   2385   7567
+53.2    wait 1000                             300     63   7186      0   1020      -      -   8568
+54.1    click 640 255                          89     58   5826      0     18    128   1110   5992
+54.2    click 495 210 right                    89     58   5827      0     34    111   1110   6008
+54.3    wait 1000                              89     58   5827      0   1035      -      -   7010
+55.1    move 590 290                           91     57   6330      0      1      -      -   6479
+55.2    wait 1000                              91     57   6330      0   1002      -      -   7480
+56.1    click 670 392                         336     61   5182      0     21    260   1067   5599
+56.2    wait 1000                             336     61   5182      0   1021      -      -   6600
+57.1    click 640 255                         308     57   5815      0     18    175   3345   6198
+57.2    wait 1000                             308     57   5815      0   1019      -      -   7199
+57.3    click 350 91                          308     57   5815      0   1035      -      -   7215
+57.4    wait 1000                             308     57   5815      0   2036      -      -   8216
+58.1    click 495 210 right                   290     61   6242      0     18    264   1078   6610
+58.2    wait 1000                             290     61   6242      0   1019      -      -   7612
+59.1    move 578 290                          313     61   5707      0      2      -      -   6083
+59.2    wait 1000                             313     61   5708      0   1003      -      -   7085
+60.1    move 615 290                          135     60   4999      0      0      -      -   5194
+60.2    wait 1000                             135     60   4999      0   1001      -      -   6195
+61.1    click 670 392                          89     60   5208      0     19    232   1074   5376
+61.2    wait 1000                              89     60   5208      0   1020      -      -   6378
+62.1    click 640 255                         313     63   5716      0     20      7   2281   6111
+62.2    move 832 170                          313     63   5716      0     19      -      -   6111
+62.3    wait 1000                             313     63   5716      0   1021      -      -   7113
+63.1    click 450 250 right                   244     67   7455      0     18      -      -   7785
+63.2    wait 1000                             244     67   7455      0   1019      -      -   8786
+64.1    click 450 250                          79     60   5863      0     18      -      -   6018
+64.2    press cmd+f                            79     60   5863      0     34      -      -   6035
+64.3    wait 1000                              79     60   5863      0   1035      -      -   7036
+65.1    click 478 258                          85     62   8509      0     20    503    801   8675
+65.2    wait 1000                              85     62   8509      0   1021      -      -   9677
+66.1    click 707 468                         291     61   6867      0     17    146   1263   7236
+66.2    move 831 157                          291     61   6867      0     17      -      -   7236
+66.3    wait 1000                             291     61   6868      0   1018      -      -   8237
+67.1    inspect 900 85 380 125                245     72   6184      0      8      -      -   6509
+67.2    inspect 15 85 870 290                 245     72   6185      0     16      -      -   6517
+68.1    click 440 220                         173     66   6594      0     19    283   1124   6852
+68.2    type "MA"                             173     66   6594      0     25    278   1124   6858
+68.3    press return                          173     66   6594      0     26    276   1124   6859
+68.4    wait 1000                             173     66   6594      0   1027      -      -   7860
+69.1    click 1121 519                        104     60   5121      0     18     53   1120   5303
+69.2    wait 1000                             104     60   5121      0   1020      -      -   6305
+70.1    click 153 75                          103     61   4996      0     17    176   1600   5178
+70.2    wait 1000                             103     61   4996      0   1018      -      -   6179
+71.1    move 837 163                          329     62   9307      0      1      -      -   9699
+71.2    wait 1000                             329     62   9307      0   1002      -      -  10700
+71.3    inspect 15 85 875 80                  329     62   9307      0   1011      -      -  10709
+
+capture: 2365 grabs, 331 kept by change gate, last grab 80.5 ms, encode 2.9 ms
+log: <test-dir>/runs-freefall3/20261217-073529-b9f0fe.jsonl

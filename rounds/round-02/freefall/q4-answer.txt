@@ -1,0 +1,2 @@
+# q4 Freefall 答案原文（摘自 q4.log）
+[609.639] result: timeout after 49 turn(s), 122 command(s)

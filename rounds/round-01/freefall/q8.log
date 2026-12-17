@@ -1,0 +1,89 @@
+[  0.000] freefall 0.2.0 | mode=LIVE | session 20261216-175645-1e4fca
+[  0.002] provider=chatgpt:gpt-6.1-terra decider=local
+[  0.133] capture: screencapturekit display 68 1920x1080 pt @1x, <= 1280 px, 4 fps max, change-gated
+[  0.144] input tap on: Esc twice within 1 s stops everything; your input pauses the agent
+[  0.144] task: 请在这台电脑上已打开的万得金融终端里查询，并把答案直接回复给我（只查看，不要修改、导出、发送或登出任何东西）：中国2026年11月CPI当月同比是多少？
+[  0.257] turn 1: frame #1 age 124 ms, 1280x720, 104 KB -> chatgpt:gpt-6.1-terra
+[  9.395] cmd 1.1  click 311 54
+
+[confirm] click 311 54  (risk 1.00 >= 0.6). Run it? [y/N] [  9.421]   posted: mouse_move(467.2,81.8) mouse_down(467.2,81.8) left mouse_up(467.2,81.8) left
+[  9.421]   gate: allow risk=1.00 (local, 0 ms) | obs=124 net=1559 inf=7578 line=0 disp=27 app=- fb=- total=9288 ms
+[ 12.088] early step_done p=0.50 (0 ms)
+[ 12.088] turn 2: frame #6 age 240 ms, 1280x720, 105 KB -> chatgpt:gpt-6.1-terra
+[ 16.813] cmd 2.1  click 348 96
+[ 16.813] cmd 2.2  wait 1500
+
+[confirm] click 348 96  (risk 1.00 >= 0.6). Run it? [y/N] [ 16.831]   posted: mouse_move(522.8,144.8) mouse_down(522.8,144.8) left mouse_up(522.8,144.8) left
+[ 16.831]   gate: allow risk=1.00 (local, 1 ms) | obs=240 net=65 inf=4660 line=0 disp=18 app=- fb=- total=4983 ms
+[ 18.332]   gate: allow | obs=240 net=65 inf=4660 line=0 disp=1518 app=- fb=- total=6484 ms
+[ 20.192] early step_done p=0.50 (0 ms)
+[ 20.192] turn 3: frame #12 age 200 ms, 1280x720, 115 KB -> chatgpt:gpt-6.1-terra
+[ 25.387] cmd 3.1  click 453 96
+[ 25.387] cmd 3.2  wait 1500
+
+[confirm] click 453 96  (risk 1.00 >= 0.6). Run it? [y/N] [ 25.403]   posted: mouse_move(680.2,144.8) mouse_down(680.2,144.8) left mouse_up(680.2,144.8) left
+[ 25.403]   gate: allow risk=1.00 (local, 0 ms) | obs=200 net=69 inf=5126 line=0 disp=16 app=- fb=- total=5411 ms
+[ 26.904]   gate: allow | obs=200 net=69 inf=5126 line=0 disp=1517 app=- fb=- total=6912 ms
+[ 26.904] early step_done p=0.50 (0 ms)
+[ 26.904] turn 4: frame #21 age 299 ms, 1280x720, 59 KB -> chatgpt:gpt-6.1-terra
+[ 35.893] cmd 4.1  click 185 120
+[ 35.893] cmd 4.2  type "中国 CPI 当月同比"
+[ 35.893] cmd 4.3  press return
+[ 35.893] cmd 4.4  wait 1500
+
+[confirm] click 185 120  (risk 1.00 >= 0.6). Run it? [y/N] [ 35.911]   posted: mouse_move(278.2,180.8) mouse_down(278.2,180.8) left mouse_up(278.2,180.8) left
+[ 35.911]   gate: allow risk=1.00 (local, 0 ms) | obs=299 net=1845 inf=7144 line=0 disp=18 app=- fb=- total=9306 ms
+
+[confirm] type "中国 CPI 当月同比"  (risk 1.00 >= 0.6). Run it? [y/N] [ 35.948]   posted: unicode('中国 CPI 当月同比')
+[ 35.948]   gate: allow risk=1.00 (local, 0 ms) | obs=299 net=1845 inf=7144 line=0 disp=55 app=- fb=- total=9343 ms
+
+[confirm] press return  (risk 1.00 >= 0.6). Run it? [y/N] [ 35.949]   posted: key_down(return=0x24) key_up(return=0x24)
+[ 35.949]   gate: allow risk=1.00 (local, 0 ms) | obs=299 net=1845 inf=7144 line=0 disp=56 app=- fb=- total=9344 ms
+[ 37.451]   gate: allow | obs=299 net=1845 inf=7144 line=0 disp=1558 app=- fb=- total=10845 ms
+[ 37.926] early step_done p=0.50 (0 ms)
+[ 37.926] turn 5: frame #28 age 125 ms, 1280x720, 109 KB -> chatgpt:gpt-6.1-terra
+[ 43.645] cmd 5.1  double 98 202
+[ 43.645] cmd 5.2  wait 1500
+
+[confirm] double 98 202  (risk 1.00 >= 0.6). Run it? [y/N] [ 43.664]   posted: mouse_move(147.8,303.8) mouse_down(147.8,303.8) left mouse_up(147.8,303.8) left mouse_down(147.8,303.8) left n=2 mouse_up(147.8,303.8) left n=2
+[ 43.664]   gate: allow risk=1.00 (local, 0 ms) | obs=125 net=59 inf=5660 line=0 disp=19 app=- fb=- total=5863 ms
+[ 45.165]   gate: allow | obs=125 net=59 inf=5661 line=0 disp=1520 app=- fb=- total=7365 ms
+[ 45.166] early step_done p=0.50 (0 ms)
+[ 45.166] turn 6: frame #32 age 224 ms, 1280x720, 94 KB -> chatgpt:gpt-6.1-terra
+[ 52.234] cmd 6.1  click 561 141
+[ 52.234] cmd 6.2  wait 1500
+
+[confirm] click 561 141  (risk 1.00 >= 0.6). Run it? [y/N] [ 52.252]   posted: mouse_move(842.2,212.2) mouse_down(842.2,212.2) left mouse_up(842.2,212.2) left
+[ 52.253]   gate: allow risk=1.00 (local, 0 ms) | obs=224 net=65 inf=7003 line=0 disp=18 app=- fb=- total=7310 ms
+[ 53.753]   gate: allow | obs=224 net=65 inf=7004 line=0 disp=1519 app=- fb=- total=8811 ms
+[ 53.754] early step_done p=0.50 (0 ms)
+[ 53.754] turn 7: frame #38 age 167 ms, 1280x720, 97 KB -> chatgpt:gpt-6.1-terra
+[ 59.095] cmd 7.1  answer "中国2026年11月CPI当月同比为0.60%。"
+[ 59.095] cmd 7.2  done "已查询并回复。"
+[ 59.095] answer: 24 chars
+[ 59.095]   gate: allow | obs=167 net=60 inf=5281 line=0 disp=1 app=- fb=- total=5509 ms
+[ 59.095]   gate: allow | obs=167 net=60 inf=5282 line=0 disp=0 app=- fb=- total=5509 ms
+[ 60.468] step_done p=0.50 (local, 0 ms)
+[ 60.530] result: done after 7 turn(s), 15 command(s): 已查询并回复。
+
+Per-action clocks (ms): obs=observation net=transport inf=inference line=writing the line disp=dispatch app=app response fb=feedback
+    #  command                               obs    net    inf   line   disp    app     fb  total
+-------------------------------------------------------------------------------------------------
+1.1    click 311 54                          124   1559   7578      0     27      -      -   9288
+2.1    click 348 96                          240     65   4660      0     18      -      -   4983
+2.2    wait 1500                             240     65   4660      0   1518      -      -   6484
+3.1    click 453 96                          200     69   5126      0     16    186   1316   5411
+3.2    wait 1500                             200     69   5126      0   1517      -      -   6912
+4.1    click 185 120                         299   1845   7144      0     18    614   1400   9306
+4.2    type "中国 CPI 当月同比"                    299   1845   7144      0     55    577   1400   9343
+4.3    press return                          299   1845   7144      0     56    576   1400   9344
+4.4    wait 1500                             299   1845   7144      0   1558      -      -  10845
+5.1    double 98 202                         125     59   5660      0     19    258   1244   5863
+5.2    wait 1500                             125     59   5661      0   1520      -      -   7365
+6.1    click 561 141                         224     65   7003      0     18     62   1439   7310
+6.2    wait 1500                             224     65   7004      0   1519      -      -   8811
+7.1    answer "中国2026年11月CPI当月同比为0.60%。"     167     60   5281      0      1      -      -   5509
+7.2    done "已查询并回复。"                        167     60   5282      0      0      -      -   5509
+
+capture: 238 grabs, 41 kept by change gate, last grab 75.4 ms, encode 2.7 ms
+log: <test-dir>/runs-freefall/20261216-175645-1e4fca.jsonl

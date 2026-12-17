@@ -1,0 +1,81 @@
+start 2026-12-16 17:25:03 idx=3 prev=1
+--- t=3 task=
+0 system dialog Skydive Launcher
+	7 text Control computer
+	2 scroll area, Secondary Actions: scroll up, scroll down
+		3 text entry area (settable) Instructions, Placeholder: Control computer
+	5 button Speak to Skydive
+	4 button Stop Skydive
+	9 text 查询贵州茅台员工与控股股东
+
+The focused UI element is 3 text entry area (settable) Instructions, Placeholder: Control computer.
+--- t=6 task=
+0 system dialog Skydive Launcher
+	7 text Control computer
+	2 scroll area, Secondary Actions: scroll up, scroll down
+		3 text entry area (settable) Instructions, Placeholder: Control computer
+	5 button Speak to Skydive
+	4 button Stop Skydive
+	9 text 查询贵州茅台员工与控股股东
+
+The focused UI element is 3 text entry area (settable) Instructions, Placeholder: Control computer.
+--- t=10 task=
+0 system dialog Skydive Launcher
+	7 text Control computer
+	2 scroll area, Secondary Actions: scroll up, scroll down
+		3 text entry area (settable) Instructions, Placeholder: Control computer
+	5 button Speak to Skydive
+	4 button Stop Skydive
+	9 text 查询贵州茅台员工与控股股东
+
+The focused UI element is 3 text entry area (settable) Instructions, Placeholder: Control computer.
+--- t=13 task=
+0 system dialog Skydive Launcher
+	7 text Control computer
+	2 scroll area, Secondary Actions: scroll up, scroll down
+		3 text entry area (settable) Instructions, Placeholder: Control computer
+	5 button Speak to Skydive
+	4 button Stop Skydive
+	9 text 查询贵州茅台员工与控股股东
+
+The focused UI element is 3 text entry area (settable) Instructions, Placeholder: Control computer.
+--- t=16 task=
+0 system dialog Skydive Launcher
+	7 text Control computer
+	2 scroll area, Secondary Actions: scroll up, scroll down
+		3 text entry area (settable) Instructions, Placeholder: Control computer
+	5 button Speak to Skydive
+	4 button Stop Skydive
+	9 text 查询贵州茅台员工与控股股东
+
+The focused UI element is 3 text entry area (settable) Instructions, Placeholder: Control computer.
+--- t=19 task=
+0 system dialog Skydive Launcher
+	7 text Control computer
+	2 scroll area, Secondary Actions: scroll up, scroll down
+		3 text entry area (settable) Instructions, Placeholder: Control computer
+	5 button Speak to Skydive
+	4 button Stop Skydive
+	9 text 查询贵州茅台员工与控股股东
+
+The focused UI element is 3 text entry area (settable) Instructions, Placeholder: Control computer.
+--- t=23 task=
+0 system dialog Skydive Launcher
+	7 text Control computer
+	2 scroll area, Secondary Actions: scroll up, scroll down
+		3 text entry area (settable) Instructions, Placeholder: Control computer
+	5 button Speak to Skydive
+	4 button Stop Skydive
+	9 text 查询贵州茅台员工与控股股东
+
+The focused UI element is 3 text entry area (settable) Instructions, Placeholder: Control computer.
+--- t=26 task=2|done|success|1797413103.6830642|1797413127.1544077
+0 system dialog Skydive Launcher
+	7 text Control computer
+	2 scroll area, Secondary Actions: scroll up, scroll down
+		3 text entry area (settable) Instructions, Placeholder: Control computer
+	4 button Stop Skydive
+	5 button Speak to Skydive
+
+The focused UI element is 3 text entry area (settable) Instructions, Placeholder: Control computer.
+RESULT q1 status=done secs=26 task=2|done|success|1797413103.6830642|1797413127.1544077
