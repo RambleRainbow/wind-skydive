@@ -33,6 +33,8 @@
 
 逐题明细见 [rounds/round-01/results.md](rounds/round-01/results.md) 和 [rounds/round-02/results.md](rounds/round-02/results.md)。
 
+实验过程、环境、判分判例和偏差按时间顺序记录在 [LABLOG.md](LABLOG.md)；每轮另有一份 [rounds/round-01/lab-notes.md](rounds/round-01/lab-notes.md)、[rounds/round-02/lab-notes.md](rounds/round-02/lab-notes.md)。
+
 ## 怎么看报告
 
 - 网页报告：[report/index.html](report/index.html)，每轮综合情况和逐题明细，每题带录屏。两边的录屏都可切换 1x / 2x / 3x / 4x；Skydive 默认 1 倍速，Freefall 默认 4 倍速。打开方法见 [report/README.md](report/README.md)。
@@ -44,12 +46,14 @@
 ```
 .
 ├── README.md
+├── LABLOG.md             实验日志（按时间顺序）
 ├── LICENSE
 ├── rounds/
 │   ├── round-01/
 │   │   ├── questions.md        题目
 │   │   ├── answers.md          标准答案和判分说明
 │   │   ├── results.md          逐题对错和耗时
+│   │   ├── lab-notes.md        本轮实验记录
 │   │   ├── prompts.txt         实际发给工具的题面原文
 │   │   ├── skydive/            qN.mp4 录屏、qN.log 日志、qN-end.jpg 结束截图、qN-final-ax.txt
 │   │   └── freefall/           qN.mp4 录屏、qN.log 日志、qN-end.jpg 结束截图、qN-answer.txt 答案原文
@@ -77,6 +81,8 @@
    - 每个工具目录放：qN.mp4、qN.log、qN-end.jpg（结束截图），Freefall 另放 qN-answer.txt（答案原文）。
    - 单个文件不要超过 50MB。
 5. **判分和记录**：按 answers.md 判分，把逐题对错、耗时和汇总写进 results.md。
+   - 按模板填写本轮的 lab-notes.md（环境、版本、开始和结束时间、偏差、判分争议等），只写有依据的内容，查不到的写「未记录」。
+   - 在 [LABLOG.md](LABLOG.md) 末尾按时间顺序追加本轮的条目，写清日期时间、做了什么、环境、结果和对应的数据文件路径。
 6. **更新汇总**：在本 README 的「成绩汇总」表里加新一轮的行；在 report/index.html 里照第 1、2 轮的写法加一节，视频引用 rounds/round-03/<工具>/qN.mp4。
 7. **提交前检查**：确认没有密钥、token、密码，文本里没有个人路径。
 
