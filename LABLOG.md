@@ -168,3 +168,12 @@
 - 17:52–17:55 第 1 轮 q3（510300 成立日期、基金经理）：中途打开过 Alice 页面并在那里反复输入代码约 35 轮，后来回到行情页按 F9，45 轮 / 175 秒交卷，答案 2012-05-04、柳军，内容对。按第 4 节判例暂算对，是否算使用 Alice 待洪灵裁定。
 
 合计第 1 轮万得题 3 题对 1 题。同 3 题 GPT 第 1 轮全对，Skydive 全对。每题只跑 1 次，没有重跑。详细记录和三种组合的差异归因分析见 [rounds/round-03-deepseek-explore/lab-notes.md](rounds/round-03-deepseek-explore/lab-notes.md)。原始记录在 Mac mini 本地 `~/open-source/compare-test/deepseek-smoke/` 和 `~/open-source/compare-test/deepseek-r1/`，没有收录进本仓库。
+
+---
+
+## 8. 阶段结论报告（2026-12-18）
+
+- 按洪灵要求，新增一页简短的静态网页「阶段结论报告」：[report/stage-conclusion/index.html](report/stage-conclusion/index.html)，内容分结论、准确率和效率对比、差异分析（实时视频流 vs 截图、工作记忆 vs 直接能力、模型速度、模型能力）、局限和下一步，各项标明实测、推测或未核实。
+- 数字取自本仓库第 1、2 轮 results.md 和各轮 lab-notes.md；每轮耗时按 Freefall 日志核算。Karabiner-EventViewer 测试和 Opensky 的情况来自 12-17 晚的测试和调研，仓库里没有单独记录。
+- 在 report/index.html 和 README「怎么看报告」里加了指向本页的链接。
+- 在线地址：https://ramblerainbow.github.io/wind-skydive/report/stage-conclusion/

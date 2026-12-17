@@ -39,6 +39,7 @@
 
 - 网页报告：[report/index.html](report/index.html)，每轮综合情况和逐题明细，每题带录屏。两边的录屏都可切换 1x / 2x / 3x / 4x；Skydive 默认 1 倍速，Freefall 默认 4 倍速。打开方法见 [report/README.md](report/README.md)。
 - 在线地址（GitHub Pages）：https://ramblerainbow.github.io/wind-skydive/report/
+- 阶段结论报告（2026-12-18）：[report/stage-conclusion/index.html](report/stage-conclusion/index.html)，在线地址 https://ramblerainbow.github.io/wind-skydive/report/stage-conclusion/
 - 原始材料：每轮目录下有题目、标准答案、结果，以及每个工具每题的录屏、日志、结束截图和答案原文。
 
 ## 目录结构

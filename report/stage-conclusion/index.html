@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>万得金融终端对比实验：阶段结论报告</title>
+<style>
+  :root { --ink:#1f2328; --muted:#5c6670; --line:#e3e6ea; --bg:#f6f7f9; --card:#fff;
+          --ok:#1a7f37; --okbg:#e8f5ec; --sky:#1f5fbf; --ff:#b35c00; --ds:#6f42c1; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif; }
+  main { max-width:960px; margin:0 auto; padding:20px 16px 60px; }
+  h1 { font-size:26px; margin:8px 0 4px; }
+  h2 { font-size:21px; margin:30px 0 10px; padding-bottom:6px; border-bottom:2px solid var(--line); }
+  .sub { color:var(--muted); margin:0 0 16px; }
+  .verdict { background:var(--card); border:1px solid var(--line); border-left:6px solid var(--sky); border-radius:10px; padding:12px 18px; }
+  .verdict ol { margin:6px 0; padding-left:24px; }
+  .verdict li { margin:5px 0; }
+  .box { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:10px 18px; }
+  table { width:100%; border-collapse:collapse; background:var(--card); border:1px solid var(--line); border-radius:10px; overflow:hidden; }
+  th, td { border-bottom:1px solid var(--line); padding:9px 10px; vertical-align:top; text-align:left; }
+  th { background:#eef1f4; font-size:14px; }
+  .ev { display:inline-block; padding:0 8px; border-radius:999px; font-size:13px; font-weight:600; margin-right:4px; white-space:nowrap; }
+  .ev.m { color:var(--ok); background:var(--okbg); }
+  .ev.s { color:#8a5a00; background:#fff4d6; }
+  .ev.u { color:var(--muted); background:#eceff2; }
+  .dims td:first-child { width:22%; font-weight:600; }
+  .small { font-size:14px; color:var(--muted); }
+  a { color:var(--sky); }
+  .chart { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:8px 12px; margin-top:12px; }
+  @media (max-width: 700px) { h1 { font-size:21px; } h2 { font-size:18px; } }
+</style>
+</head>
+<body>
+<main>
+  <p class="small"><a href="../">← 返回两轮汇总报告</a></p>
+  <h1>阶段结论报告</h1>
+  <p class="sub">万得金融终端对比实验 · 截至 2026-12-18（北京时间）· 万得 26.6.1，Skydive 26.1214.1002552，Freefall 0.2.0</p>
+
+  <h2>1. 结论</h2>
+  <section class="verdict">
+    <ol>
+      <li><strong>Skydive 可用</strong>：两轮都是 10/10，平均 18.9 秒和 37.6 秒，准确率和速度都明显领先。</li>
+      <li><strong>Freefall 先观望</strong>：第 1 轮 9/10，第 2 轮难题只有 3/10，多数失败是在页面之间反复打转、超时。</li>
+      <li><strong>差距主要在框架</strong>：同一模型族下，换掉框架后第 2 轮从 10/10 掉到 3/10。Freefall 只让模型回命令、不留文字记忆，防重复又只拦一模一样的动作，这是最可疑的原因（推测）。</li>
+      <li><strong>模型其次</strong>：同一个 Freefall 下，GPT 同 3 题全对，DeepSeek 对 1 题；但 DeepSeek 的思考被关掉了，模型和思考分不开。</li>
+      <li><strong>Skydive 是否靠实时视频流取胜，未核实</strong>：这个说法来自第三方，不是我们实测的。</li>
+    </ol>
+  </section>
+
+  <h2>2. 对比：准确率和效率</h2>
+  <table>
+    <tr><th>组合</th><th>第 1 轮（10 道基础题）</th><th>第 2 轮（10 道难题）</th><th>DeepSeek 探索（第 1 轮 3 题）</th></tr>
+    <tr><td style="color:var(--sky);font-weight:600">Skydive（自带 GPT-6.1 Terra）</td><td>10/10，平均 18.9 秒</td><td>10/10，平均 37.6 秒</td><td>同 3 题全对，12.6～23.5 秒</td></tr>
+    <tr><td style="color:var(--ff);font-weight:600">Freefall + GPT-6.1 Terra（xhigh）</td><td>9/10，平均 81.6 秒</td><td>3/10，答对的 3 题平均 140.7 秒，6 题超时</td><td>同 3 题全对，20.9～148.0 秒</td></tr>
+    <tr><td style="color:var(--ds);font-weight:600">Freefall + DeepSeek V4.1 Flash（思考关闭）</td><td>—</td><td>—</td><td>1/3</td></tr>
+  </table>
+  <div class="chart">
+    <svg viewBox="0 0 640 170" width="100%" role="img" aria-label="准确率柱状图">
+      <text x="0" y="16" font-size="13" fill="#5c6670">准确率（%）</text>
+      <line x1="40" y1="140" x2="630" y2="140" stroke="#e3e6ea"/>
+      <rect x="70" y="30" width="46" height="110" fill="#1f5fbf"/><text x="78" y="26" font-size="12">100</text>
+      <rect x="122" y="41" width="46" height="99" fill="#b35c00"/><text x="132" y="37" font-size="12">90</text>
+      <text x="84" y="158" font-size="12" fill="#5c6670">第 1 轮</text>
+      <rect x="250" y="30" width="46" height="110" fill="#1f5fbf"/><text x="258" y="26" font-size="12">100</text>
+      <rect x="302" y="107" width="46" height="33" fill="#b35c00"/><text x="314" y="103" font-size="12">30</text>
+      <text x="264" y="158" font-size="12" fill="#5c6670">第 2 轮</text>
+      <rect x="420" y="30" width="40" height="110" fill="#1f5fbf"/><text x="428" y="26" font-size="12">100</text>
+      <rect x="466" y="30" width="40" height="110" fill="#b35c00"/><text x="474" y="26" font-size="12">100</text>
+      <rect x="512" y="103.3" width="40" height="36.7" fill="#6f42c1"/><text x="524" y="99" font-size="12">33</text>
+      <text x="440" y="158" font-size="12" fill="#5c6670">第 1 轮 3 题</text>
+      <rect x="575" y="26" width="12" height="12" fill="#1f5fbf"/><text x="591" y="36" font-size="12">Skydive</text>
+      <rect x="575" y="44" width="12" height="12" fill="#b35c00"/><text x="591" y="54" font-size="12">Freefall+GPT</text>
+      <rect x="575" y="62" width="12" height="12" fill="#6f42c1"/><text x="591" y="72" font-size="12">Freefall+DeepSeek</text>
+    </svg>
+  </div>
+  <p class="small">规则：超时算错（第 1 轮 300 秒，第 2 轮 600 秒）；用 Alice 算错；答案被解析器拒收算错。Freefall 第 1 轮 q7、第 2 轮 q8 内容对，但被解析器拒收，记错。逐题明细见<a href="../">两轮汇总报告</a>，过程和判例见 <a href="../../LABLOG.md">LABLOG</a>。</p>
+
+  <h2>3. 差异分析</h2>
+  <table class="dims">
+    <tr><th>维度</th><th>分析</th></tr>
+    <tr><td>实时视频流 vs 截图</td><td>
+      <span class="ev u">未核实</span>Skydive「看实时屏幕视频」的说法来自 Opensky 作者的 README，不是 OpenAI 官方说法；Skydive 的动作记录是加密的，内部看不到。<br>
+      <span class="ev m">实测</span>Freefall 每轮只给模型 1 张截图；Karabiner-EventViewer 两边的操作都没捕捉到，说明都是程序合成的事件，区分不了两者。<br>
+      <span class="ev s">推测</span>Skydive 更快（平均 18.9 / 37.6 秒，Freefall 81.6 秒以上），但不能单独归因于视频流。</td></tr>
+    <tr><td>工作记忆 vs 直接能力</td><td>
+      <span class="ev m">实测</span>Freefall 只让模型回命令，文字说明全程为空；防重复只拦一模一样的动作，来回切换和整组重复拦不住。失败时常见答案已上屏却不提交、反复打转直到超时；答对的题则是答案一屏可见，上屏后很快提交。<br>
+      <span class="ev s">推测</span>缺少工作记忆是 Freefall 在难题上失败的主因。Opensky 会保留同一任务里的动作历史，可以拿来检验，尚未实验。</td></tr>
+    <tr><td>模型速度</td><td>
+      <span class="ev m">实测</span>Freefall + GPT（xhigh）每轮约 8.4～12.4 秒（第 2 轮 10 题合计 9.5 秒/轮）；Freefall + DeepSeek Flash 每轮约 3.9～5.4 秒，但思考被关闭。Skydive 每轮多快没有记录。<br>
+      <span class="ev s">推测</span>DeepSeek 单轮快，但轮数多、容易卡住，总用时并没有优势。</td></tr>
+    <tr><td>模型能力</td><td>
+      <span class="ev m">实测</span>同一个 Freefall，第 1 轮同 3 题 GPT 3/3，DeepSeek 1/3，样本很小；DeepSeek 多次误用 cmd+f，打开的是万得的页内查找。<br>
+      <span class="ev s">推测</span>同一模型族换框架，第 1 轮 10 对 9、第 2 轮 10 对 3，框架的影响大于模型；但 Skydive 自带的模型和推理设置是否与 Freefall 调用的完全相同，未核实。</td></tr>
+  </table>
+
+  <h2>4. 局限和下一步</h2>
+  <div class="box">
+    <p style="margin:6px 0"><strong>局限：</strong>样本小，每题只跑 1 次；条件不完全对等（第 2 轮 Skydive 连续跑、没有每题重开万得，Skydive 的回合上限未记录）；DeepSeek 探索 q3 在 Alice 页面停留约 150 秒、没有输入，暂按判例算对，待裁定。</p>
+    <p style="margin:6px 0"><strong>下一步（均未做）：</strong>DeepSeek 打开思考重跑；提示词加「不要用 cmd+f」；让 Freefall 每轮写一句观察；把 Opensky 作为第三方加入对比。</p>
+  </div>
+  <p class="small">详细记录：<a href="../">两轮汇总报告</a> · <a href="../../LABLOG.md">LABLOG</a> · <a href="../../rounds/round-03-deepseek-explore/lab-notes.md">第 3 轮实验记录和归因分析</a></p>
+</main>
+</body>
+</html>
