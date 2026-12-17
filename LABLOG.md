@@ -177,3 +177,4 @@
 - 数字取自本仓库第 1、2 轮 results.md 和各轮 lab-notes.md；每轮耗时按 Freefall 日志核算。Karabiner-EventViewer 测试和 Opensky 的情况来自 12-17 晚的测试和调研，仓库里没有单独记录。
 - 在 report/index.html 和 README「怎么看报告」里加了指向本页的链接。
 - 在线地址：https://ramblerainbow.github.io/wind-skydive/report/stage-conclusion/
+- 2026-12-18 增补：按洪灵意见，在差异分析「模型能力」里加一条【实测 / 小样本观察】（DeepSeek 习惯用 cmd+f，3/3 题，GPT 为 3/20，在万得里打不开代码搜索），在「局限和下一步」里加一条【待验证 / 猜想】（DeepSeek 对屏幕右下角密集文字的识别率可能偏低，仅冒烟 B 1 题样本）。
