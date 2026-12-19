@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>飞带内置引擎 + DeepSeek 两轮 20 题万得实测报告</title>
+<style>
+  :root { --ink:#1f2328; --muted:#5c6670; --line:#e3e6ea; --bg:#f6f7f9; --card:#fff;
+          --ok:#1a7f37; --okbg:#e8f5ec; --sky:#1f5fbf; --ff:#b35c00; --ds:#6f42c1; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif; }
+  main { max-width:960px; margin:0 auto; padding:20px 16px 60px; }
+  h1 { font-size:26px; margin:8px 0 4px; }
+  h2 { font-size:21px; margin:30px 0 10px; padding-bottom:6px; border-bottom:2px solid var(--line); }
+  .sub { color:var(--muted); margin:0 0 16px; }
+  .verdict { background:var(--card); border:1px solid var(--line); border-left:6px solid var(--sky); border-radius:10px; padding:12px 18px; }
+  .verdict ol { margin:6px 0; padding-left:24px; }
+  .verdict li { margin:5px 0; }
+  .box { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:10px 18px; }
+  table { width:100%; border-collapse:collapse; background:var(--card); border:1px solid var(--line); border-radius:10px; overflow:hidden; }
+  th, td { border-bottom:1px solid var(--line); padding:9px 10px; vertical-align:top; text-align:left; }
+  th { background:#eef1f4; font-size:14px; }
+  .ev { display:inline-block; padding:0 8px; border-radius:999px; font-size:13px; font-weight:600; margin-right:4px; white-space:nowrap; }
+  .ev.m { color:var(--ok); background:var(--okbg); }
+  .ev.s { color:#8a5a00; background:#fff4d6; }
+  .ev.h { color:#9a3412; background:#ffedd5; }
+  .ev.u { color:var(--muted); background:#eceff2; }
+  .bad { color:#b42318; font-weight:600; }
+  .good { color:var(--ok); font-weight:600; }
+  .num { white-space:nowrap; text-align:right; }
+  .dims td:first-child { width:22%; font-weight:600; }
+  .small { font-size:14px; color:var(--muted); }
+  a { color:var(--sky); }
+  code { font-size:14px; }
+  @media (max-width: 700px) { h1 { font-size:21px; } h2 { font-size:18px; } }
+</style>
+</head>
+<body>
+<main>
+  <p class="small"><a href="../">← 返回总报告</a> · <a href="../stage-conclusion/">阶段结论报告</a></p>
+  <h1>飞带内置引擎 + DeepSeek：两轮 20 题万得实测</h1>
+  <p class="sub">专项报告 · 测试时间 2026-12-19 01:45–02:25（北京时间）· Mac mini，万得金融终端 26.6.1，飞带 v0.4.0</p>
+
+  <section class="verdict">
+    <p style="margin:4px 0"><strong>核心结论：操作比之前 Freefall + DeepSeek 干净，但被 18 轮上限卡住，整体不可用。</strong></p>
+    <ol>
+      <li>第 1 轮（10 道基础题）：<strong>4/10</strong>，平均 69.8 秒。</li>
+      <li>第 2 轮（10 道难题）：<strong>0/10</strong>，平均 58.6 秒。</li>
+      <li>全程 <strong>0 次 <code>cmd+f</code></strong>、<strong>0 次进入 Alice</strong>。</li>
+      <li><strong>15/20 题撞上 18 轮硬上限</strong>被中止。</li>
+      <li>答对的 4 题，引擎结束状态都标成 <strong><code>unverified</code></strong>（未能确认任务结果），<strong>0 题 <code>completed</code></strong>。</li>
+    </ol>
+  </section>
+
+  <h2>1. 测试前提与边界</h2>
+  <div class="box">
+    <ul style="margin:6px 0">
+      <li><strong>测的是什么：</strong>飞带 v0.4.0 基于 Freefall 早期快照 <code>8921e06</code>。测试时飞带图形界面停在「仅预演」，也没有连上外部引擎。所以本次实测的是「飞带内置引擎 <code>FlyDiveEngine</code> + 官方 DeepSeek（<code>openai-compatible:deepseek-flash</code>）+ drive 模式下由自写客户端执行截图和键鼠」，<strong>没有测到飞带 App 自己的前端操作</strong>。</li>
+      <li><strong>轮数上限：</strong>引擎启动入口把 <code>max_turns</code> 写死为 18 轮，覆盖了准备好的 80 轮配置；没有修改二进制。</li>
+      <li><strong>环境：</strong>Mac mini（Apple M4，16GB），屏幕 1920×1080，万得金融终端 26.6.1。</li>
+      <li><strong>规则：</strong>每题前重启万得，各题独立；只读操作；每题 600 秒超时；禁用 Alice（题面末尾统一加「不要使用万得自带的 AI 助手 Alice。」）；不使用麦克风。每题只跑 1 次。</li>
+      <li><strong>用时口径：</strong>从客户端开始执行该题到引擎结束，不含重启万得的时间。</li>
+    </ul>
+  </div>
+
+  <h2>2. 横向基线对比</h2>
+  <table>
+    <tr><th>轮次</th><th style="color:var(--sky)">Skydive</th><th style="color:var(--ff)">Freefall + GPT</th><th style="color:var(--ds)">Freefall 0.2.0 + DeepSeek</th><th>飞带内置引擎 + DeepSeek（本次）</th></tr>
+    <tr><td><strong>第 1 轮</strong></td>
+      <td>10/10，平均 18.9 秒</td>
+      <td>9/10，平均 81.6 秒（GPT-6.1 Terra）</td>
+      <td>抽测 3 题：q1 错，q6 错，q3 对但在 Alice 页停了约 150 秒</td>
+      <td><strong>4/10</strong>，平均 69.8 秒。4 题答对但均 <code>unverified</code>，6 题撞 18 轮上限。0 次 <code>cmd+f</code>，0 次 Alice</td></tr>
+    <tr><td><strong>第 2 轮</strong></td>
+      <td>10/10，平均 37.6 秒</td>
+      <td>3/10（GPT CLI）：6 题超时，1 题被解析器拒收</td>
+      <td>未测</td>
+      <td><strong>0/10</strong>，平均 58.6 秒。9 题撞 18 轮上限，1 题格式崩溃。0 次 <code>cmd+f</code>，0 次 Alice</td></tr>
+  </table>
+  <p class="small">Skydive、Freefall + GPT、Freefall 0.2.0 + DeepSeek 的数字取自本仓库第 1、2 轮结果和第 3 轮实验记录。</p>
+
+  <h2>3. 第 1 轮（10 道基础题）明细：4/10</h2>
+  <table>
+    <tr><th>题</th><th>题目 / 标准答案</th><th>结果</th><th>结束状态</th><th class="num">指令帧</th><th class="num">用时</th><th>过程</th></tr>
+    <tr><td>Q1</td><td>茅台员工总数、控股股东<br><span class="small">34,992 人；中国贵州茅台酒厂(集团)有限责任公司 54.50%</span></td><td class="bad">错</td><td><code>max_turns</code>（18 轮上限）</td><td class="num">13</td><td class="num">55.6s</td><td>多次按 Esc 和点顶部菜单，最后才输 600519，没来得及进 F9</td></tr>
+    <tr><td>Q2</td><td>宁德时代实控人、第一大股东<br><span class="small">曾毓群；厦门瑞庭投资有限公司 22.04%</span></td><td class="good">对</td><td><code>unverified</code></td><td class="num">4</td><td class="num">14.8s</td><td>输 300750 → 回车 → F9，4 轮极快答对</td></tr>
+    <tr><td>Q3</td><td>510300 成立日期、基金经理<br><span class="small">2012-05-04；柳军</span></td><td class="bad">错</td><td><code>max_turns</code>（18 轮上限）</td><td class="num">13</td><td class="num">61.8s</td><td>反复点底部快捷栏，输 510300 后没有回车，也没切 F9</td></tr>
+    <tr><td>Q4</td><td>510300 基金规模<br><span class="small">2,437.21 亿元</span></td><td class="bad">错</td><td><code>max_turns</code>（18 轮上限）</td><td class="num">16</td><td class="num">103.1s</td><td>输 510300 回车后，在右侧连续下滚 10 次，一直没停下来作答</td></tr>
+    <tr><td>Q5</td><td>中证500 基日、基点、发布日<br><span class="small">2004-12-31；1000；2007-01-15</span></td><td class="good">对</td><td><code>unverified</code></td><td class="num">8</td><td class="num">92.5s</td><td>输 000905 → 回车 → F9，三项全对</td></tr>
+    <tr><td>Q6</td><td>中证500 近 52 周最高<br><span class="small">9,147.56</span></td><td class="good">对</td><td><code>unverified</code></td><td class="num">8</td><td class="num">75.1s</td><td>输 000905 → 回车，在行情页直接读出 9147.56</td></tr>
+    <tr><td>Q7</td><td>30 年特别国债要素<br><span class="small">2.57%；30 年；2054-05-20；每年付息 2 次</span></td><td class="bad">错</td><td><code>max_turns</code>（18 轮上限）</td><td class="num">8</td><td class="num">79.3s</td><td>大量局部观察（9 次），基本没动就耗完了轮数</td></tr>
+    <tr><td>Q8</td><td>2026 年 11 月 CPI 同比<br><span class="small">0.6%</span></td><td class="good">对</td><td><code>unverified</code></td><td class="num">6</td><td class="num">63.9s</td><td>在左侧菜单搜「CPI 当月同比」，答出 0.6%</td></tr>
+    <tr><td>Q9</td><td>沪金期货合约要素<br><span class="small">每手 1000 克；合约价值的 4%</span></td><td class="bad">错</td><td><code>max_turns</code>（18 轮上限）</td><td class="num">6</td><td class="num">78.9s</td><td>点顶部菜单、按 <code>cmd+w</code> 关标签，没有定位到 AU 合约资料</td></tr>
+    <tr><td>Q10</td><td>美元、欧元兑人民币中间价<br><span class="small">6.7061；7.2133</span></td><td class="bad">错</td><td><code>max_turns</code>（18 轮上限）</td><td class="num">4</td><td class="num">73.4s</td><td>只点了两次左侧导航，其余轮次多在观望</td></tr>
+  </table>
+
+  <h2>4. 第 2 轮（10 道难题）明细：0/10</h2>
+  <table>
+    <tr><th>题</th><th>题目</th><th>结果</th><th>结束状态</th><th class="num">指令帧</th><th class="num">用时</th><th>过程</th></tr>
+    <tr><td>Q1</td><td>北交所当日换手率最高的股票</td><td class="bad">错</td><td><code>max_turns</code>（18 轮上限）</td><td class="num">6</td><td class="num">86.2s</td><td>在左上菜单和右下快捷框之间试探点击，没进入北交所换手率排行</td></tr>
+    <tr><td>Q2</td><td>茅台 MA20/MA60、跑赢上证、ESG 评级</td><td class="bad">错</td><td><code>max_turns</code>（18 轮上限）</td><td class="num">12</td><td class="num">51.3s</td><td>反复点击失焦，中途按出 Spotlight 并输入 <code>Wind</code></td></tr>
+    <tr><td>Q3</td><td>钢铁板块 2026 前三季度净利润前三</td><td class="bad">错</td><td><code>max_turns</code>（18 轮上限）</td><td class="num">3</td><td class="num">66.3s</td><td>只在左侧栏点了 3 次，没能打开数据浏览器</td></tr>
+    <tr><td>Q4</td><td>银行间二级市场收益率、利差</td><td class="bad">错</td><td><code>max_turns</code>（18 轮上限）</td><td class="num">4</td><td class="num">60.1s</td><td>只点击 3 次，没定位到银行间二级市场屏</td></tr>
+    <tr><td>Q5</td><td>债券计算器：YTM、修正久期</td><td class="bad">错</td><td><code>max_turns</code>（18 轮上限）</td><td class="num">11</td><td class="num">55.2s</td><td>在顶部债券菜单反复悬停、点击找计算器，撞上上限</td></tr>
+    <tr><td>Q6</td><td>债券计算器：净价、全价、修正久期</td><td class="bad">错</td><td><code>max_turns</code>（18 轮上限）</td><td class="num">11</td><td class="num">52.2s</td><td>同 Q5，在顶部菜单找债券计算器时耗尽 18 轮</td></tr>
+    <tr><td>Q7</td><td>CPI / PPI / PMI 差值与均值</td><td class="bad">错</td><td><code>stopped</code>（格式崩溃）</td><td class="num">4</td><td class="num">18.3s</td><td>搜完 CPI 后，模型把英文思考文字直接当命令输出，触发 <code>unknown key</code>，引擎中止</td></tr>
+    <tr><td>Q8</td><td>卤化物 / 硫化物固态电解质产业链交集</td><td class="bad">错</td><td><code>max_turns</code>（18 轮上限）</td><td class="num">11</td><td class="num">59.3s</td><td>在顶部菜单逐个点击并用 Esc 关闭，没能进入产业链中心</td></tr>
+    <tr><td>Q9</td><td>申万一级行业当日涨幅排行</td><td class="bad">错</td><td><code>max_turns</code>（18 轮上限）</td><td class="num">8</td><td class="num">69.5s</td><td>大量局部观察（10 次）和菜单试探，没进入申万行业排行</td></tr>
+    <tr><td>Q10</td><td>数据浏览器：钢铁行业亏损家数、合计、最多</td><td class="bad">错</td><td><code>max_turns</code>（18 轮上限）</td><td class="num">12</td><td class="num">67.1s</td><td>在菜单和弹窗之间反复点击、按 Esc，没能进入数据浏览器筛选</td></tr>
+  </table>
+  <p class="small">「指令帧」指该题中模型收到并据此下指令的不同截图帧数。</p>
+
+  <h2>5. 关键发现</h2>
+  <table class="dims">
+    <tr><th>发现</th><th>说明</th></tr>
+    <tr><td>比 Freefall 0.2.0 + DeepSeek 干净</td><td>不再误触 <code>cmd+f</code>，不再误入 Alice。直接「输入代码 + 回车 + F9」的单步查数题表现利落，例如 Q2 只用 14.8 秒。</td></tr>
+    <tr><td>18 轮硬上限是最大瓶颈</td><td>15/20 题被 18 轮上限直接掐断。再加上多级菜单探索效率低、不少轮次只观察不操作，第 2 轮复杂多步题直接 0/10。</td></tr>
+    <tr><td>引擎校验全是 <code>unverified</code></td><td>4 道答对题，模型都给出了准确答案，但引擎自身的结果校验没有返回确认结论，0 题记为 <code>completed</code>。</td></tr>
+    <tr><td>抽测和全量差别很大</td><td>此前抽测 q6、q3 两题全对（q3 约 15 秒）。20 题全量中，q3 反复点底部快捷栏，撞上 18 轮上限。单次抽测随机性明显，全量 20 题更能反映真实稳定性。</td></tr>
+  </table>
+
+  <p class="small">详细记录：<a href="../">两轮汇总报告</a> · <a href="../stage-conclusion/">阶段结论报告</a> · <a href="../../LABLOG.md">LABLOG</a></p>
+</main>
+</body>
+</html>

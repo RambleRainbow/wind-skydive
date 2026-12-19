@@ -178,3 +178,16 @@
 - 在 report/index.html 和 README「怎么看报告」里加了指向本页的链接。
 - 在线地址：https://ramblerainbow.github.io/wind-skydive/report/stage-conclusion/
 - 2026-12-18 增补：按洪灵意见，在差异分析「模型能力」里加一条【实测 / 小样本观察】（DeepSeek 习惯用 cmd+f，3/3 题，GPT 为 3/20，在万得里打不开代码搜索），在「局限和下一步」里加一条【待验证 / 猜想】（DeepSeek 对屏幕右下角密集文字的识别率可能偏低，仅冒烟 B 1 题样本）。
+
+---
+
+## 9. 飞带内置引擎 + DeepSeek 两轮 20 题（2026-12-19）
+
+2026-12-19 凌晨 01:45–02:25（北京时间），按洪灵要求，用飞带 v0.4.0 的内置引擎 FlyDiveEngine 搭配官方 DeepSeek（`openai-compatible:deepseek-flash`），在 Mac mini 上把第 1、2 轮共 20 题完整跑了一遍。飞带图形界面停在「仅预演」且没有连上外部引擎，截图和键鼠由 drive 模式下的自写客户端执行，所以没有测到飞带 App 自己的前端。引擎启动入口把 max_turns 写死为 18 轮。每题前重启万得，只读，600 秒超时，禁用 Alice。
+
+- 第 1 轮：4/10（q2、q5、q6、q8），平均 69.8 秒；6 题撞 18 轮上限。
+- 第 2 轮：0/10，平均 58.6 秒；9 题撞 18 轮上限，q7 因模型把英文思考文字当命令输出（`unknown key`）被中止。
+- 全程 0 次 cmd+f、0 次进入 Alice。答对的 4 题引擎结束状态都是 `unverified`，0 题 `completed`。
+- 此前 12-19 00:45 前后抽测第 1 轮 q6、q3 两题都对，但全量中 q3 撞了 18 轮上限，说明单次抽测有随机性。
+
+独立报告：[report/flydive-20q/index.html](report/flydive-20q/index.html)，在线地址 https://ramblerainbow.github.io/wind-skydive/report/flydive-20q/ 。阶段结论报告底部加了指向本页的链接。原始记录保存在测试机本地，没有收录进本仓库。
